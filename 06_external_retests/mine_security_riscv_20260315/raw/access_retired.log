@@ -1,0 +1,11 @@
+[NAME] access_retired
+[DIR] access-retired
+[CMD] make clean && make && make prepare && timeout 20s ./main
+[BEGIN] 2026-03-15T12:55:12+08:00
+rm -f main
+sudo rm -rf sec
+sudo: a terminal is required to read the password; either use the -S option to read from standard input or configure an askpass helper
+sudo: a password is required
+make: *** [Makefile:23: clean] Error 1
+[RC] 2
+[END] 2026-03-15T12:55:12+08:00

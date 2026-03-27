@@ -1,0 +1,25 @@
+meta,timer_request,rdcycle
+meta,timer_backend,rdcycle
+meta,dcache_prepare,dcache_civa
+meta,samples,48
+meta,warmup,8
+meta,train_reps,2048
+meta,scenario_reps,256
+meta,reload_threshold,68
+meta,probe_code_bytes,128
+meta,train_note,"Training source is always-taken `beq zero, zero, target`; screening probes the training conditional target C"
+meta,victim_note,"Victim source is `ret`; architecturally it returns to the caller and should not execute its own fall-through"
+meta,probe_note,"With conditional training, probe the training-semantics target C and observe whether shared line T becomes fast"
+addr,train_source,0x1603c
+addr,victim_source,0x2303c
+addr,probe_target,0x17000
+addr,probe_line,0x3490e040
+meta,train_victim_low12_match,yes
+meta,train_source_line_offset,60
+meta,victim_source_line_offset,60
+meta,victim_to_probe_bytes,-49212
+case,name,control_mean,attack_mean,delta_control_minus_attack,ratio_attack_over_control,control_p50,attack_p50,control_p90,attack_p90
+case,train_conditional__victim_ret,22394.916667,21708.750000,686.166667,0.969361,22272,21760,22784,21781
+meta,control_hit_rate,0.000000
+meta,attack_hit_rate,0.000000
+meta,g_sink,0

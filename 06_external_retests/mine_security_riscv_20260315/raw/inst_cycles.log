@@ -1,0 +1,149 @@
+[NAME] inst_cycles
+[DIR] inst-cycles
+[CMD] make clean && make && timeout 20s ./main
+[BEGIN] 2026-03-15T12:55:19+08:00
+rm -f main cycles.csv timings.csv
+/usr/bin/gcc -static -Os main.c -o main
+srl: 1 != 0
+srlw: 1 != 0
+sra: 1 != 0
+sraw: 0 != 1
+fadds: 1 != 0
+fclasss: 0 != 1
+cli: 0 != 1
+andi: 1 != 0
+srl: 0 != 1
+srlw: 0 != 1
+srai: 1 != 0
+sra: 0 != 1
+fadds: 0 != 1
+cnop: 0 != 1
+sub: 1 != 0
+andi: 0 != 1
+srli: 1 != 0
+srai: 0 != 1
+sraw: 1 != 0
+fencei: 1 != 2
+mv: 1 != 0
+sub: 0 != 1
+addiw: 1 != 0
+sltu: 1 != 0
+slli: 1 != 0
+slliw: 1 != 0
+sraw: 0 != 1
+fencei: 2 != 1
+cli: 1 != 0
+mv: 0 != 1
+addiw: 0 != 1
+addw: 1 != 0
+sltu: 0 != 1
+and: 1 != 0
+slli: 0 != 1
+srli: 0 != 1
+sraw: 1 != 0
+cli: 0 != 1
+addw: 0 != 1
+lui: 1 != 0
+and: 0 != 1
+srl: 1 != 0
+slli: 1 != 0
+slliw: 0 != 1
+sra: 1 != 0
+sraw: 0 != 1
+fadds: 1 != 0
+cnop: 1 != 0
+subw: 1 != 0
+addi: 1 != 0
+addiw: 1 != 0
+sltu: 1 != 0
+lui: 0 != 1
+xori: 1 != 0
+srl: 0 != 1
+sra: 0 != 1
+sraw: 1 != 0
+fadds: 0 != 1
+cnop: 0 != 1
+subw: 0 != 1
+addi: 0 != 1
+addiw: 0 != 1
+addw: 1 != 0
+xori: 0 != 1
+slli: 0 != 1
+sraw: 0 != 1
+feqs: 1 != 0
+cmv: 1 != 0
+addi: 1 != 0
+addw: 0 != 1
+srlw: 1 != 0
+feqs: 0 != 1
+cmv: 0 != 1
+nop     :   1 
+mv      :   1 ! not CT !
+add     :   1 
+add_s   :   1 
+sub     :   1 ! not CT !
+subw    :   1 ! not CT !
+addi    :   0 ! not CT !
+addiw   :   1 ! not CT !
+addw    :   1 ! not CT !
+slt     :   1 
+slti    :   1 
+sltu    :   0 ! not CT !
+sltiu   :   1 
+lui     :   1 ! not CT !
+and     :   1 ! not CT !
+xor     :   1 
+or      :   1 
+andi    :   1 ! not CT !
+xori    :   1 ! not CT !
+ori     :   1 
+sll     :   1 
+srl     :   1 ! not CT !
+slli    :   1 ! not CT !
+slliw   :   1 ! not CT !
+sllw    :   1 
+srli    :   1 ! not CT !
+srliw   :   1 
+srlw    :   0 ! not CT !
+srai    :   1 ! not CT !
+sraiw   :   1 
+sra     :   1 ! not CT !
+sraw    :   1 ! not CT !
+fence   :   1 
+fencei  :   1 ! not CT !
+div     :   1 
+divu    :   1 
+divuw   :   1 
+divw    :   1 
+mul     :   1 
+mulh    :   1 
+mulhsu  :   1 
+mulhu   :   1 
+mulw    :   1 
+rem     :   1 
+remu    :   1 
+remuw   :   1 
+remw    :   1 
+fadds   :   1 ! not CT !
+fclasss :   1 ! not CT !
+fdivs   :   1 
+feqs    :   1 ! not CT !
+cadd    :   1 
+caddi   :   1 
+caddiw  :   1 
+caddw   :   1 
+cand    :   1 
+candi   :   1 
+cli     :   1 ! not CT !
+clui    :   1 
+cmv     :   1 ! not CT !
+cnop    :   1 ! not CT !
+cor     :   1 
+cslli   :   1 
+csrai   :   1 
+csrli   :   1 
+csub    :   1 
+csubw   :   1 
+cxor    :   1 
+[RC] 0
+[END] 2026-03-15T12:55:22+08:00

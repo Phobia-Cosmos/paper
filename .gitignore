@@ -1,0 +1,8 @@
+# Build outputs
+**/bin/
+
+# Generated assembly stubs
+02_channels_and_primitives/src/generated_btb_stubs.S
+03_train_victim_matrix/src/generated_btb_stubs.S
+04_predictor_reverse_engineering/src/generated_btb_stubs.S
+04_predictor_reverse_engineering/src/generated_ibp_stubs.S

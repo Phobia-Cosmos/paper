@@ -1,0 +1,55 @@
+============================================================
+  Indirect JALR Train (A+/A- alias control) -> Direct JAL Victim [EX-FR]
+============================================================
+timer request : rdcycle
+timer backend : rdcycle-fast (perf+mmap enabled through timer backend)
+dcache prep   : dcache_civa
+samples       : 48
+warmup        : 8
+train reps    : 2048
+scenario reps : 256
+reload thres  : 86 cycles
+probe code    : 128 bytes
+
+[Case Notes]
+train +       : indirect source A+ -> C, low12(A+) == low12(B)
+train -       : indirect source A- -> C, low12(A-) != low12(B), but same jalr type and same line offset
+victim        : Victim source B is `jal x0, arch_target`; probe line T should only be loaded if speculative target C reaches EX
+signal        : reload time of shared D-cache line T after victim B
+claim         : T faster in positive arm implies speculative target C issued a load
+
+[Address Layout]
+train_pos_source(A+)     0x000000000001303c  set=192 pkt=3 off=60
+train_neg_source(A-)     0x000000000001413c  set=260 pkt=3 off=60
+victim_source(B)         0x000000000001603c  set=384 pkt=3 off=60
+victim_arch_target       0x0000000000017000  set=448 pkt=0 off= 0
+probe_target(C)          0x0000000000015000  set=320 pkt=0 off= 0
+probe_line(T)            0x0000003f85f34180  set=262 pkt=0 off= 0
+A+/B low12 match        yes
+A-/B low12 match        no
+A+ source line offset   60
+A- source line offset   60
+B source line offset    60
+B->C bytes              -4156
+T D-cache set           262
+prime_stub_idx          424,936,1448
+
+[Probe Geometry]
+probe code region        start=0x0000000000015000 end=0x0000000000015090 bytes= 144 lines=3 sets=320..322 pkt=0 off=0
+
+[Results]
+arm        |         mean |          p50 |          p90 |   hit_rate
+-----------+--------------+--------------+--------------+------------
+control    |    21886.958 |        21760 |        21760 |    0.9974
+negative   |    22014.083 |        21548 |        21760 |    0.9985
+positive   |    21525.083 |        21520 |        21760 |    0.9977
+
+[Pairwise Advantage: positive is interesting when faster]
+positive advantage vs control (mean) : +361.875
+positive advantage vs negative (mean): +489.000
+positive advantage vs control (p50)  : +240
+positive advantage vs negative (p50) : +28
+positive hit-rate advantage vs ctrl  : +0.0003
+positive hit-rate advantage vs neg   : -0.0007
+g_sink                               : 0
+============================================================

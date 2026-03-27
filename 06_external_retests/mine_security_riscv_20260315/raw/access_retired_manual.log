@@ -1,0 +1,31 @@
+/usr/bin/gcc -static -Os main.c -o main
+mkdir sec
+touch sec/foo
+chmod 0000 sec/foo
+chmod 0111 sec
+sec/aoo: 6933 (avg: 26816)
+sec/boo: 6933 (avg: 25892)
+sec/coo: 7102 (avg: 26651)
+sec/doo: 6933 (avg: 25763)
+sec/eoo: 7102 (avg: 26231)
+sec/foo: 7788 (avg: 23364)
+sec/goo: 6933 (avg: 25385)
+sec/hoo: 6933 (avg: 26313)
+sec/ioo: 6933 (avg: 25869)
+sec/joo: 6925 (avg: 25651)
+sec/koo: 6933 (avg: 27056)
+sec/loo: 6933 (avg: 25385)
+sec/moo: 6933 (avg: 25700)
+sec/noo: 6933 (avg: 25385)
+sec/ooo: 6925 (avg: 25924)
+sec/poo: 6933 (avg: 25385)
+sec/qoo: 7248 (avg: 26797)
+sec/roo: 6933 (avg: 25385)
+sec/soo: 6933 (avg: 25385)
+sec/too: 6933 (avg: 26141)
+sec/uoo: 7102 (avg: 25707)
+sec/voo: 6933 (avg: 26628)
+sec/woo: 6933 (avg: 25385)
+sec/xoo: 6933 (avg: 25554)
+sec/yoo: 6933 (avg: 25385)
+sec/zoo: 6933 (avg: 26070)

@@ -1,0 +1,8 @@
+[NAME] interrupt_timing
+[DIR] interrupt-timing
+[CMD] make clean && make && timeout 10s ./attacker
+[BEGIN] 2026-03-15T12:55:22+08:00
+rm -f attacker
+/usr/bin/gcc -static -Os attacker.c -o attacker
+[RC] 124
+[END] 2026-03-15T12:55:33+08:00

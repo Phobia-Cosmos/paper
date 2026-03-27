@@ -1,0 +1,54 @@
+============================================================
+  Conditional BEQ Train -> Non-branch Victim (Mirrored C')
+============================================================
+timer request : rdcycle
+timer backend : rdcycle
+icache prep   : iiall
+perf note     : clears PMU bit63 flag on raw perf_event reads
+samples       : 48
+perf samples  : 12
+warmup        : 8
+train reps    : 2048
+scenario reps : 256
+perf scenario : 64
+probe body    : 256 bytes
+
+[Case Notes]
+train         : Training source is taken `beq zero, zero, C`; probe mirrored C' at the same PC-relative displacement from B
+victim        : Victim source B is a non-branch; the next instruction escapes before C' so the mirror target stays architecturally dead
+probe         : Probe mirrored C' at victim-relative displacement matching training C; A->C=4036 bytes, B->C'=4036 bytes
+
+[Address Layout]
+train_source(A)          0x000000000001403c  set=256 pkt=3 off=60
+victim_source(B)         0x000000000001603c  set=384 pkt=3 off=60
+victim_arch_target       0x000000000001604c  set=385 pkt=0 off=12
+probe_target(F)          0x0000000000017000  set=448 pkt=0 off= 0
+A/B low12 match         yes
+A source line offset    60
+B source line offset    60
+B->F bytes              4036
+B->arch target bytes    16
+prime_stub_idx          301,813,1325
+
+[Probe Geometry]
+probe region             start=0x0000000000017000 end=0x0000000000017104 bytes= 260 lines=5 sets=448..452 pkt=0 off=0
+
+[Results]
+case                         |    ctrl_mean |     atk_mean |   delta(c-a) |   ratio(a/c)
+-----------------------------+--------------+--------------+--------------+--------------
+train_conditional__victim_nonbranch |  1123819.167 |  1118447.938 |     5371.229 |     0.995221
+
+control p50/p90/p99     : 1119488 / 1143621 / 1160133
+attack  p50/p90/p99     : 1117178 / 1133533 / 1153467
+
+[Perf Corroboration]
+metric             |    ctrl_mean |     atk_mean |   delta(c-a) |   ratio(a/c)
+-------------------+--------------+--------------+--------------+--------------
+cpu_cycles         |    26410.417 |        0.000 |    26410.417 |     0.000000
+instructions       |     6901.667 |        0.000 |     6901.667 |     0.000000
+branches           |      919.083 |        0.000 |      919.083 |     0.000000
+branch_misses      |       61.000 |        0.000 |       61.000 |     0.000000
+l1i_read_access    |        0.000 |        0.000 |        0.000 |     0.000000
+l1i_read_miss      |        0.000 |        0.000 |        0.000 |     0.000000
+g_sink                  : 137874528
+============================================================

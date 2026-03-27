@@ -1,0 +1,56 @@
+LOG userspace_sls_rdcycle_run1_20260315.log
+  rdcycle_delta = 146824465
+  perf_delta    = 146791461
+  btb_aggregate = trained=56563 flushed=56832 diff=269
+  positive control load A / probe A,B    mean_delta= 248.999 rounds=5
+  positive control load B / probe B,A    mean_delta= 247.420 rounds=5
+  forward direct jump (no flush-like)    mean_delta= -11.539 rounds=5
+  forward direct jump (with flush-like)  mean_delta=  -2.501 rounds=5
+  backward direct jump (no flush-like)   mean_delta=  17.041 rounds=5
+  backward direct jump (with flush-like) mean_delta=  -7.583 rounds=5
+  forward jalr (no flush-like)           mean_delta=  -6.689 rounds=5
+  forward jalr (with flush-like)         mean_delta=  -1.232 rounds=5
+  backward jalr (no flush-like)          mean_delta=  -3.195 rounds=5
+  backward jalr (with flush-like)        mean_delta= -19.110 rounds=5
+
+LOG userspace_sls_rdcycle_run2_20260315.log
+  rdcycle_delta = 148334098
+  perf_delta    = 148341211
+  btb_aggregate = trained=56604 flushed=56920 diff=316
+  positive control load A / probe A,B    mean_delta= 249.872 rounds=5
+  positive control load B / probe B,A    mean_delta= 244.241 rounds=5
+  forward direct jump (no flush-like)    mean_delta=  -2.138 rounds=5
+  forward direct jump (with flush-like)  mean_delta=  -4.202 rounds=5
+  backward direct jump (no flush-like)   mean_delta=  12.020 rounds=5
+  backward direct jump (with flush-like) mean_delta=  -6.092 rounds=5
+  forward jalr (no flush-like)           mean_delta=   6.875 rounds=5
+  forward jalr (with flush-like)         mean_delta=   7.410 rounds=5
+  backward jalr (no flush-like)          mean_delta=   2.965 rounds=5
+  backward jalr (with flush-like)        mean_delta= -24.180 rounds=5
+
+LOG userspace_sls_rdcycle_run3_20260315.log
+  rdcycle_delta = 147815041
+  perf_delta    = 147786608
+  btb_aggregate = trained=56626 flushed=56639 diff=13
+  positive control load A / probe A,B    mean_delta= 250.846 rounds=5
+  positive control load B / probe B,A    mean_delta= 254.022 rounds=5
+  forward direct jump (no flush-like)    mean_delta=  -5.546 rounds=5
+  forward direct jump (with flush-like)  mean_delta=   2.890 rounds=5
+  backward direct jump (no flush-like)   mean_delta=  -6.597 rounds=5
+  backward direct jump (with flush-like) mean_delta=   4.889 rounds=5
+  forward jalr (no flush-like)           mean_delta=   9.026 rounds=5
+  forward jalr (with flush-like)         mean_delta=   4.211 rounds=5
+  backward jalr (no flush-like)          mean_delta=  -3.092 rounds=5
+  backward jalr (with flush-like)        mean_delta=   8.608 rounds=5
+
+AGGREGATE_ACROSS_ALL_RUNS
+positive control load A / probe A,B    mean= 249.905 median= 246.733 min= 222.573 max= 290.067 n=15
+positive control load B / probe B,A    mean= 248.561 median= 248.175 min= 206.072 max= 273.873 n=15
+forward direct jump (no flush-like)    mean=  -6.408 median=  -0.676 min= -39.980 max=   8.333 n=15
+forward direct jump (with flush-like)  mean=  -1.271 median=  -2.293 min= -34.467 max=  25.154 n=15
+backward direct jump (no flush-like)   mean=   7.488 median=  -1.952 min= -27.930 max=  59.837 n=15
+backward direct jump (with flush-like) mean=  -2.929 median=   3.794 min= -55.501 max=  44.773 n=15
+forward jalr (no flush-like)           mean=   3.071 median=   3.461 min= -24.667 max=  20.806 n=15
+forward jalr (with flush-like)         mean=   3.463 median=   0.660 min= -35.383 max=  46.515 n=15
+backward jalr (no flush-like)          mean=  -1.107 median=  -2.559 min= -19.354 max=  38.999 n=15
+backward jalr (with flush-like)        mean= -11.561 median=  -2.668 min= -61.815 max=  18.224 n=15

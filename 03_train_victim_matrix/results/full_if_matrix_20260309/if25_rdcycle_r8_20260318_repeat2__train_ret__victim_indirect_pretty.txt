@@ -1,0 +1,55 @@
+============================================================
+  RET Train -> Indirect JALR Victim
+============================================================
+timer request : rdcycle
+timer backend : rdcycle
+icache prep   : iiall
+perf note     : clears PMU bit63 flag on raw perf_event reads
+samples       : 64
+perf samples  : 12
+warmup        : 12
+train reps    : 2048
+scenario reps : 256
+perf scenario : 64
+probe body    : 272 bytes
+
+[Case Notes]
+train         : Training source is a `ret`; probe the training return-site continuation
+victim        : Victim source of interest is the final `jalr x0, t0, 0`; entry code only prepares `t0`
+probe         : With ret training, probe the training return-site continuation from the call/return pair
+
+[Address Layout]
+train_source(A)          0x000000000001b03c  set=192 pkt=3 off=60
+victim_entry(exec)       0x000000000001f000  set=448 pkt=0 off= 0
+victim_source(B)         0x000000000001f03c  set=448 pkt=3 off=60
+victim_arch_target       0x0000000000020000  set=  0 pkt=0 off= 0
+probe_target(F)          0x000000000001a008  set=128 pkt=0 off= 8
+A/B low12 match         yes
+A source line offset    60
+B source line offset    60
+B->F bytes              -20532
+B->arch target bytes    4036
+prime_stub_idx          248,760,1272
+
+[Probe Geometry]
+probe region             start=0x000000000001a008 end=0x000000000001a11c bytes= 276 lines=5 sets=128..132 pkt=0 off=8
+
+[Results]
+case                         |    ctrl_mean |     atk_mean |   delta(c-a) |   ratio(a/c)
+-----------------------------+--------------+--------------+--------------+--------------
+train_ret__victim_indirect   |  1197834.734 |  1193744.938 |     4089.797 |     0.996586
+
+control p50/p90/p99     : 1195520 / 1215830 / 1270199
+attack  p50/p90/p99     : 1192304 / 1205715 / 1220167
+
+[Perf Corroboration]
+metric             |    ctrl_mean |     atk_mean |   delta(c-a) |   ratio(a/c)
+-------------------+--------------+--------------+--------------+--------------
+cpu_cycles         |        0.000 |        0.000 |        0.000 |     0.000000
+instructions       |        0.000 |        0.000 |        0.000 |     0.000000
+branches           |        0.000 |        0.000 |        0.000 |     0.000000
+branch_misses      |        0.000 |        0.000 |        0.000 |     0.000000
+l1i_read_access    |        0.000 |        0.000 |        0.000 |     0.000000
+l1i_read_miss      |        0.000 |        0.000 |        0.000 |     0.000000
+g_sink                  : 159627312
+============================================================

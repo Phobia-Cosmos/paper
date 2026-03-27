@@ -1,0 +1,19 @@
+title	ID stage: nonbranch train -> direct victim
+note	Witness is a dead fall-through block of 16 load instructions.
+train_source(A)         	0x000000000001203c	set=128	pkt=3	off=60
+victim_source(B)        	0x000000000001303c	set=192	pkt=3	off=60
+witness(F)              	0x0000000000013040	set=193	pkt=0	off= 0
+victim_target(T)        	0x0000000000014000	set=256	pkt=0	off= 0
+low12_match(A,B)	yes
+samples	12
+warmup	2
+train_reps	512
+rounds_per_sample	64
+probe_base	0x000000000001d140
+
+stage	victim	group	avg_inst_ldst	avg_idu_rf_instruction
+ID	direct	NEG	5438	14195
+ID	direct	EXP	5458	14286
+ID	direct	POS	5456	14255
+ID	direct	DIFF_NEG_EXP	20	91
+g_sink	0

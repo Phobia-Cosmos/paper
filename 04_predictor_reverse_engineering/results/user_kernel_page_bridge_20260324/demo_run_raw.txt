@@ -1,0 +1,80 @@
+== date ==
+2026-03-24T16:31:47+08:00
+
+== uname ==
+Linux revyos-meles 6.6.119-th1520 #2025.12.24.18.43+2a44b04d6 SMP Wed Dec 24 19:01:45 UTC 2025 riscv64 GNU/Linux
+
+== perf sysctls ==
+2
+1
+
+== device perms before run ==
+crw-rw-rw- 1 root root 10, 260 Mar 23 09:14 /dev/cache_ops
+crw-rw-rw- 1 root root 10, 261 Mar 24 16:28 /dev/paper_user_kernel_page_bridge
+
+== module reload ==
+
+== device perms after load ==
+crw-rw-rw- 1 root root 10, 261 Mar 24 16:31 /dev/paper_user_kernel_page_bridge
+
+== demo output ==
+Page-size note:
+  sysconf(_SC_PAGESIZE) 返回的是 Linux 当前基页粒度（单位：字节）；当前看到的是 4096 bytes。
+  在常规用户态映射里，它也是缺页时建立 PTE 的基本页大小。
+Alias note:
+  同一个 fd + offset 可以在同一进程里产生多个 user VA alias。
+  这在共享内存、JIT 双视图、文件重复映射、以及 cache/VA/PA 实验里都很常见。
+Direct-map note:
+  当前板上已知 direct-map 起点约为 0xffffffd800000000，va_pa_offset 约为 0xffffffd7ffe00000。
+  这说明 physmap 基址是固定已知的；但若没有 PFN/PA，单靠基址仍无法推出某个 user page 的 kernel alias。
+  因而最实用的显式方案仍然是：把 user VA 交给内核，由内核 pin page 后回填 PFN/PA/kernel alias。
+Address-space note:
+  user VA 最终会落到物理页；这些物理页与内核使用的是同一片 DRAM，只是 VA 视角不同。
+  用户页来自内核页分配器认定的可用 RAM，不会直接分到 MMIO / reserved 区。
+  内核可以 pin/fault 用户页后，通过 direct-map alias 或 kmap 路径访问同一 backing page。
+
+Two different VAs mapping the same file offset:
+  va1=0x3fb3145000
+  va2=0x3fb3144000
+va1: VA=0x3fb3145000 set_idx[14:6]=320 pkt_idx[5:4]=0 line_off[5:0]=0
+va2: VA=0x3fb3144000 set_idx[14:6]=256 pkt_idx[5:4]=0 line_off[5:0]=0
+Fault-path note:
+  mmap 主要建立 VMA；对 memfd/shmem backing 的物理页通常要到首次访问时才缺页装入。
+  在 RevyOS Linux 源码里，这条路径大致是 mmap_region() -> shmem_fault() -> shmem_get_folio_gfp()。
+  其中 folio 是内核里比 struct page 更高层的页块抽象。
+
+Coherence check through shared physical backing:
+  write va1[128]=0x5a, read va2[128]=0x5a
+  write va2[256]=0xa5, read va1[256]=0xa5
+
+Optional strong check via /proc/self/pagemap:
+  va1: VA=0x3fb3145000 entry=0xa000000000000000 present=1 swapped=0 file/shared_anon=1 soft_dirty=0 pfn=0x0
+  va2: VA=0x3fb3144000 entry=0xa000000000000000 present=1 swapped=0 file/shared_anon=1 soft_dirty=0 pfn=0x0
+  [note] present=1 but PFN field is 0: PFN is likely intentionally hidden to unprivileged readers.
+  [note] Coherence via va1/va2 still proves shared backing, but not with a PFN printout.
+
+Kernel-bridge demo:
+  device=/dev/paper_user_kernel_page_bridge
+  这一步要求存在一个配套内核 bridge 设备；若设备不存在，下面会打印设计好的 ABI 约定。
+  query result:
+  status=0 (ok) bytes_done=0
+  user_va=0x0000003fb3145000 span=4096 touch_offset=0 touch_len=0
+  pfn=0x157478 phys=0x157478000 kernel_alias=0xffffffd957278000
+  expected_direct_map_alias(board_formula)=0xffffffd957278000
+  [proof] returned kernel alias matches the board direct-map formula.
+  before kernel touch: va1[384]=0x11 va2[384]=0x11
+  touch result:
+  status=0 (ok) bytes_done=1
+  user_va=0x0000003fb3145000 span=4096 touch_offset=384 touch_len=1
+  pfn=0x157478 phys=0x157478000 kernel_alias=0xffffffd957278000
+  expected_direct_map_alias(board_formula)=0xffffffd957278000
+  [proof] returned kernel alias matches the board direct-map formula.
+  after kernel touch : va1[384]=0xcc va2[384]=0xcc
+  [goal] 如果内核 bridge 正确实现，这里 va2[384] 应能看到内核刚写入的 0xcc。
+
+Kernel-touch user probe:
+  timer_backend=rdcycle ticks_per_sec=1848000000 rounds=128
+  cold first-load    min=61 med=61 p90=889 max=1183 mean=218.88 ticks (med≈33.01 ns)
+  hot second-load    min=61 med=61 p90=72 max=309 mean=82.70 ticks (med≈33.01 ns)
+  after kernel touch min=74 med=96 p90=96 max=531 mean=98.49 ticks (med≈51.95 ns)
+  [result] kernel touch still modifies the shared byte, but the latency separation is weak/noisy and needs more tuning.

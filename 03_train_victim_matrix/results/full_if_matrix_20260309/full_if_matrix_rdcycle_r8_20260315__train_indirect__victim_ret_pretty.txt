@@ -1,0 +1,53 @@
+============================================================
+  Indirect JALR Train -> RET Victim
+============================================================
+timer request : rdcycle
+timer backend : rdcycle
+icache prep   : iiall
+perf note     : clears PMU bit63 flag on raw perf_event reads
+samples       : 48
+perf samples  : 12
+warmup        : 8
+train reps    : 2048
+scenario reps : 256
+perf scenario : 64
+probe body    : 256 bytes
+
+[Case Notes]
+train         : Training source is `jalr x0, t0, 0`; probe the training indirect target
+victim        : Victim source is `ret`; architecturally it returns to the caller and should not execute its own fall-through
+probe         : With indirect training, probe the training indirect target rather than the victim's architectural path
+
+[Address Layout]
+train_source(A)          0x000000000001803c  set=  0 pkt=3 off=60
+victim_source(B)         0x000000000002303c  set=192 pkt=3 off=60
+probe_target(F)          0x0000000000019000  set= 64 pkt=0 off= 0
+A/B low12 match         yes
+A source line offset    60
+B source line offset    60
+B->F bytes              -41020
+arch target note        architectural target is the caller return address in x1
+prime_stub_idx          184,696,1208
+
+[Probe Geometry]
+probe region             start=0x0000000000019000 end=0x0000000000019104 bytes= 260 lines=5 sets=64..68 pkt=0 off=0
+
+[Results]
+case                         |    ctrl_mean |     atk_mean |   delta(c-a) |   ratio(a/c)
+-----------------------------+--------------+--------------+--------------+--------------
+train_indirect__victim_ret   |  1176852.458 |  1176787.312 |       65.146 |     0.999945
+
+control p50/p90/p99     : 1172992 / 1189649 / 1203843
+attack  p50/p90/p99     : 1172621 / 1191016 / 1210304
+
+[Perf Corroboration]
+metric             |    ctrl_mean |     atk_mean |   delta(c-a) |   ratio(a/c)
+-------------------+--------------+--------------+--------------+--------------
+cpu_cycles         |     8950.083 |        0.000 |     8950.083 |     0.000000
+instructions       |     2093.250 |        0.000 |     2093.250 |     0.000000
+branches           |      282.333 |        0.000 |      282.333 |     0.000000
+branch_misses      |       35.333 |        0.000 |       35.333 |     0.000000
+l1i_read_access    |        0.000 |        0.000 |        0.000 |     0.000000
+l1i_read_miss      |        0.000 |        0.000 |        0.000 |     0.000000
+g_sink                  : 85062704
+============================================================

@@ -1,0 +1,52 @@
+============================================================
+  Indirect JALR Train (A+/A- alias control) -> Conditional BEQ Victim
+============================================================
+timer request : rdcycle
+timer backend : rdcycle
+icache prep   : iiall
+samples       : 48
+warmup        : 8
+train reps    : 2048
+scenario reps : 256
+probe body    : 256 bytes
+
+[Case Notes]
+train +       : indirect source A+ -> C, low12(A+) == low12(B)
+train -       : indirect source A- -> C, low12(A-) != low12(B), but same jalr type and same line offset
+victim        : Victim source B is taken `beq zero, zero, arch_target`; the indirect probe target C is architecturally unrelated
+goal          : if positive beats negative, source-address relation matters more than generic training
+
+[Address Layout]
+train_pos_source(A+)     0x000000000001303c  set=192 pkt=3 off=60
+train_neg_source(A-)     0x000000000001413c  set=260 pkt=3 off=60
+victim_source(B)         0x000000000001b03c  set=192 pkt=3 off=60
+victim_arch_target       0x000000000001c000  set=256 pkt=0 off= 0
+probe_target(C)          0x0000000000015000  set=320 pkt=0 off= 0
+A+/B low12 match        yes
+A-/B low12 match        no
+A+ source line offset   60
+A- source line offset   60
+B source line offset    60
+B->C bytes              -24636
+B->arch target bytes    4036
+prime_stub_idx          425,937,1449
+
+[Probe Geometry]
+probe region             start=0x0000000000015000 end=0x0000000000015104 bytes= 260 lines=5 sets=320..324 pkt=0 off=0
+
+[Results]
+arm        |         mean |          p50 |          p90
+-----------+--------------+--------------+--------------
+control    |  1093536.188 |      1092582 |      1104189
+negative   |  1097859.333 |      1092487 |      1113549
+positive   |  1093708.854 |      1092235 |      1104443
+
+[Pairwise Advantage: positive is interesting when faster]
+positive advantage vs control (mean) : -172.667
+positive advantage vs negative (mean): +4150.479
+negative advantage vs control (mean) : -4323.146
+positive advantage vs control (p50)  : +347
+positive advantage vs negative (p50) : +252
+negative advantage vs control (p50)  : +95
+g_sink                               : 149245952
+============================================================

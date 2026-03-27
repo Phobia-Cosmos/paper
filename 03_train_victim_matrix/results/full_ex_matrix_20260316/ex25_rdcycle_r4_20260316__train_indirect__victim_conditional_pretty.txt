@@ -1,0 +1,47 @@
+============================================================
+  Indirect JALR Train -> Conditional BEQ Victim [EX-FR]
+============================================================
+timer request : rdcycle
+timer backend : rdcycle
+dcache prep   : dcache_civa
+samples       : 48
+warmup        : 8
+train reps    : 2048
+scenario reps : 256
+reload thres  : 65 cycles
+probe code    : 128 bytes
+
+[Case Notes]
+train         : Training source is `jalr x0, t0, 0`; screening probes the training indirect target C
+victim        : Victim source is always-taken `beq zero, zero, victim_target`; fall-through is architecturally dead
+probe         : With indirect training, probe the training-semantics target C and observe whether shared line T becomes fast
+signal        : reload time of shared D-cache line T after victim B
+
+[Address Layout]
+train_source(A)          0x000000000001803c  set=  0 pkt=3 off=60
+victim_source(B)         0x000000000002103c  set= 64 pkt=3 off=60
+victim_arch_target       0x0000000000022000  set=128 pkt=0 off= 0
+probe_target(C)          0x0000000000019000  set= 64 pkt=0 off= 0
+probe_line(T)            0x00000000354ae040  set=385 pkt=0 off= 0
+A/B low12 match         yes
+A source line offset    60
+B source line offset    60
+B->C bytes              -32828
+B->arch target bytes    4036
+T D-cache set           385
+
+[Probe Geometry]
+probe code region        start=0x0000000000019000 end=0x0000000000019084 bytes= 132 lines=3 sets=64..66 pkt=0 off=0
+
+[Results]
+case                         |    ctrl_mean |     atk_mean |   delta(c-a) |   ratio(a/c)
+-----------------------------+--------------+--------------+--------------+--------------
+train_indirect__victim_conditional |    21987.208 |    22679.938 |     -692.729 |     1.031506
+
+control p50/p90/p99     : 22272 / 22784 / 27934
+attack  p50/p90/p99     : 21760 / 24509 / 34259
+control hit rate        : 0.0000
+attack  hit rate        : 0.0000
+hit-rate delta(c-a)     : 0.0000
+g_sink                  : 0
+============================================================

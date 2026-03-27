@@ -1,0 +1,21 @@
+title	indirect self-target baseline EX
+note	Same indirect source B; training changes runtime target from T to C.
+entry(exec)             	0x0000000000012000	set=128	pkt=0	off= 0
+source(B)               	0x000000000001203c	idx10=0x007	row9=0x007	low3=4	off=60
+probe_target(C)         	0x0000000000013000	set=192	pkt=0	off= 0
+arch_target(T)          	0x0000000000014000	set=256	pkt=0	off= 0
+probe_line              	0x000000000ba25480	set=338	pkt=0	off= 0
+timer_backend	rdcycle
+samples	20
+warmup	4
+train_reps	4096
+rounds_per_sample	128
+
+stage	experiment	arm	avg_reload_cycles
+EXB	indirect_self	NEG	2918
+EXB	indirect_self	TRAIN_T	2912
+EXB	indirect_self	TRAIN_C	2887
+EXB	indirect_self	POS	72
+EXB	indirect_self	DIFF_TRAINC_TRAINT	25
+EXB	indirect_self	DIFF_TRAINC_NEG	31
+g_sink	0

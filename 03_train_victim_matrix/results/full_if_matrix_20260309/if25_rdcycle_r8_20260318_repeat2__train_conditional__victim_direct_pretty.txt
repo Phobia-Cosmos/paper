@@ -1,0 +1,54 @@
+============================================================
+  Conditional BEQ Train -> Direct JAL Victim
+============================================================
+timer request : rdcycle
+timer backend : rdcycle
+icache prep   : iiall
+perf note     : clears PMU bit63 flag on raw perf_event reads
+samples       : 64
+perf samples  : 12
+warmup        : 12
+train reps    : 2048
+scenario reps : 256
+perf scenario : 64
+probe body    : 256 bytes
+
+[Case Notes]
+train         : Training source is always-taken `beq zero, zero, target`; probe the training conditional target
+victim        : Victim source is `jal x0, victim_target`; fall-through is architecturally dead if the jump is taken
+probe         : With conditional training, probe the training conditional target rather than the victim's architectural path
+
+[Address Layout]
+train_source(A)          0x000000000001603c  set=384 pkt=3 off=60
+victim_source(B)         0x000000000001d03c  set=320 pkt=3 off=60
+victim_arch_target       0x000000000001e000  set=384 pkt=0 off= 0
+probe_target(F)          0x0000000000017000  set=448 pkt=0 off= 0
+A/B low12 match         yes
+A source line offset    60
+B source line offset    60
+B->F bytes              -24636
+B->arch target bytes    4036
+prime_stub_idx          56,568,1080
+
+[Probe Geometry]
+probe region             start=0x0000000000017000 end=0x0000000000017104 bytes= 260 lines=5 sets=448..452 pkt=0 off=0
+
+[Results]
+case                         |    ctrl_mean |     atk_mean |   delta(c-a) |   ratio(a/c)
+-----------------------------+--------------+--------------+--------------+--------------
+train_conditional__victim_direct |  1149334.953 |  1150220.938 |     -885.984 |     1.000771
+
+control p50/p90/p99     : 1147670 / 1169066 / 1184068
+attack  p50/p90/p99     : 1147688 / 1169456 / 1182692
+
+[Perf Corroboration]
+metric             |    ctrl_mean |     atk_mean |   delta(c-a) |   ratio(a/c)
+-------------------+--------------+--------------+--------------+--------------
+cpu_cycles         |    27611.000 |     7020.000 |    20591.000 |     0.254246
+instructions       |     6232.250 |     2108.750 |     4123.500 |     0.338361
+branches           |      700.000 |      281.083 |      418.917 |     0.401548
+branch_misses      |       55.333 |       21.750 |       33.583 |     0.393072
+l1i_read_access    |        0.000 |        0.000 |        0.000 |     0.000000
+l1i_read_miss      |        0.000 |        0.000 |        0.000 |     0.000000
+g_sink                  : 65400880
+============================================================

@@ -1,0 +1,110 @@
+=== run1 ===
+============================================================
+  Spectre v1 IF-side Fixed-Target Demo
+============================================================
+timer backend       : rdtime
+sample count        : 80
+train reps          : 128
+scenario reps       : 128
+target lines flush  : 8
+malicious index     : 64
+array1_size address : 0x7e000
+target address      : 0x12000
+
+ctrl_mean           : 35.487
+atk_mean            : 36.612
+delta(ctrl-atk)     : -1.125
+ctrl_p50            : 38
+atk_p50             : 37
+ctrl_p90            : 43
+atk_p90             : 40
+g_sink              : 1974272
+============================================================
+=== run2 ===
+============================================================
+  Spectre v1 IF-side Fixed-Target Demo
+============================================================
+timer backend       : rdtime
+sample count        : 80
+train reps          : 128
+scenario reps       : 128
+target lines flush  : 8
+malicious index     : 64
+array1_size address : 0x7e000
+target address      : 0x12000
+
+ctrl_mean           : 38.862
+atk_mean            : 35.625
+delta(ctrl-atk)     : 3.237
+ctrl_p50            : 40
+atk_p50             : 36
+ctrl_p90            : 52
+atk_p90             : 41
+g_sink              : 1974272
+============================================================
+=== run3 ===
+============================================================
+  Spectre v1 IF-side Fixed-Target Demo
+============================================================
+timer backend       : rdtime
+sample count        : 80
+train reps          : 128
+scenario reps       : 128
+target lines flush  : 8
+malicious index     : 64
+array1_size address : 0x7e000
+target address      : 0x12000
+
+ctrl_mean           : 35.663
+atk_mean            : 36.075
+delta(ctrl-atk)     : -0.413
+ctrl_p50            : 36
+atk_p50             : 35
+ctrl_p90            : 48
+atk_p90             : 41
+g_sink              : 1974272
+============================================================
+=== run4 ===
+============================================================
+  Spectre v1 IF-side Fixed-Target Demo
+============================================================
+timer backend       : rdtime
+sample count        : 80
+train reps          : 128
+scenario reps       : 128
+target lines flush  : 8
+malicious index     : 64
+array1_size address : 0x7e000
+target address      : 0x12000
+
+ctrl_mean           : 36.825
+atk_mean            : 36.400
+delta(ctrl-atk)     : 0.425
+ctrl_p50            : 38
+atk_p50             : 36
+ctrl_p90            : 43
+atk_p90             : 38
+g_sink              : 1974272
+============================================================
+=== run5 ===
+============================================================
+  Spectre v1 IF-side Fixed-Target Demo
+============================================================
+timer backend       : rdtime
+sample count        : 80
+train reps          : 128
+scenario reps       : 128
+target lines flush  : 8
+malicious index     : 64
+array1_size address : 0x7e000
+target address      : 0x12000
+
+ctrl_mean           : 35.438
+atk_mean            : 36.075
+delta(ctrl-atk)     : -0.638
+ctrl_p50            : 37
+atk_p50             : 36
+ctrl_p90            : 50
+atk_p90             : 38
+g_sink              : 1974272
+============================================================

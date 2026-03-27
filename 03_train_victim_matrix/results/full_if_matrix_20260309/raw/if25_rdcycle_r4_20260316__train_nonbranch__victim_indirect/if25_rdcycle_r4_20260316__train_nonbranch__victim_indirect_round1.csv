@@ -1,0 +1,37 @@
+meta,timer_request,rdcycle
+meta,timer_backend,rdcycle
+meta,icache_prepare,iiall
+meta,perf_note,clear_bit63_from_raw_perf_reads
+meta,samples,48
+meta,perf_samples,12
+meta,warmup,8
+meta,train_reps,2048
+meta,scenario_reps,256
+meta,perf_scenario_reps,64
+meta,probe_body_bytes,256
+meta,train_note,"Training source is a non-branch at line offset 60; prediction hypothesis is straight-line fetch"
+meta,victim_note,"Victim source of interest is the final `jalr x0, t0, 0`; entry code only prepares `t0`"
+meta,probe_note,"With non-branch training, probe victim fall-through after the source instruction"
+addr,train_source,0x1303c
+addr,victim_entry_exec,0x1f000
+addr,victim_source,0x1f03c
+addr,victim_arch_target,0x20000
+addr,probe_target,0x1f040
+meta,train_victim_low12_match,yes
+meta,train_source_line_offset,60
+meta,victim_source_line_offset,60
+meta,victim_to_probe_bytes,4
+meta,victim_to_arch_target_bytes,4036
+prime_stub,train_nonbranch__victim_indirect,57
+prime_stub,train_nonbranch__victim_indirect,569
+prime_stub,train_nonbranch__victim_indirect,1081
+case,name,control_mean,attack_mean,delta_control_minus_attack,ratio_attack_over_control,control_p50,attack_p50,control_p90,attack_p90
+case,train_nonbranch__victim_indirect,1137996.104167,1138232.416667,-236.312500,1.000208,1132815,1134130,1155358,1153599
+perf_case,metric,control_mean,attack_mean,delta_control_minus_attack,ratio_attack_over_control,control_p50,attack_p50,control_p90,attack_p90
+perf_case,cpu_cycles,0.000000,0.000000,0.000000,0.000000,0,0,0,0
+perf_case,instructions,1539.916667,0.000000,1539.916667,0.000000,0,0,0,0
+perf_case,branches,381.000000,0.000000,381.000000,0.000000,0,0,1854,0
+perf_case,branch_misses,47.916667,0.000000,47.916667,0.000000,0,0,224,0
+perf_case,l1i_read_access,0.000000,0.000000,0.000000,0.000000,0,0,0,0
+perf_case,l1i_read_miss,0.000000,0.000000,0.000000,0.000000,0,0,0,0
+meta,g_sink,245232688

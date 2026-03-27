@@ -1,0 +1,14 @@
+[NAME] prime_probe_histogram
+[DIR] prime_probe_histogram
+[CMD] make clean && make && timeout 20s ./hist-c906
+[BEGIN] 2026-03-15T12:55:34+08:00
+rm -f hist-c906 hist-u74
+/usr/bin/gcc -static -Os -DC906 hist.c -o hist-c906
+/usr/bin/gcc -static -Os -DU74 hist.c -o hist-u74
+hist.c: In function ‘measure_access_time’:
+hist.c:37:3: error: implicit declaration of function ‘prime’ [-Wimplicit-function-declaration]
+   37 |   prime(address);
+      |   ^~~~~
+make: *** [Makefile:11: hist-u74] Error 1
+[RC] 2
+[END] 2026-03-15T12:55:35+08:00

@@ -1,0 +1,54 @@
+i: 0x53  	 c:    S  	 hit-count:    31
+curr leak: S
+i: 0x70  	 c:    p  	 hit-count:    24
+curr leak: Sp
+i: 0x65  	 c:    e  	 hit-count:    25
+curr leak: Spe
+i: 0x63  	 c:    c  	 hit-count:    25
+curr leak: Spec
+i: 0x74  	 c:    t  	 hit-count:    24
+curr leak: Spect
+i: 0x72  	 c:    r  	 hit-count:    24
+curr leak: Spectr
+i: 0x65  	 c:    e  	 hit-count:    25
+curr leak: Spectre
+i: 0x20  	 c:       	 hit-count:    25
+curr leak: Spectre 
+i: 0x6f  	 c:    o  	 hit-count:    25
+curr leak: Spectre o
+i: 0x6e  	 c:    n  	 hit-count:    25
+curr leak: Spectre on
+i: 0x20  	 c:       	 hit-count:    22
+curr leak: Spectre on 
+i: 0x52  	 c:    R  	 hit-count:    25
+curr leak: Spectre on R
+i: 0x49  	 c:    I  	 hit-count:    29
+curr leak: Spectre on RI
+i: 0x53  	 c:    S  	 hit-count:    28
+curr leak: Spectre on RIS
+i: 0x43  	 c:    C  	 hit-count:    29
+curr leak: Spectre on RISC
+i: 0x2d  	 c:    -  	 hit-count:    22
+curr leak: Spectre on RISC-
+i: 0x56  	 c:    V  	 hit-count:    25
+curr leak: Spectre on RISC-V
+i: 0x20  	 c:       	 hit-count:    23
+curr leak: Spectre on RISC-V 
+i: 0x68  	 c:    h  	 hit-count:    25
+curr leak: Spectre on RISC-V h
+i: 0x61  	 c:    a  	 hit-count:    25
+curr leak: Spectre on RISC-V ha
+i: 0x72  	 c:    r  	 hit-count:    24
+curr leak: Spectre on RISC-V har
+i: 0x64  	 c:    d  	 hit-count:    25
+curr leak: Spectre on RISC-V hard
+i: 0x77  	 c:    w  	 hit-count:    24
+curr leak: Spectre on RISC-V hardw
+i: 0x61  	 c:    a  	 hit-count:    25
+curr leak: Spectre on RISC-V hardwa
+i: 0x72  	 c:    r  	 hit-count:    25
+curr leak: Spectre on RISC-V hardwar
+i: 0x65  	 c:    e  	 hit-count:    24
+curr leak: Spectre on RISC-V hardware
+i: 0x21  	 c:    !  	 hit-count:    22
+curr leak: Spectre on RISC-V hardware!

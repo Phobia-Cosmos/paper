@@ -1,0 +1,22 @@
+title	EX stage: nonbranch train -> ret victim
+note	Witness is one dead fall-through load from the dedicated probe line.
+train_source(A)         	0x000000000001203c	set=128	pkt=3	off=60
+victim_entry(exec)      	0x0000000000018000	set=  0	pkt=0	off= 0
+victim_source(B)        	0x000000000001803c	set=  0	pkt=3	off=60
+witness(F)              	0x0000000000018040	set=  1	pkt=0	off= 0
+victim_target(T)        	0x0000000000019000	set= 64	pkt=0	off= 0
+probe_line(P)           	0x000000000001d180	set=326	pkt=0	off= 0
+low12_match(A,B)	yes
+timer_request	rdcycle
+timer_backend	rdcycle
+samples	12
+warmup	2
+train_reps	512
+rounds_per_sample	64
+
+stage	victim	group	avg_inst_ldst	avg_idu_rf_instruction	avg_reload_cycles
+EX	ret	NEG	6473	14592	2950
+EX	ret	EXP	6467	14493	2923
+EX	ret	POS	6456	14530	153
+EX	ret	DIFF_NEG_EXP	-6	-99	27
+g_sink	0

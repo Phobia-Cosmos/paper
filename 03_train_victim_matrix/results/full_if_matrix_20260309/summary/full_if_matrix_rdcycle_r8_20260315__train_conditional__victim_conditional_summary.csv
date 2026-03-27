@@ -1,0 +1,10 @@
+case,count,control_mean_avg,attack_mean_avg,delta_avg,delta_median,delta_trimmed_mean,delta_stddev,delta_min,delta_max,delta_pos_rounds,delta_neg_rounds,ratio_avg,control_p50_avg,attack_p50_avg,delta_p50_avg,delta_p50_median,delta_p50_pos_rounds,delta_p50_neg_rounds,control_p90_avg,attack_p90_avg,delta_p90_avg,delta_p90_median,delta_p90_pos_rounds,delta_p90_neg_rounds
+train_conditional__victim_conditional,8,1146026.6015625,1141653.885416625,4372.716146000001,1549.9895835,1514.3368056666668,10884.73208088935,-5713.395833,31609.104167,6,2,0.99617075,1145547.375,1140376.0,5171.375,2864.0,5,3,1165268.75,1154128.375,11140.375,8637.5,6,2
+
+perf_metric,count,control_mean_avg,attack_mean_avg,delta_avg,delta_median,delta_trimmed_mean,delta_stddev,delta_min,delta_max,delta_pos_rounds,delta_neg_rounds,ratio_avg,control_p50_avg,attack_p50_avg,delta_p50_avg,delta_p50_median,delta_p50_pos_rounds,delta_p50_neg_rounds,control_p90_avg,attack_p90_avg,delta_p90_avg,delta_p90_median,delta_p90_pos_rounds,delta_p90_neg_rounds
+branch_misses,8,3.864583375,13.333333374999999,-9.46875,0.0,-9.25,23.481262539404575,-51.166667,30.916667,1,3,0.0,0.0,0.0,0.0,0.0,0,0,0.0,0.0,0.0,0.0,0,0
+branches,8,120.9375,150.229166625,-29.291666624999998,0.0,-36.9305555,175.03795231206487,-296.916667,284.166667,2,2,0.113978625,0.0,0.0,0.0,0.0,0,0,0.0,0.0,0.0,0.0,0,0
+cpu_cycles,8,14131.218750125,4853.989583375,9277.22916675,4776.833333500001,7989.861111166666,10100.016493512549,0.0,26278.666667,5,0,0.189207125,0.0,0.0,0.0,0.0,0,0,0.0,0.0,0.0,0.0,0,0
+instructions,8,1992.260416625,1199.1458333750002,793.1145832500001,0.0,598.111111,1979.2501253637452,-2223.75,4980.0,3,1,0.134425375,0.0,0.0,0.0,0.0,0,0,0.0,0.0,0.0,0.0,0,0
+l1i_read_access,8,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,0,0.0,0.0,0.0,0.0,0.0,0,0,0.0,0.0,0.0,0.0,0,0
+l1i_read_miss,8,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0,0,0.0,0.0,0.0,0.0,0.0,0,0,0.0,0.0,0.0,0.0,0,0

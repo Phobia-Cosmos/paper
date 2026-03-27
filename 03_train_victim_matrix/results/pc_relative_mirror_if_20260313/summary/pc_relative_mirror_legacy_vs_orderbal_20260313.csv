@@ -1,0 +1,11 @@
+case,legacy_delta_median,legacy_pos_rounds,legacy_neg_rounds,legacy_p50_delta_avg,orderbal_delta_median,orderbal_pos_rounds,orderbal_neg_rounds,orderbal_p50_delta_avg,delta_median_change
+train_conditional__victim_conditional,7.9166665,8,0,6.875,0.4375,5,3,0.375,-7.4791665
+train_conditional__victim_direct,9.8333335,8,0,7.375,-1.1666665,2,6,-0.75,-11.0
+train_conditional__victim_indirect,6.0416665,8,0,5.75,-0.1666665,4,4,-3.125,-6.208333
+train_conditional__victim_nonbranch,5.5,7,1,4.875,-0.208333,4,4,-0.625,-5.708333
+train_conditional__victim_ret,8.8125,8,0,6.625,0.5625,5,3,0.875,-8.25
+train_direct__victim_conditional,7.0416665,8,0,5.125,-0.2291665,4,4,-0.625,-7.270833
+train_direct__victim_direct,2.5,7,1,4.75,0.604167,5,3,-0.875,-1.895833
+train_direct__victim_indirect,9.1875,7,0,7.0,-2.2708335,2,6,-1.875,-11.4583335
+train_direct__victim_nonbranch,3.875,7,1,7.0,1.75,5,3,0.125,-2.125
+train_direct__victim_ret,6.604167,7,1,6.125,-0.6458335,2,5,-0.25,-7.2500005000000005

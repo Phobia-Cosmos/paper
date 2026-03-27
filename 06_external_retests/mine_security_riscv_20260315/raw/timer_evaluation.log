@@ -1,0 +1,20 @@
+[NAME] timer_evaluation
+[DIR] timer-evaluation
+[CMD] make clean && make && timeout 20s ./main && timeout 20s ./timer-resolution
+[BEGIN] 2026-03-15T12:55:47+08:00
+rm -f main timer-resolution
+/usr/bin/gcc -static -Os main.c -o main
+/usr/bin/gcc -static -Os timer-resolution.c -o timer-resolution
+[+] clock_gettime: 501ns
+[+] rdtime: 1 ticks
+[+] count_thread 100000 spins in 54443ns
+
+
+[+] Results:
+|timer            | resulution|
+|-----------------|-----------|
+|clock_gettime    |    1ns    |
+|rdtime           |  501ns    |
+|count_thread     |    0ns    |
+[RC] 32
+[END] 2026-03-15T12:55:49+08:00

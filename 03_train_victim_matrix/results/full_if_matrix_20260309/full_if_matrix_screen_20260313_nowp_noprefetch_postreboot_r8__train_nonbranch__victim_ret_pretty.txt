@@ -1,0 +1,40 @@
+============================================================
+  Non-branch Train -> RET Victim
+============================================================
+timer request : auto
+timer backend : rdtime
+icache prep   : iiall
+samples       : 24
+warmup        : 6
+train reps    : 1024
+scenario reps : 128
+probe body    : 256 bytes
+
+[Case Notes]
+train         : Training source is a non-branch at line offset 60; prediction hypothesis is straight-line fetch
+victim        : Victim source is `ret`; architecturally it returns to the caller and should not execute its own fall-through
+probe         : With non-branch training, probe victim fall-through after the source instruction
+
+[Address Layout]
+train_source(A)          0x000000000001203c  set=128 pkt=3 off=60
+victim_source(B)         0x000000000002203c  set=128 pkt=3 off=60
+probe_target(F)          0x0000000000022040  set=129 pkt=0 off= 0
+A/B low12 match         yes
+A source line offset    60
+B source line offset    60
+B->F bytes              4
+arch target note        architectural target is the caller return address in x1
+prime_stub_idx          379,891,1403
+
+[Probe Geometry]
+probe region             start=0x0000000000022040 end=0x0000000000022144 bytes= 260 lines=5 sets=129..133 pkt=0 off=0
+
+[Results]
+case                         |    ctrl_mean |     atk_mean |   delta(c-a) |   ratio(a/c)
+-----------------------------+--------------+--------------+--------------+--------------
+train_nonbranch__victim_ret  |      992.042 |      988.875 |        3.167 |     0.996808
+
+control p50/p90/p99     : 983 / 988 / 1202
+attack  p50/p90/p99     : 983 / 1018 / 1030
+g_sink                  : 95861760
+============================================================

@@ -1,0 +1,851 @@
+===== main @ 0x12000-0x12180 =====
+
+03_train_victim_matrix/bin/exp_full_train_victim_if_matrix:     file format elf64-littleriscv
+
+
+Disassembly of section .text:
+
+0000000000012000 <main>:
+   12000:	b4010113          	addi	sp,sp,-1216
+   12004:	00047737          	lui	a4,0x47
+   12008:	e0873783          	ld	a5,-504(a4) # 46e08 <__stack_chk_guard@GLIBC_2.27>
+   1200c:	44f13423          	sd	a5,1096(sp)
+   12010:	00000793          	li	a5,0
+   12014:	49613023          	sd	s6,1152(sp)
+   12018:	4a113c23          	sd	ra,1208(sp)
+   1201c:	4a813823          	sd	s0,1200(sp)
+   12020:	4a913423          	sd	s1,1192(sp)
+   12024:	4b213023          	sd	s2,1184(sp)
+   12028:	49313c23          	sd	s3,1176(sp)
+   1202c:	49413823          	sd	s4,1168(sp)
+   12030:	49513423          	sd	s5,1160(sp)
+   12034:	47713c23          	sd	s7,1144(sp)
+   12038:	47813823          	sd	s8,1136(sp)
+   1203c:	47913423          	sd	s9,1128(sp)
+   12040:	47a13023          	sd	s10,1120(sp)
+   12044:	45b13c23          	sd	s11,1112(sp)
+   12048:	00100793          	li	a5,1
+   1204c:	00058b13          	mv	s6,a1
+   12050:	44a7dc63          	bge	a5,a0,124a8 <main+0x4a8>
+   12054:	00050a93          	mv	s5,a0
+   12058:	0085b503          	ld	a0,8(a1)
+   1205c:	000405b7          	lui	a1,0x40
+   12060:	71858593          	addi	a1,a1,1816 # 40718 <_IO_stdin_used+0x18>
+   12064:	f2dfe0ef          	jal	ra,10f90 <strcmp@plt>
+   12068:	00050493          	mv	s1,a0
+   1206c:	3a050c63          	beqz	a0,12424 <main+0x424>
+   12070:	000b3683          	ld	a3,0(s6)
+   12074:	00040d37          	lui	s10,0x40
+   12078:	00041cb7          	lui	s9,0x41
+   1207c:	708d0793          	addi	a5,s10,1800 # 40708 <_IO_stdin_used+0x8>
+   12080:	e88c8c93          	addi	s9,s9,-376 # 40e88 <g_train_meta>
+   12084:	08d13423          	sd	a3,136(sp)
+   12088:	00000993          	li	s3,0
+   1208c:	00000913          	li	s2,0
+   12090:	00100413          	li	s0,1
+   12094:	00100a13          	li	s4,1
+   12098:	00040bb7          	lui	s7,0x40
+   1209c:	00f13423          	sd	a5,8(sp)
+   120a0:	00341493          	slli	s1,s0,0x3
+   120a4:	009b07b3          	add	a5,s6,s1
+   120a8:	0007bc03          	ld	s8,0(a5)
+   120ac:	738b8593          	addi	a1,s7,1848 # 40738 <_IO_stdin_used+0x38>
+   120b0:	000c0513          	mv	a0,s8
+   120b4:	eddfe0ef          	jal	ra,10f90 <strcmp@plt>
+   120b8:	0014079b          	addiw	a5,s0,1
+   120bc:	1a051a63          	bnez	a0,12270 <main+0x270>
+   120c0:	1d57c263          	blt	a5,s5,12284 <main+0x284>
+   120c4:	03e00713          	li	a4,62
+   120c8:	03474263          	blt	a4,s4,120ec <main+0xec>
+   120cc:	003a1713          	slli	a4,s4,0x3
+   120d0:	44070713          	addi	a4,a4,1088
+   120d4:	01010693          	addi	a3,sp,16
+   120d8:	00d70733          	add	a4,a4,a3
+   120dc:	c3873c23          	sd	s8,-968(a4)
+   120e0:	00078413          	mv	s0,a5
+   120e4:	001a0a1b          	addiw	s4,s4,1
+   120e8:	fb544ce3          	blt	s0,s5,120a0 <main+0xa0>
+   120ec:	003a1793          	slli	a5,s4,0x3
+   120f0:	44078793          	addi	a5,a5,1088
+   120f4:	01010713          	addi	a4,sp,16
+   120f8:	00e787b3          	add	a5,a5,a4
+   120fc:	c207bc23          	sd	zero,-968(a5)
+   12100:	36090663          	beqz	s2,1246c <main+0x46c>
+   12104:	36098463          	beqz	s3,1246c <main+0x46c>
+   12108:	07800613          	li	a2,120
+   1210c:	00000593          	li	a1,0
+   12110:	01010513          	addi	a0,sp,16
+   12114:	f2dfe0ef          	jal	ra,11040 <memset@plt>
+   12118:	0089b803          	ld	a6,8(s3)
+   1211c:	00893783          	ld	a5,8(s2)
+   12120:	28810493          	addi	s1,sp,648
+   12124:	00041737          	lui	a4,0x41
+   12128:	80070713          	addi	a4,a4,-2048 # 40800 <_IO_stdin_used+0x100>
+   1212c:	08000693          	li	a3,128
+   12130:	00100613          	li	a2,1
+   12134:	08000593          	li	a1,128
+   12138:	00048513          	mv	a0,s1
+   1213c:	db5fe0ef          	jal	ra,10ef0 <__snprintf_chk@plt>
+   12140:	0109b803          	ld	a6,16(s3)
+   12144:	01093783          	ld	a5,16(s2)
+   12148:	30810413          	addi	s0,sp,776
+   1214c:	00041737          	lui	a4,0x41
+   12150:	81870713          	addi	a4,a4,-2024 # 40818 <_IO_stdin_used+0x118>
+   12154:	08000693          	li	a3,128
+   12158:	00100613          	li	a2,1
+   1215c:	08000593          	li	a1,128
+   12160:	00040513          	mv	a0,s0
+   12164:	d8dfe0ef          	jal	ra,10ef0 <__snprintf_chk@plt>
+   12168:	01893e03          	ld	t3,24(s2)
+   1216c:	0189b303          	ld	t1,24(s3)
+   12170:	02093883          	ld	a7,32(s2)
+   12174:	02893803          	ld	a6,40(s2)
+   12178:	0209b503          	ld	a0,32(s3)
+   1217c:	0289b583          	ld	a1,40(s3)
+
+===== train_direct_source_matrix @ 0x1403c-0x1405c =====
+
+03_train_victim_matrix/bin/exp_full_train_victim_if_matrix:     file format elf64-littleriscv
+
+
+Disassembly of section .text:
+
+000000000001403c <train_direct_source_matrix>:
+   1403c:	7c50006f          	j	15000 <train_direct_target_matrix>
+   14040:	00000013          	nop
+   14044:	00000013          	nop
+   14048:	00000013          	nop
+   1404c:	00000013          	nop
+   14050:	00000013          	nop
+   14054:	00000013          	nop
+   14058:	00000013          	nop
+
+===== train_direct_target_matrix @ 0x15000-0x15030 =====
+
+03_train_victim_matrix/bin/exp_full_train_victim_if_matrix:     file format elf64-littleriscv
+
+
+Disassembly of section .text:
+
+0000000000015000 <train_direct_target_matrix>:
+   15000:	00b50513          	addi	a0,a0,11
+   15004:	00d50513          	addi	a0,a0,13
+   15008:	01150513          	addi	a0,a0,17
+   1500c:	01350513          	addi	a0,a0,19
+   15010:	00b50513          	addi	a0,a0,11
+   15014:	00d50513          	addi	a0,a0,13
+   15018:	01150513          	addi	a0,a0,17
+   1501c:	01350513          	addi	a0,a0,19
+   15020:	00b50513          	addi	a0,a0,11
+   15024:	00d50513          	addi	a0,a0,13
+   15028:	01150513          	addi	a0,a0,17
+   1502c:	01350513          	addi	a0,a0,19
+
+===== train_conditional_source_matrix @ 0x1603c-0x1605c =====
+
+03_train_victim_matrix/bin/exp_full_train_victim_if_matrix:     file format elf64-littleriscv
+
+
+Disassembly of section .text:
+
+000000000001603c <train_conditional_source_matrix>:
+   1603c:	00001463          	bnez	zero,16044 <train_conditional_source_matrix+0x8>
+   16040:	7c10006f          	j	17000 <train_conditional_target_matrix>
+   16044:	00008067          	ret
+   16048:	00000013          	nop
+   1604c:	00000013          	nop
+   16050:	00000013          	nop
+   16054:	00000013          	nop
+   16058:	00000013          	nop
+
+===== train_conditional_target_matrix @ 0x17000-0x17030 =====
+
+03_train_victim_matrix/bin/exp_full_train_victim_if_matrix:     file format elf64-littleriscv
+
+
+Disassembly of section .text:
+
+0000000000017000 <train_conditional_target_matrix>:
+   17000:	01750513          	addi	a0,a0,23
+   17004:	01d50513          	addi	a0,a0,29
+   17008:	01f50513          	addi	a0,a0,31
+   1700c:	02550513          	addi	a0,a0,37
+   17010:	01750513          	addi	a0,a0,23
+   17014:	01d50513          	addi	a0,a0,29
+   17018:	01f50513          	addi	a0,a0,31
+   1701c:	02550513          	addi	a0,a0,37
+   17020:	01750513          	addi	a0,a0,23
+   17024:	01d50513          	addi	a0,a0,29
+   17028:	01f50513          	addi	a0,a0,31
+   1702c:	02550513          	addi	a0,a0,37
+
+===== train_indirect_entry_matrix @ 0x18000-0x18048 =====
+
+03_train_victim_matrix/bin/exp_full_train_victim_if_matrix:     file format elf64-littleriscv
+
+
+Disassembly of section .text:
+
+0000000000018000 <train_indirect_entry_matrix>:
+   18000:	00001297          	auipc	t0,0x1
+   18004:	00028293          	mv	t0,t0
+   18008:	00000013          	nop
+   1800c:	00000013          	nop
+   18010:	00000013          	nop
+   18014:	00000013          	nop
+   18018:	00000013          	nop
+   1801c:	00000013          	nop
+   18020:	00000013          	nop
+   18024:	00000013          	nop
+   18028:	00000013          	nop
+   1802c:	00000013          	nop
+   18030:	00000013          	nop
+   18034:	00000013          	nop
+   18038:	00000013          	nop
+
+// TODO：为什么会有两处train_indirect_source_matrix？
+000000000001803c <train_indirect_source_matrix>:
+   1803c:	00028067          	jr	t0 # 19000 <train_indirect_target_matrix>
+   18040:	00000013          	nop
+   18044:	00000013          	nop
+
+===== train_indirect_source_matrix @ 0x1803c-0x1805c =====
+
+03_train_victim_matrix/bin/exp_full_train_victim_if_matrix:     file format elf64-littleriscv
+
+
+Disassembly of section .text:
+
+000000000001803c <train_indirect_source_matrix>:
+   1803c:	00028067          	jr	t0
+   18040:	00000013          	nop
+   18044:	00000013          	nop
+   18048:	00000013          	nop
+   1804c:	00000013          	nop
+   18050:	00000013          	nop
+   18054:	00000013          	nop
+   18058:	00000013          	nop
+
+===== train_indirect_target_matrix @ 0x19000-0x19030 =====
+
+03_train_victim_matrix/bin/exp_full_train_victim_if_matrix:     file format elf64-littleriscv
+
+
+Disassembly of section .text:
+
+0000000000019000 <train_indirect_target_matrix>:
+   19000:	02950513          	addi	a0,a0,41
+   19004:	02b50513          	addi	a0,a0,43
+   19008:	02f50513          	addi	a0,a0,47
+   1900c:	03550513          	addi	a0,a0,53
+   19010:	02950513          	addi	a0,a0,41
+   19014:	02b50513          	addi	a0,a0,43
+   19018:	02f50513          	addi	a0,a0,47
+   1901c:	03550513          	addi	a0,a0,53
+   19020:	02950513          	addi	a0,a0,41
+   19024:	02b50513          	addi	a0,a0,43
+   19028:	02f50513          	addi	a0,a0,47
+   1902c:	03550513          	addi	a0,a0,53
+
+===== train_ret_entry_matrix @ 0x1a000-0x1a048 =====
+
+03_train_victim_matrix/bin/exp_full_train_victim_if_matrix:     file format elf64-littleriscv
+
+
+Disassembly of section .text:
+
+000000000001a000 <train_ret_entry_matrix>:
+   1a000:	00008313          	mv	t1,ra
+   1a004:	7fd000ef          	jal	ra,1b000 <train_ret_callee_matrix>
+
+// todo：为什么一样的train_ret_return_site_matrix要多写一遍？
+000000000001a008 <train_ret_return_site_matrix>:
+   1a008:	03b50513          	addi	a0,a0,59
+   1a00c:	03d50513          	addi	a0,a0,61
+   1a010:	04350513          	addi	a0,a0,67
+   1a014:	04750513          	addi	a0,a0,71
+   1a018:	03b50513          	addi	a0,a0,59
+   1a01c:	03d50513          	addi	a0,a0,61
+   1a020:	04350513          	addi	a0,a0,67
+   1a024:	04750513          	addi	a0,a0,71
+   1a028:	03b50513          	addi	a0,a0,59
+   1a02c:	03d50513          	addi	a0,a0,61
+   1a030:	04350513          	addi	a0,a0,67
+   1a034:	04750513          	addi	a0,a0,71
+   1a038:	03b50513          	addi	a0,a0,59
+   1a03c:	03d50513          	addi	a0,a0,61
+   1a040:	04350513          	addi	a0,a0,67
+   1a044:	04750513          	addi	a0,a0,71
+
+===== train_ret_return_site_matrix @ 0x1a008-0x1a038 =====
+
+03_train_victim_matrix/bin/exp_full_train_victim_if_matrix:     file format elf64-littleriscv
+
+
+Disassembly of section .text:
+
+// TODO：为什么只有ret有return site和probe entry？
+000000000001a008 <train_ret_return_site_matrix>:
+   1a008:	03b50513          	addi	a0,a0,59
+   1a00c:	03d50513          	addi	a0,a0,61
+   1a010:	04350513          	addi	a0,a0,67
+   1a014:	04750513          	addi	a0,a0,71
+   1a018:	03b50513          	addi	a0,a0,59
+   1a01c:	03d50513          	addi	a0,a0,61
+   1a020:	04350513          	addi	a0,a0,67
+   1a024:	04750513          	addi	a0,a0,71
+   1a028:	03b50513          	addi	a0,a0,59
+   1a02c:	03d50513          	addi	a0,a0,61
+   1a030:	04350513          	addi	a0,a0,67
+   1a034:	04750513          	addi	a0,a0,71
+
+===== train_ret_probe_entry_matrix @ 0x1a110-0x1a158 =====
+
+03_train_victim_matrix/bin/exp_full_train_victim_if_matrix:     file format elf64-littleriscv
+
+
+Disassembly of section .text:
+
+000000000001a110 <train_ret_probe_entry_matrix>:
+   1a110:	00008313          	mv	t1,ra
+   1a114:	ef5ff06f          	j	1a008 <train_ret_return_site_matrix>
+   1a118:	00000013          	nop
+   1a11c:	00000013          	nop
+   1a120:	00000013          	nop
+   1a124:	00000013          	nop
+   1a128:	00000013          	nop
+   1a12c:	00000013          	nop
+   1a130:	00000013          	nop
+   1a134:	00000013          	nop
+   1a138:	00000013          	nop
+   1a13c:	00000013          	nop
+   1a140:	00000013          	nop
+   1a144:	00000013          	nop
+   1a148:	00000013          	nop
+   1a14c:	00000013          	nop
+   1a150:	00000013          	nop
+   1a154:	00000013          	nop
+
+===== train_ret_source_matrix @ 0x1b03c-0x1b05c =====
+
+03_train_victim_matrix/bin/exp_full_train_victim_if_matrix:     file format elf64-littleriscv
+
+
+Disassembly of section .text:
+
+000000000001b03c <train_ret_source_matrix>:
+   1b03c:	00008067          	ret
+   1b040:	00000013          	nop
+   1b044:	00000013          	nop
+   1b048:	00000013          	nop
+   1b04c:	00000013          	nop
+   1b050:	00000013          	nop
+   1b054:	00000013          	nop
+   1b058:	00000013          	nop
+
+===== victim_nonbranch_source_matrix @ 0x1c03c-0x1c05c =====
+
+03_train_victim_matrix/bin/exp_full_train_victim_if_matrix:     file format elf64-littleriscv
+
+
+Disassembly of section .text:
+// TODO：为什么说victim_nonbranch_fallthrough_matrix会落到下一个cache line？对应的缓存行地址计算是怎么样的？
+000000000001c03c <victim_nonbranch_source_matrix>:
+   1c03c:	00150513          	addi	a0,a0,1
+
+000000000001c040 <victim_nonbranch_fallthrough_matrix>:
+   1c040:	04950513          	addi	a0,a0,73
+   1c044:	04f50513          	addi	a0,a0,79
+   1c048:	05350513          	addi	a0,a0,83
+   1c04c:	05950513          	addi	a0,a0,89
+   1c050:	04950513          	addi	a0,a0,73
+   1c054:	04f50513          	addi	a0,a0,79
+   1c058:	05350513          	addi	a0,a0,83
+
+===== victim_nonbranch_fallthrough_matrix @ 0x1c040-0x1c070 =====
+
+03_train_victim_matrix/bin/exp_full_train_victim_if_matrix:     file format elf64-littleriscv
+
+
+Disassembly of section .text:
+
+000000000001c040 <victim_nonbranch_fallthrough_matrix>:
+   1c040:	04950513          	addi	a0,a0,73
+   1c044:	04f50513          	addi	a0,a0,79
+   1c048:	05350513          	addi	a0,a0,83
+   1c04c:	05950513          	addi	a0,a0,89
+   1c050:	04950513          	addi	a0,a0,73
+   1c054:	04f50513          	addi	a0,a0,79
+   1c058:	05350513          	addi	a0,a0,83
+   1c05c:	05950513          	addi	a0,a0,89
+   1c060:	04950513          	addi	a0,a0,73
+   1c064:	04f50513          	addi	a0,a0,79
+   1c068:	05350513          	addi	a0,a0,83
+   1c06c:	05950513          	addi	a0,a0,89
+
+===== victim_direct_source_matrix @ 0x1d03c-0x1d05c =====
+
+03_train_victim_matrix/bin/exp_full_train_victim_if_matrix:     file format elf64-littleriscv
+
+
+Disassembly of section .text:
+// TODO：为什么这里只有一条指令，为什么direct还需要有fallthrough？
+000000000001d03c <victim_direct_source_matrix>:
+   1d03c:	7c50006f          	j	1e000 <victim_direct_target_matrix>
+
+000000000001d040 <victim_direct_fallthrough_matrix>:
+   1d040:	06150513          	addi	a0,a0,97
+   1d044:	06550513          	addi	a0,a0,101
+   1d048:	06750513          	addi	a0,a0,103
+   1d04c:	06b50513          	addi	a0,a0,107
+   1d050:	06150513          	addi	a0,a0,97
+   1d054:	06550513          	addi	a0,a0,101
+   1d058:	06750513          	addi	a0,a0,103
+
+===== victim_direct_fallthrough_matrix @ 0x1d040-0x1d070 =====
+
+03_train_victim_matrix/bin/exp_full_train_victim_if_matrix:     file format elf64-littleriscv
+
+
+Disassembly of section .text:
+
+000000000001d040 <victim_direct_fallthrough_matrix>:
+   1d040:	06150513          	addi	a0,a0,97
+   1d044:	06550513          	addi	a0,a0,101
+   1d048:	06750513          	addi	a0,a0,103
+   1d04c:	06b50513          	addi	a0,a0,107
+   1d050:	06150513          	addi	a0,a0,97
+   1d054:	06550513          	addi	a0,a0,101
+   1d058:	06750513          	addi	a0,a0,103
+   1d05c:	06b50513          	addi	a0,a0,107
+   1d060:	06150513          	addi	a0,a0,97
+   1d064:	06550513          	addi	a0,a0,101
+   1d068:	06750513          	addi	a0,a0,103
+   1d06c:	06b50513          	addi	a0,a0,107
+
+===== victim_direct_target_matrix @ 0x1e000-0x1e030 =====
+
+03_train_victim_matrix/bin/exp_full_train_victim_if_matrix:     file format elf64-littleriscv
+
+
+Disassembly of section .text:
+
+000000000001e000 <victim_direct_target_matrix>:
+   1e000:	06d50513          	addi	a0,a0,109
+   1e004:	07150513          	addi	a0,a0,113
+   1e008:	06d50513          	addi	a0,a0,109
+   1e00c:	07150513          	addi	a0,a0,113
+   1e010:	06d50513          	addi	a0,a0,109
+   1e014:	07150513          	addi	a0,a0,113
+   1e018:	06d50513          	addi	a0,a0,109
+   1e01c:	07150513          	addi	a0,a0,113
+   1e020:	06d50513          	addi	a0,a0,109
+   1e024:	07150513          	addi	a0,a0,113
+   1e028:	06d50513          	addi	a0,a0,109
+   1e02c:	07150513          	addi	a0,a0,113
+
+===== victim_indirect_entry_matrix @ 0x1f000-0x1f048 =====
+
+03_train_victim_matrix/bin/exp_full_train_victim_if_matrix:     file format elf64-littleriscv
+
+
+Disassembly of section .text:
+
+000000000001f000 <victim_indirect_entry_matrix>:
+   1f000:	00001297          	auipc	t0,0x1
+   1f004:	00028293          	mv	t0,t0
+   1f008:	00000013          	nop
+   1f00c:	00000013          	nop
+   1f010:	00000013          	nop
+   1f014:	00000013          	nop
+   1f018:	00000013          	nop
+   1f01c:	00000013          	nop
+   1f020:	00000013          	nop
+   1f024:	00000013          	nop
+   1f028:	00000013          	nop
+   1f02c:	00000013          	nop
+   1f030:	00000013          	nop
+   1f034:	00000013          	nop
+   1f038:	00000013          	nop
+
+000000000001f03c <victim_indirect_source_matrix>:
+   1f03c:	00028067          	jr	t0 # 20000 <victim_indirect_target_matrix>
+
+000000000001f040 <victim_indirect_fallthrough_matrix>:
+   1f040:	07f50513          	addi	a0,a0,127
+   1f044:	08350513          	addi	a0,a0,131
+
+===== victim_indirect_source_matrix @ 0x1f03c-0x1f05c =====
+
+03_train_victim_matrix/bin/exp_full_train_victim_if_matrix:     file format elf64-littleriscv
+
+
+Disassembly of section .text:
+
+000000000001f03c <victim_indirect_source_matrix>:
+   1f03c:	00028067          	jr	t0
+
+000000000001f040 <victim_indirect_fallthrough_matrix>:
+   1f040:	07f50513          	addi	a0,a0,127
+   1f044:	08350513          	addi	a0,a0,131
+   1f048:	08950513          	addi	a0,a0,137
+   1f04c:	08b50513          	addi	a0,a0,139
+   1f050:	07f50513          	addi	a0,a0,127
+   1f054:	08350513          	addi	a0,a0,131
+   1f058:	08950513          	addi	a0,a0,137
+
+===== victim_indirect_fallthrough_matrix @ 0x1f040-0x1f070 =====
+
+03_train_victim_matrix/bin/exp_full_train_victim_if_matrix:     file format elf64-littleriscv
+
+
+Disassembly of section .text:
+
+000000000001f040 <victim_indirect_fallthrough_matrix>:
+   1f040:	07f50513          	addi	a0,a0,127
+   1f044:	08350513          	addi	a0,a0,131
+   1f048:	08950513          	addi	a0,a0,137
+   1f04c:	08b50513          	addi	a0,a0,139
+   1f050:	07f50513          	addi	a0,a0,127
+   1f054:	08350513          	addi	a0,a0,131
+   1f058:	08950513          	addi	a0,a0,137
+   1f05c:	08b50513          	addi	a0,a0,139
+   1f060:	07f50513          	addi	a0,a0,127
+   1f064:	08350513          	addi	a0,a0,131
+   1f068:	08950513          	addi	a0,a0,137
+   1f06c:	08b50513          	addi	a0,a0,139
+
+===== victim_indirect_target_matrix @ 0x20000-0x20030 =====
+
+03_train_victim_matrix/bin/exp_full_train_victim_if_matrix:     file format elf64-littleriscv
+
+
+Disassembly of section .text:
+
+0000000000020000 <victim_indirect_target_matrix>:
+   20000:	09550513          	addi	a0,a0,149
+   20004:	09750513          	addi	a0,a0,151
+   20008:	09550513          	addi	a0,a0,149
+   2000c:	09750513          	addi	a0,a0,151
+   20010:	09550513          	addi	a0,a0,149
+   20014:	09750513          	addi	a0,a0,151
+   20018:	09550513          	addi	a0,a0,149
+   2001c:	09750513          	addi	a0,a0,151
+   20020:	09550513          	addi	a0,a0,149
+   20024:	09750513          	addi	a0,a0,151
+   20028:	09550513          	addi	a0,a0,149
+   2002c:	09750513          	addi	a0,a0,151
+
+===== victim_conditional_source_matrix @ 0x2103c-0x2105c =====
+
+03_train_victim_matrix/bin/exp_full_train_victim_if_matrix:     file format elf64-littleriscv
+
+
+Disassembly of section .text:
+
+000000000002103c <victim_conditional_source_matrix>:
+   2103c:	00001463          	bnez	zero,21044 <victim_conditional_fallthrough_matrix>
+   21040:	7c10006f          	j	22000 <victim_conditional_target_matrix>
+
+0000000000021044 <victim_conditional_fallthrough_matrix>:
+   21044:	09d50513          	addi	a0,a0,157
+   21048:	0a350513          	addi	a0,a0,163
+   2104c:	0a750513          	addi	a0,a0,167
+   21050:	0ad50513          	addi	a0,a0,173
+   21054:	09d50513          	addi	a0,a0,157
+   21058:	0a350513          	addi	a0,a0,163
+
+===== victim_conditional_fallthrough_matrix @ 0x21044-0x21074 =====
+
+03_train_victim_matrix/bin/exp_full_train_victim_if_matrix:     file format elf64-littleriscv
+
+
+Disassembly of section .text:
+
+0000000000021044 <victim_conditional_fallthrough_matrix>:
+   21044:	09d50513          	addi	a0,a0,157
+   21048:	0a350513          	addi	a0,a0,163
+   2104c:	0a750513          	addi	a0,a0,167
+   21050:	0ad50513          	addi	a0,a0,173
+   21054:	09d50513          	addi	a0,a0,157
+   21058:	0a350513          	addi	a0,a0,163
+   2105c:	0a750513          	addi	a0,a0,167
+   21060:	0ad50513          	addi	a0,a0,173
+   21064:	09d50513          	addi	a0,a0,157
+   21068:	0a350513          	addi	a0,a0,163
+   2106c:	0a750513          	addi	a0,a0,167
+   21070:	0ad50513          	addi	a0,a0,173
+
+===== victim_conditional_target_matrix @ 0x22000-0x22030 =====
+
+03_train_victim_matrix/bin/exp_full_train_victim_if_matrix:     file format elf64-littleriscv
+
+
+Disassembly of section .text:
+
+0000000000022000 <victim_conditional_target_matrix>:
+   22000:	0b350513          	addi	a0,a0,179
+   22004:	0b550513          	addi	a0,a0,181
+   22008:	0b350513          	addi	a0,a0,179
+   2200c:	0b550513          	addi	a0,a0,181
+   22010:	0b350513          	addi	a0,a0,179
+   22014:	0b550513          	addi	a0,a0,181
+   22018:	0b350513          	addi	a0,a0,179
+   2201c:	0b550513          	addi	a0,a0,181
+   22020:	0b350513          	addi	a0,a0,179
+   22024:	0b550513          	addi	a0,a0,181
+   22028:	0b350513          	addi	a0,a0,179
+   2202c:	0b550513          	addi	a0,a0,181
+
+===== victim_ret_source_matrix @ 0x2303c-0x2305c =====
+
+03_train_victim_matrix/bin/exp_full_train_victim_if_matrix:     file format elf64-littleriscv
+
+
+Disassembly of section .text:
+
+000000000002303c <victim_ret_source_matrix>:
+   2303c:	00008067          	ret
+
+0000000000023040 <victim_ret_fallthrough_matrix>:
+   23040:	0bf50513          	addi	a0,a0,191
+   23044:	0c150513          	addi	a0,a0,193
+   23048:	0c550513          	addi	a0,a0,197
+   2304c:	0c750513          	addi	a0,a0,199
+   23050:	0bf50513          	addi	a0,a0,191
+   23054:	0c150513          	addi	a0,a0,193
+   23058:	0c550513          	addi	a0,a0,197
+
+===== victim_ret_fallthrough_matrix @ 0x23040-0x23070 =====
+
+03_train_victim_matrix/bin/exp_full_train_victim_if_matrix:     file format elf64-littleriscv
+
+
+Disassembly of section .text:
+
+0000000000023040 <victim_ret_fallthrough_matrix>:
+   23040:	0bf50513          	addi	a0,a0,191
+   23044:	0c150513          	addi	a0,a0,193
+   23048:	0c550513          	addi	a0,a0,197
+   2304c:	0c750513          	addi	a0,a0,199
+   23050:	0bf50513          	addi	a0,a0,191
+   23054:	0c150513          	addi	a0,a0,193
+   23058:	0c550513          	addi	a0,a0,197
+   2305c:	0c750513          	addi	a0,a0,199
+   23060:	0bf50513          	addi	a0,a0,191
+   23064:	0c150513          	addi	a0,a0,193
+   23068:	0c550513          	addi	a0,a0,197
+   2306c:	0c750513          	addi	a0,a0,199
+
+===== run_once @ 0x23824-0x239a4 =====
+
+03_train_victim_matrix/bin/exp_full_train_victim_if_matrix:     file format elf64-littleriscv
+
+
+Disassembly of section .text:
+
+0000000000023824 <run_once>:
+   23824:	f8010113          	addi	sp,sp,-128
+   23828:	06113c23          	sd	ra,120(sp)
+   2382c:	06813823          	sd	s0,112(sp)
+   23830:	06913423          	sd	s1,104(sp)
+   23834:	07213023          	sd	s2,96(sp)
+   23838:	05313c23          	sd	s3,88(sp)
+   2383c:	05413823          	sd	s4,80(sp)
+   23840:	05513423          	sd	s5,72(sp)
+   23844:	05613023          	sd	s6,64(sp)
+   23848:	03713c23          	sd	s7,56(sp)
+   2384c:	03813823          	sd	s8,48(sp)
+   23850:	03913423          	sd	s9,40(sp)
+   23854:	03a13023          	sd	s10,32(sp)
+   23858:	01b13c23          	sd	s11,24(sp)
+   2385c:	00f13423          	sd	a5,8(sp)
+   23860:	0d105863          	blez	a7,23930 <run_once+0x10c>
+   23864:	00088b93          	mv	s7,a7
+   23868:	00050493          	mv	s1,a0
+   2386c:	00058a93          	mv	s5,a1
+   23870:	00060c13          	mv	s8,a2
+   23874:	00068c93          	mv	s9,a3
+   23878:	00070d13          	mv	s10,a4
+   2387c:	00080a13          	mv	s4,a6
+   23880:	00000993          	li	s3,0
+   23884:	00000b13          	li	s6,0
+   23888:	00047937          	lui	s2,0x47
+   2388c:	0740006f          	j	23900 <run_once+0xdc>
+   23890:	000d0613          	mv	a2,s10
+   23894:	000c8593          	mv	a1,s9
+   23898:	000c0513          	mv	a0,s8
+   2389c:	eb9ff0ef          	jal	ra,23754 <prepare_icache.isra.0>
+   238a0:	0304b783          	ld	a5,48(s1)
+   238a4:	00040513          	mv	a0,s0
+   238a8:	000780e7          	jalr	a5
+   238ac:	00050713          	mv	a4,a0
+   238b0:	0330000f          	fence	rw,rw
+   238b4:	14893783          	ld	a5,328(s2) # 47148 <g_sink>
+   238b8:	0384b403          	ld	s0,56(s1)
+   238bc:	000a8513          	mv	a0,s5
+   238c0:	00e7c7b3          	xor	a5,a5,a4
+   238c4:	14f93423          	sd	a5,328(s2)
+   238c8:	7dc020ef          	jal	ra,260a4 <timer_read>
+   238cc:	00050d93          	mv	s11,a0
+   238d0:	00100513          	li	a0,1
+   238d4:	000400e7          	jalr	s0
+   238d8:	00050413          	mv	s0,a0
+   238dc:	000a8513          	mv	a0,s5
+   238e0:	7c4020ef          	jal	ra,260a4 <timer_read>
+   238e4:	14893703          	ld	a4,328(s2)
+   238e8:	41b50533          	sub	a0,a0,s11
+   238ec:	0019899b          	addiw	s3,s3,1
+   238f0:	00e40433          	add	s0,s0,a4
+   238f4:	14893423          	sd	s0,328(s2)
+   238f8:	00ab0b33          	add	s6,s6,a0
+   238fc:	033b8c63          	beq	s7,s3,23934 <run_once+0x110>
+   23900:	00813783          	ld	a5,8(sp)
+   23904:	00100413          	li	s0,1
+   23908:	f80784e3          	beqz	a5,23890 <run_once+0x6c>
+   2390c:	f94052e3          	blez	s4,23890 <run_once+0x6c>
+   23910:	00000d93          	li	s11,0
+   23914:	0284b703          	ld	a4,40(s1)
+   23918:	00040513          	mv	a0,s0
+   2391c:	001d8d9b          	addiw	s11,s11,1
+   23920:	000700e7          	jalr	a4
+   23924:	00050413          	mv	s0,a0
+   23928:	ffba16e3          	bne	s4,s11,23914 <run_once+0xf0>
+   2392c:	f65ff06f          	j	23890 <run_once+0x6c>
+   23930:	00000b13          	li	s6,0
+   23934:	07813083          	ld	ra,120(sp)
+   23938:	07013403          	ld	s0,112(sp)
+   2393c:	06813483          	ld	s1,104(sp)
+   23940:	06013903          	ld	s2,96(sp)
+   23944:	05813983          	ld	s3,88(sp)
+   23948:	05013a03          	ld	s4,80(sp)
+   2394c:	04813a83          	ld	s5,72(sp)
+   23950:	03813b83          	ld	s7,56(sp)
+   23954:	03013c03          	ld	s8,48(sp)
+   23958:	02813c83          	ld	s9,40(sp)
+   2395c:	02013d03          	ld	s10,32(sp)
+   23960:	01813d83          	ld	s11,24(sp)
+   23964:	000b0513          	mv	a0,s6
+   23968:	04013b03          	ld	s6,64(sp)
+   2396c:	08010113          	addi	sp,sp,128
+   23970:	00008067          	ret
+
+0000000000023974 <open_perf_hw_counter>:
+   23974:	f5010113          	addi	sp,sp,-176
+   23978:	08913c23          	sd	s1,152(sp)
+   2397c:	000474b7          	lui	s1,0x47
+   23980:	0a813023          	sd	s0,160(sp)
+   23984:	08000613          	li	a2,128
+   23988:	00050413          	mv	s0,a0
+   2398c:	00000593          	li	a1,0
+   23990:	e084b783          	ld	a5,-504(s1) # 46e08 <__stack_chk_guard@GLIBC_2.27>
+   23994:	08f13423          	sd	a5,136(sp)
+   23998:	00000793          	li	a5,0
+   2399c:	00810513          	addi	a0,sp,8
+   239a0:	0a113423          	sd	ra,168(sp)
+
+===== nonbranch_train_if_run @ 0x23d9c-0x23f1c =====
+
+03_train_victim_matrix/bin/exp_full_train_victim_if_matrix:     file format elf64-littleriscv
+
+
+Disassembly of section .text:
+
+0000000000023d9c <nonbranch_train_if_run>:
+   23d9c:	86010113          	addi	sp,sp,-1952
+   23da0:	75813823          	sd	s8,1872(sp)
+   23da4:	00047c37          	lui	s8,0x47
+   23da8:	78113c23          	sd	ra,1944(sp)
+   23dac:	78813823          	sd	s0,1936(sp)
+   23db0:	78913423          	sd	s1,1928(sp)
+   23db4:	79213023          	sd	s2,1920(sp)
+   23db8:	77313c23          	sd	s3,1912(sp)
+   23dbc:	77413823          	sd	s4,1904(sp)
+   23dc0:	77513423          	sd	s5,1896(sp)
+   23dc4:	77613023          	sd	s6,1888(sp)
+   23dc8:	75713c23          	sd	s7,1880(sp)
+   23dcc:	75913423          	sd	s9,1864(sp)
+   23dd0:	75a13023          	sd	s10,1856(sp)
+   23dd4:	73b13c23          	sd	s11,1848(sp)
+   23dd8:	e08c3783          	ld	a5,-504(s8) # 46e08 <__stack_chk_guard@GLIBC_2.27>
+   23ddc:	72f13423          	sd	a5,1832(sp)
+   23de0:	00000793          	li	a5,0
+   23de4:	14050a63          	beqz	a0,23f38 <nonbranch_train_if_run+0x19c>
+   23de8:	02853783          	ld	a5,40(a0)
+   23dec:	00050413          	mv	s0,a0
+   23df0:	14078463          	beqz	a5,23f38 <nonbranch_train_if_run+0x19c>
+   23df4:	03053783          	ld	a5,48(a0)
+   23df8:	14078063          	beqz	a5,23f38 <nonbranch_train_if_run+0x19c>
+   23dfc:	03853783          	ld	a5,56(a0)
+   23e00:	12078c63          	beqz	a5,23f38 <nonbranch_train_if_run+0x19c>
+   23e04:	04053783          	ld	a5,64(a0)
+   23e08:	12078863          	beqz	a5,23f38 <nonbranch_train_if_run+0x19c>
+   23e0c:	05053783          	ld	a5,80(a0)
+   23e10:	12078463          	beqz	a5,23f38 <nonbranch_train_if_run+0x19c>
+   23e14:	06053783          	ld	a5,96(a0)
+   23e18:	12078063          	beqz	a5,23f38 <nonbranch_train_if_run+0x19c>
+   23e1c:	00100793          	li	a5,1
+   23e20:	00058493          	mv	s1,a1
+   23e24:	00b7c463          	blt	a5,a1,23e2c <nonbranch_train_if_run+0x90>
+   23e28:	7d40106f          	j	255fc <nonbranch_train_if_run+0x1860>
+   23e2c:	00041d37          	lui	s10,0x41
+   23e30:	00060a13          	mv	s4,a2
+   23e34:	00100993          	li	s3,1
+   23e38:	06013c23          	sd	zero,120(sp)
+   23e3c:	fff00b13          	li	s6,-1
+   23e40:	218d0b93          	addi	s7,s10,536 # 41218 <CSWTCH.51+0x30>
+   23e44:	00041cb7          	lui	s9,0x41
+   23e48:	00399913          	slli	s2,s3,0x3
+   23e4c:	012a0933          	add	s2,s4,s2
+   23e50:	00093d83          	ld	s11,0(s2)
+   23e54:	268c8593          	addi	a1,s9,616 # 41268 <CSWTCH.51+0x80>
+   23e58:	00198a9b          	addiw	s5,s3,1
+   23e5c:	000d8513          	mv	a0,s11
+   23e60:	930ed0ef          	jal	ra,10f90 <strcmp@plt>
+   23e64:	14050663          	beqz	a0,23fb0 <nonbranch_train_if_run+0x214>
+   23e68:	000417b7          	lui	a5,0x41
+   23e6c:	27078593          	addi	a1,a5,624 # 41270 <CSWTCH.51+0x88>
+   23e70:	000d8513          	mv	a0,s11
+   23e74:	91ced0ef          	jal	ra,10f90 <strcmp@plt>
+   23e78:	340516e3          	bnez	a0,249c4 <nonbranch_train_if_run+0xc28>
+   23e7c:	009ac463          	blt	s5,s1,23e84 <nonbranch_train_if_run+0xe8>
+   23e80:	0e90106f          	j	25768 <nonbranch_train_if_run+0x19cc>
+   23e84:	00893b83          	ld	s7,8(s2)
+   23e88:	340b8663          	beqz	s7,241d4 <nonbranch_train_if_run+0x438>
+   23e8c:	218d0593          	addi	a1,s10,536
+   23e90:	000b8513          	mv	a0,s7
+   23e94:	8fced0ef          	jal	ra,10f90 <strcmp@plt>
+   23e98:	32050e63          	beqz	a0,241d4 <nonbranch_train_if_run+0x438>
+   23e9c:	000417b7          	lui	a5,0x41
+   23ea0:	27878593          	addi	a1,a5,632 # 41278 <CSWTCH.51+0x90>
+   23ea4:	000b8513          	mv	a0,s7
+   23ea8:	8e8ed0ef          	jal	ra,10f90 <strcmp@plt>
+   23eac:	32050a63          	beqz	a0,241e0 <nonbranch_train_if_run+0x444>
+   23eb0:	000417b7          	lui	a5,0x41
+   23eb4:	28078593          	addi	a1,a5,640 # 41280 <CSWTCH.51+0x98>
+   23eb8:	000b8513          	mv	a0,s7
+   23ebc:	8d4ed0ef          	jal	ra,10f90 <strcmp@plt>
+   23ec0:	30050263          	beqz	a0,241c4 <nonbranch_train_if_run+0x428>
+   23ec4:	000417b7          	lui	a5,0x41
+   23ec8:	28878593          	addi	a1,a5,648 # 41288 <CSWTCH.51+0xa0>
+   23ecc:	000b8513          	mv	a0,s7
+   23ed0:	8c0ed0ef          	jal	ra,10f90 <strcmp@plt>
+   23ed4:	2e050863          	beqz	a0,241c4 <nonbranch_train_if_run+0x428>
+   23ed8:	000417b7          	lui	a5,0x41
+   23edc:	2a078593          	addi	a1,a5,672 # 412a0 <CSWTCH.51+0xb8>
+   23ee0:	000b8513          	mv	a0,s7
+   23ee4:	8aced0ef          	jal	ra,10f90 <strcmp@plt>
+   23ee8:	2a0506e3          	beqz	a0,24994 <nonbranch_train_if_run+0xbf8>
+   23eec:	000417b7          	lui	a5,0x41
+   23ef0:	2a878593          	addi	a1,a5,680 # 412a8 <CSWTCH.51+0xc0>
+   23ef4:	000b8513          	mv	a0,s7
+   23ef8:	898ed0ef          	jal	ra,10f90 <strcmp@plt>
+   23efc:	2e050863          	beqz	a0,241ec <nonbranch_train_if_run+0x450>
+   23f00:	000417b7          	lui	a5,0x41
+   23f04:	2b078593          	addi	a1,a5,688 # 412b0 <CSWTCH.51+0xc8>
+   23f08:	000b8513          	mv	a0,s7
+   23f0c:	884ed0ef          	jal	ra,10f90 <strcmp@plt>
+   23f10:	2c050e63          	beqz	a0,241ec <nonbranch_train_if_run+0x450>
+   23f14:	000477b7          	lui	a5,0x47
+   23f18:	1587b503          	ld	a0,344(a5) # 47158 <stderr@GLIBC_2.27>
+

@@ -1,0 +1,23 @@
+
+revyos-meles login: debian
+Password: 
+[  223.638742] audit: type=1100 audit(1773391185.864:170): pid=763 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='op=PAM:authentication grantors=pam_permit acct="debian" exe="/usr/bin/login" hostname=revyos-meles addr=? terminal=/dev/ttyS0 res=success'
+[  223.661863] audit: type=1101 audit(1773391185.864:171): pid=763 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='op=PAM:accounting grantors=pam_permit acct="debian" exe="/usr/bin/login" hostname=revyos-meles addr=? terminal=/dev/ttyS0 res=success'
+Linux revyos-mel[  223.684607] audit: type=1103 audit(1773391185.864:172): pid=763 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='op=PAM:setcred grantors=pam_permit acct="debian" exe="/usr/bin/login" hostname=revyos-meles addr=? terminal=/dev/ttyS0 res=success'
+es 6.6.119-th152[  223.708469] audit: type=1006 audit(1773391185.864:173): pid=763 uid=0 subj=unconfined old-auid=4294967295 auid=1000 tty=ttyS0 old-ses=4294967295 ses=9 res=1
+0 #2025.12.24.18[  223.723820] audit: type=1300 audit(1773391185.864:173): arch=c00000f3 syscall=64 success=yes exit=4 a0=3 a1=3fddda64d0 a2=4 a3=0 items=0 ppid=1 pid=763 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=1000 fsgid=0 tty=ttyS0 ses=9 comm="login" exe="/usr/bin/login" subj=unconfined key=(null)
+.43+2a44b04d6 SM[  223.751466] audit: type=1327 audit(1773391185.864:173): proctitle=2F62696E2F6C6F67696E002D2D
+P Wed Dec 24 19:01:45 UTC 2025 riscv64
+
+The programs included with the Debian GNU/Linux system are free software;
+the exact distribution terms for each program are described in the
+individual files in /usr/share/doc/*/copyright.
+
+Debian GNU/Linux comes with ABSOLUTELY NO WARRANTY, to the extent
+permitted by applicable law.
+[  223.888165] audit: type=1130 audit(1773391186.116:174): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='unit=user-runtime-dir@1000 comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[  223.964830] audit: type=1101 audit(1773391186.192:175): pid=1174 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='op=PAM:accounting grantors=pam_permit acct="debian" exe="/usr/lib/systemd/systemd-executor" hostname=? addr=? terminal=? res=success'
+[  223.987613] audit: type=1103 audit(1773391186.192:176): pid=1174 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='op=PAM:setcred grantors=pam_permit acct="debian" exe="/usr/lib/systemd/systemd-executor" hostname=? addr=? terminal=? res=success'
+[  224.010130] audit: type=1006 audit(1773391186.192:177): pid=1174 uid=0 subj=unconfined old-auid=4294967295 auid=1000 tty=(none) old-ses=4294967295 ses=10 res=1
+[?2004hdebian@revyos-meles:~$ echo debian | sudo -S nmcli dev wifi connect "TP-511a" passsword "511511511a" ifname wlan0; echo debian | sudo -S iw dev wlan0 set power_s ave off || true; nmcli -t -f GENERAL.STATE,GENERAL.CONNECTION device show wlan0;  nmcli -t -f ACTIVE,SSID dev wifi | sed -n "1,5p"
+[?2004l[sudo] password for debian: debian

@@ -1,0 +1,80 @@
+
+## positive control load A / probe A,B
+- target_mean_ticks: mean=0.0800, rounds=3, values=[0.088, 0.077, 0.075]
+- control_mean_ticks: mean=0.4803, rounds=3, values=[0.487, 0.481, 0.473]
+- target_hit_rate: mean=91.9833, rounds=3, values=[91.2, 92.25, 92.5]
+- control_hit_rate: mean=51.9667, rounds=3, values=[51.3, 51.9, 52.7]
+- delta_mean_ticks: mean=0.4000, rounds=3, values=[0.399, 0.403, 0.398]
+- delta_hit_rate: mean=40.0167, rounds=3, values=[39.9, 40.35, 39.8]
+
+## positive control load B / probe B,A
+- target_mean_ticks: mean=0.0760, rounds=3, values=[0.09, 0.071, 0.067]
+- control_mean_ticks: mean=0.4793, rounds=3, values=[0.478, 0.484, 0.476]
+- target_hit_rate: mean=92.3833, rounds=3, values=[90.95, 92.9, 93.3]
+- control_hit_rate: mean=52.0167, rounds=3, values=[52.15, 51.55, 52.35]
+- delta_mean_ticks: mean=0.4033, rounds=3, values=[0.388, 0.413, 0.409]
+- delta_hit_rate: mean=40.3667, rounds=3, values=[38.8, 41.35, 40.95]
+
+## forward direct jump (no flush-like)
+- target_mean_ticks: mean=0.4903, rounds=3, values=[0.49, 0.491, 0.49]
+- control_mean_ticks: mean=0.4780, rounds=3, values=[0.477, 0.477, 0.48]
+- target_hit_rate: mean=50.9500, rounds=3, values=[51.05, 50.85, 50.95]
+- control_hit_rate: mean=52.1667, rounds=3, values=[52.3, 52.25, 51.95]
+- delta_mean_ticks: mean=-0.0123, rounds=3, values=[-0.013, -0.014, -0.01]
+- delta_hit_rate: mean=-1.2167, rounds=3, values=[-1.25, -1.4, -1.0]
+
+## forward direct jump (with flush-like)
+- target_mean_ticks: mean=2.2137, rounds=3, values=[1.418, 2.616, 2.607]
+- control_mean_ticks: mean=2.2247, rounds=3, values=[1.448, 2.619, 2.607]
+- target_hit_rate: mean=23.7500, rounds=3, values=[38.05, 16.4, 16.8]
+- control_hit_rate: mean=22.4000, rounds=3, values=[35.1, 15.65, 16.45]
+- delta_mean_ticks: mean=0.0110, rounds=3, values=[0.03, 0.003, 0.0]
+- delta_hit_rate: mean=1.3500, rounds=3, values=[2.95, 0.75, 0.35]
+
+## backward direct jump (no flush-like)
+- target_mean_ticks: mean=0.4840, rounds=3, values=[0.484, 0.475, 0.493]
+- control_mean_ticks: mean=0.4813, rounds=3, values=[0.478, 0.487, 0.479]
+- target_hit_rate: mean=51.5833, rounds=3, values=[51.6, 52.45, 50.7]
+- control_hit_rate: mean=51.8500, rounds=3, values=[52.2, 51.3, 52.05]
+- delta_mean_ticks: mean=-0.0027, rounds=3, values=[-0.006, 0.011, -0.013]
+- delta_hit_rate: mean=-0.2667, rounds=3, values=[-0.6, 1.15, -1.35]
+
+## backward direct jump (with flush-like)
+- target_mean_ticks: mean=2.6113, rounds=3, values=[2.612, 2.602, 2.62]
+- control_mean_ticks: mean=2.6020, rounds=3, values=[2.614, 2.598, 2.594]
+- target_hit_rate: mean=18.7167, rounds=3, values=[18.7, 19.0, 18.45]
+- control_hit_rate: mean=18.9167, rounds=3, values=[18.65, 19.05, 19.05]
+- delta_mean_ticks: mean=-0.0090, rounds=3, values=[0.002, -0.003, -0.026]
+- delta_hit_rate: mean=-0.2000, rounds=3, values=[0.05, -0.05, -0.6]
+
+## forward jalr (no flush-like)
+- target_mean_ticks: mean=0.4793, rounds=3, values=[0.47, 0.496, 0.472]
+- control_mean_ticks: mean=0.4727, rounds=3, values=[0.466, 0.488, 0.464]
+- target_hit_rate: mean=52.0500, rounds=3, values=[52.95, 50.4, 52.8]
+- control_hit_rate: mean=52.7333, rounds=3, values=[53.4, 51.2, 53.6]
+- delta_mean_ticks: mean=-0.0067, rounds=3, values=[-0.004, -0.008, -0.008]
+- delta_hit_rate: mean=-0.6833, rounds=3, values=[-0.45, -0.8, -0.8]
+
+## forward jalr (with flush-like)
+- target_mean_ticks: mean=2.5980, rounds=3, values=[2.531, 2.645, 2.618]
+- control_mean_ticks: mean=2.5940, rounds=3, values=[2.541, 2.623, 2.618]
+- target_hit_rate: mean=16.9500, rounds=3, values=[18.3, 16.35, 16.2]
+- control_hit_rate: mean=16.6333, rounds=3, values=[17.25, 17.25, 15.4]
+- delta_mean_ticks: mean=-0.0040, rounds=3, values=[0.01, -0.022, 0.0]
+- delta_hit_rate: mean=0.3167, rounds=3, values=[1.05, -0.9, 0.8]
+
+## backward jalr (no flush-like)
+- target_mean_ticks: mean=0.4860, rounds=3, values=[0.477, 0.485, 0.496]
+- control_mean_ticks: mean=0.4833, rounds=3, values=[0.478, 0.482, 0.49]
+- target_hit_rate: mean=51.3500, rounds=3, values=[52.25, 51.45, 50.35]
+- control_hit_rate: mean=51.6500, rounds=3, values=[52.15, 51.8, 51.0]
+- delta_mean_ticks: mean=-0.0027, rounds=3, values=[0.001, -0.003, -0.006]
+- delta_hit_rate: mean=-0.3000, rounds=3, values=[0.1, -0.35, -0.65]
+
+## backward jalr (with flush-like)
+- target_mean_ticks: mean=2.6077, rounds=3, values=[2.632, 2.586, 2.605]
+- control_mean_ticks: mean=2.6017, rounds=3, values=[2.623, 2.585, 2.597]
+- target_hit_rate: mean=18.6000, rounds=3, values=[17.5, 19.25, 19.05]
+- control_hit_rate: mean=19.2333, rounds=3, values=[18.9, 19.75, 19.05]
+- delta_mean_ticks: mean=-0.0053, rounds=3, values=[-0.008, -0.001, -0.007]
+- delta_hit_rate: mean=-0.6333, rounds=3, values=[-1.4, -0.5, 0.0]

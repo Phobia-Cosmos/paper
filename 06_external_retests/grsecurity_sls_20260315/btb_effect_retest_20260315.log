@@ -1,0 +1,140 @@
+=== journalctl ===
+Mar 15 03:38:44 revyos-meles kernel: btb_effect: init rounds=20 train_reps=4096 measure_reps=262144 samepc_reps=2048 nop_reps=1 unique_reps=1 cpu=0
+Mar 15 03:38:44 revyos-meles kernel: btb_effect: round=0
+Mar 15 03:38:44 revyos-meles kernel: btb_effect: baseline total=7660 per_call=0.029
+Mar 15 03:38:44 revyos-meles kernel: btb_effect: after_samepc total=7660 per_call=0.029
+Mar 15 03:38:44 revyos-meles kernel: btb_effect: after_nop total=7661 per_call=0.029
+Mar 15 03:38:44 revyos-meles kernel: btb_effect: after_unique total=7660 per_call=0.029
+Mar 15 03:38:44 revyos-meles kernel: btb_effect: delta_same=0 delta_nop=1 delta_unique=0
+Mar 15 03:38:44 revyos-meles kernel: btb_effect: round=1
+Mar 15 03:38:44 revyos-meles kernel: btb_effect: baseline total=7660 per_call=0.029
+Mar 15 03:38:44 revyos-meles kernel: btb_effect: after_samepc total=7660 per_call=0.029
+Mar 15 03:38:44 revyos-meles kernel: btb_effect: after_nop total=7660 per_call=0.029
+Mar 15 03:38:44 revyos-meles kernel: btb_effect: after_unique total=7660 per_call=0.029
+Mar 15 03:38:44 revyos-meles kernel: btb_effect: delta_same=0 delta_nop=0 delta_unique=0
+Mar 15 03:38:44 revyos-meles kernel: btb_effect: round=2
+Mar 15 03:38:44 revyos-meles kernel: btb_effect: baseline total=7660 per_call=0.029
+Mar 15 03:38:44 revyos-meles kernel: btb_effect: after_samepc total=7660 per_call=0.029
+Mar 15 03:38:44 revyos-meles kernel: btb_effect: after_nop total=7660 per_call=0.029
+Mar 15 03:38:44 revyos-meles kernel: btb_effect: after_unique total=7661 per_call=0.029
+Mar 15 03:38:44 revyos-meles kernel: btb_effect: delta_same=0 delta_nop=0 delta_unique=1
+Mar 15 03:38:44 revyos-meles kernel: btb_effect: round=3
+Mar 15 03:38:44 revyos-meles kernel: btb_effect: baseline total=7660 per_call=0.029
+Mar 15 03:38:44 revyos-meles kernel: btb_effect: after_samepc total=7660 per_call=0.029
+Mar 15 03:38:44 revyos-meles kernel: btb_effect: after_nop total=7661 per_call=0.029
+Mar 15 03:38:44 revyos-meles kernel: btb_effect: after_unique total=7660 per_call=0.029
+Mar 15 03:38:44 revyos-meles kernel: btb_effect: delta_same=0 delta_nop=1 delta_unique=0
+Mar 15 03:38:44 revyos-meles kernel: btb_effect: round=4
+Mar 15 03:38:44 revyos-meles kernel: btb_effect: baseline total=7660 per_call=0.029
+Mar 15 03:38:44 revyos-meles kernel: btb_effect: after_samepc total=7660 per_call=0.029
+Mar 15 03:38:44 revyos-meles kernel: btb_effect: after_nop total=7660 per_call=0.029
+Mar 15 03:38:44 revyos-meles kernel: btb_effect: after_unique total=7661 per_call=0.029
+Mar 15 03:38:44 revyos-meles kernel: btb_effect: delta_same=0 delta_nop=0 delta_unique=1
+Mar 15 03:38:44 revyos-meles kernel: btb_effect: round=5
+Mar 15 03:38:44 revyos-meles kernel: btb_effect: baseline total=7660 per_call=0.029
+Mar 15 03:38:44 revyos-meles kernel: btb_effect: after_samepc total=7660 per_call=0.029
+Mar 15 03:38:44 revyos-meles kernel: btb_effect: after_nop total=7660 per_call=0.029
+Mar 15 03:38:44 revyos-meles kernel: btb_effect: after_unique total=7660 per_call=0.029
+Mar 15 03:38:44 revyos-meles kernel: btb_effect: delta_same=0 delta_nop=0 delta_unique=0
+Mar 15 03:38:44 revyos-meles kernel: btb_effect: round=6
+Mar 15 03:38:44 revyos-meles kernel: btb_effect: baseline total=7660 per_call=0.029
+Mar 15 03:38:44 revyos-meles kernel: btb_effect: after_samepc total=7660 per_call=0.029
+Mar 15 03:38:44 revyos-meles kernel: btb_effect: after_nop total=7660 per_call=0.029
+Mar 15 03:38:44 revyos-meles kernel: btb_effect: after_unique total=7660 per_call=0.029
+Mar 15 03:38:44 revyos-meles kernel: btb_effect: delta_same=0 delta_nop=0 delta_unique=0
+Mar 15 03:38:44 revyos-meles kernel: btb_effect: round=7
+Mar 15 03:38:44 revyos-meles kernel: btb_effect: baseline total=7660 per_call=0.029
+Mar 15 03:38:44 revyos-meles kernel: btb_effect: after_samepc total=7660 per_call=0.029
+Mar 15 03:38:44 revyos-meles kernel: btb_effect: after_nop total=7660 per_call=0.029
+Mar 15 03:38:44 revyos-meles kernel: btb_effect: after_unique total=7660 per_call=0.029
+Mar 15 03:38:44 revyos-meles kernel: btb_effect: delta_same=0 delta_nop=0 delta_unique=0
+Mar 15 03:38:44 revyos-meles kernel: btb_effect: round=8
+Mar 15 03:38:44 revyos-meles kernel: btb_effect: baseline total=7660 per_call=0.029
+Mar 15 03:38:44 revyos-meles kernel: btb_effect: after_samepc total=7660 per_call=0.029
+Mar 15 03:38:44 revyos-meles kernel: btb_effect: after_nop total=7661 per_call=0.029
+Mar 15 03:38:44 revyos-meles kernel: btb_effect: after_unique total=7660 per_call=0.029
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: delta_same=0 delta_nop=1 delta_unique=0
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: round=9
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: baseline total=7660 per_call=0.029
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: after_samepc total=7660 per_call=0.029
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: after_nop total=7660 per_call=0.029
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: after_unique total=7660 per_call=0.029
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: delta_same=0 delta_nop=0 delta_unique=0
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: round=10
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: baseline total=7660 per_call=0.029
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: after_samepc total=7660 per_call=0.029
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: after_nop total=7660 per_call=0.029
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: after_unique total=7660 per_call=0.029
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: delta_same=0 delta_nop=0 delta_unique=0
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: round=11
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: baseline total=7660 per_call=0.029
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: after_samepc total=7660 per_call=0.029
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: after_nop total=7660 per_call=0.029
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: after_unique total=7660 per_call=0.029
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: delta_same=0 delta_nop=0 delta_unique=0
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: round=12
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: baseline total=7660 per_call=0.029
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: after_samepc total=7661 per_call=0.029
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: after_nop total=7660 per_call=0.029
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: after_unique total=7661 per_call=0.029
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: delta_same=1 delta_nop=0 delta_unique=1
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: round=13
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: baseline total=7660 per_call=0.029
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: after_samepc total=7660 per_call=0.029
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: after_nop total=7660 per_call=0.029
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: after_unique total=7660 per_call=0.029
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: delta_same=0 delta_nop=0 delta_unique=0
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: round=14
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: baseline total=7660 per_call=0.029
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: after_samepc total=7661 per_call=0.029
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: after_nop total=7660 per_call=0.029
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: after_unique total=7660 per_call=0.029
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: delta_same=1 delta_nop=0 delta_unique=0
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: round=15
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: baseline total=7660 per_call=0.029
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: after_samepc total=7660 per_call=0.029
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: after_nop total=7660 per_call=0.029
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: after_unique total=7660 per_call=0.029
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: delta_same=0 delta_nop=0 delta_unique=0
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: round=16
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: baseline total=7660 per_call=0.029
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: after_samepc total=7660 per_call=0.029
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: after_nop total=7661 per_call=0.029
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: after_unique total=7661 per_call=0.029
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: delta_same=0 delta_nop=1 delta_unique=1
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: round=17
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: baseline total=7661 per_call=0.029
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: after_samepc total=7660 per_call=0.029
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: after_nop total=7660 per_call=0.029
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: after_unique total=7661 per_call=0.029
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: delta_same=-1 delta_nop=-1 delta_unique=0
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: round=18
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: baseline total=7661 per_call=0.029
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: after_samepc total=7660 per_call=0.029
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: after_nop total=7660 per_call=0.029
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: after_unique total=7660 per_call=0.029
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: delta_same=-1 delta_nop=-1 delta_unique=-1
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: round=19
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: baseline total=7660 per_call=0.029
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: after_samepc total=7660 per_call=0.029
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: after_nop total=7660 per_call=0.029
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: after_unique total=7660 per_call=0.029
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: delta_same=0 delta_nop=0 delta_unique=0
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: aggregate
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: baseline_mean total=7660 per_call=0.029
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: after_samepc_mean total=7660 per_call=0.029
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: after_nop_mean total=7660 per_call=0.029
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: after_unique_mean total=7660 per_call=0.029
+Mar 15 03:38:45 revyos-meles kernel: btb_effect: aggregate_delta_same=0 aggregate_delta_nop=0 aggregate_delta_unique=0
+Mar 15 03:38:45 revyos-meles kernel: kauditd_printk_skb: 18 callbacks suppressed
+Mar 15 03:38:45 revyos-meles kernel: audit: type=1106 audit(1773517125.508:6514): pid=8381 uid=1000 auid=1000 ses=563 subj=unconfined msg='op=PAM:session_close grantors=pam_limits,pam_permit,pam_unix acct="root" exe="/usr/bin/sudo" hostname=? addr=? terminal=? res=success'
+Mar 15 03:38:45 revyos-meles kernel: audit: type=1104 audit(1773517125.508:6515): pid=8381 uid=1000 auid=1000 ses=563 subj=unconfined msg='op=PAM:setcred grantors=pam_permit acct="root" exe="/usr/bin/sudo" hostname=? addr=? terminal=? res=success'
+Mar 15 03:38:46 revyos-meles kernel: audit: type=1101 audit(1773517126.532:6516): pid=8403 uid=1000 auid=1000 ses=563 subj=unconfined msg='op=PAM:accounting grantors=pam_permit acct="debian" exe="/usr/bin/sudo" hostname=? addr=? terminal=? res=success'
+Mar 15 03:38:46 revyos-meles kernel: btb_effect: exit sink=21422620
+Mar 15 03:38:46 revyos-meles kernel: audit: type=1123 audit(1773517126.532:6517): pid=8403 uid=1000 auid=1000 ses=563 subj=unconfined msg='cwd="/tmp/grsecurity_btb_effect/remote_snapshot" cmd=726D6D6F64206274625F656666656374 exe="/usr/bin/sudo" terminal=? res=success'
+Mar 15 03:38:46 revyos-meles kernel: audit: type=1110 audit(1773517126.532:6518): pid=8403 uid=1000 auid=1000 ses=563 subj=unconfined msg='op=PAM:setcred grantors=pam_permit acct="root" exe="/usr/bin/sudo" hostname=? addr=? terminal=? res=success'
+Mar 15 03:38:46 revyos-meles kernel: audit: type=1105 audit(1773517126.532:6519): pid=8403 uid=1000 auid=1000 ses=563 subj=unconfined msg='op=PAM:session_open grantors=pam_limits,pam_permit,pam_unix acct="root" exe="/usr/bin/sudo" hostname=? addr=? terminal=? res=success'
+Mar 15 03:38:46 revyos-meles kernel: audit: type=1106 audit(1773517126.660:6520): pid=8403 uid=1000 auid=1000 ses=563 subj=unconfined msg='op=PAM:session_close grantors=pam_limits,pam_permit,pam_unix acct="root" exe="/usr/bin/sudo" hostname=? addr=? terminal=? res=success'
+Mar 15 03:38:46 revyos-meles kernel: audit: type=1104 audit(1773517126.660:6521): pid=8403 uid=1000 auid=1000 ses=563 subj=unconfined msg='op=PAM:setcred grantors=pam_permit acct="root" exe="/usr/bin/sudo" hostname=? addr=? terminal=? res=success'
+Mar 15 03:38:46 revyos-meles kernel: audit: type=1101 audit(1773517126.720:6522): pid=8406 uid=1000 auid=1000 ses=563 subj=unconfined msg='op=PAM:accounting grantors=pam_permit acct="debian" exe="/usr/bin/sudo" hostname=? addr=? terminal=? res=success'
+Mar 15 03:38:46 revyos-meles kernel: audit: type=1123 audit(1773517126.720:6523): pid=8406 uid=1000 auid=1000 ses=563 subj=unconfined msg='cwd="/tmp/grsecurity_btb_effect/remote_snapshot" cmd=6A6F75726E616C63746C202D6B202D2D73696E636520323032362D30332D31352030333A33383A3434202D2D6E6F2D7061676572 exe="/usr/bin/sudo" terminal=? res=success'

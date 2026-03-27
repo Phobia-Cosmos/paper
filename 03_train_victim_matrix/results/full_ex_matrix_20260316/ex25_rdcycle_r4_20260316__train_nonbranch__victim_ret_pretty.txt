@@ -1,0 +1,46 @@
+============================================================
+  Non-branch Train -> RET Victim [EX-FR]
+============================================================
+timer request : rdcycle
+timer backend : rdcycle
+dcache prep   : dcache_civa
+samples       : 48
+warmup        : 8
+train reps    : 2048
+scenario reps : 256
+reload thres  : 68 cycles
+probe code    : 128 bytes
+
+[Case Notes]
+train         : Training source is a non-branch at line offset 60; prediction hypothesis is straight-line frontend flow
+victim        : Victim source is `ret`; architecturally it returns to the caller and should not execute its own fall-through
+probe         : With non-branch training, probe victim fall-through C and observe whether shared line T becomes fast
+signal        : reload time of shared D-cache line T after victim B
+
+[Address Layout]
+train_source(A)          0x000000000001303c  set=192 pkt=3 off=60
+victim_source(B)         0x000000000002303c  set=192 pkt=3 off=60
+probe_target(C)          0x0000000000023040  set=193 pkt=0 off= 0
+probe_line(T)            0x0000000014ce6040  set=385 pkt=0 off= 0
+A/B low12 match         yes
+A source line offset    60
+B source line offset    60
+B->C bytes              4
+arch target note        architectural target is the caller return address in x1
+T D-cache set           385
+
+[Probe Geometry]
+probe code region        start=0x0000000000023040 end=0x00000000000230c4 bytes= 132 lines=3 sets=193..195 pkt=0 off=0
+
+[Results]
+case                         |    ctrl_mean |     atk_mean |   delta(c-a) |   ratio(a/c)
+-----------------------------+--------------+--------------+--------------+--------------
+train_nonbranch__victim_ret  |    22215.562 |    21730.500 |      485.062 |     0.978166
+
+control p50/p90/p99     : 22272 / 22784 / 23022
+attack  p50/p90/p99     : 21760 / 21962 / 24519
+control hit rate        : 0.0000
+attack  hit rate        : 0.0000
+hit-rate delta(c-a)     : 0.0000
+g_sink                  : 0
+============================================================

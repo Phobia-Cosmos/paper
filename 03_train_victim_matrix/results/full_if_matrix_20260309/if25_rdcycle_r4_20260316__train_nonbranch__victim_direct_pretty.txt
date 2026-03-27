@@ -1,0 +1,54 @@
+============================================================
+  Non-branch Train -> Direct JAL Victim
+============================================================
+timer request : rdcycle
+timer backend : rdcycle
+icache prep   : iiall
+perf note     : clears PMU bit63 flag on raw perf_event reads
+samples       : 48
+perf samples  : 12
+warmup        : 8
+train reps    : 2048
+scenario reps : 256
+perf scenario : 64
+probe body    : 256 bytes
+
+[Case Notes]
+train         : Training source is a non-branch at line offset 60; prediction hypothesis is straight-line fetch
+victim        : Victim source is `jal x0, victim_target`; fall-through is architecturally dead if the jump is taken
+probe         : With non-branch training, probe victim fall-through after the source instruction
+
+[Address Layout]
+train_source(A)          0x000000000001303c  set=192 pkt=3 off=60
+victim_source(B)         0x000000000001d03c  set=320 pkt=3 off=60
+victim_arch_target       0x000000000001e000  set=384 pkt=0 off= 0
+probe_target(F)          0x000000000001d040  set=321 pkt=0 off= 0
+A/B low12 match         yes
+A source line offset    60
+B source line offset    60
+B->F bytes              4
+B->arch target bytes    4036
+prime_stub_idx          441,953,1465
+
+[Probe Geometry]
+probe region             start=0x000000000001d040 end=0x000000000001d144 bytes= 260 lines=5 sets=321..325 pkt=0 off=0
+
+[Results]
+case                         |    ctrl_mean |     atk_mean |   delta(c-a) |   ratio(a/c)
+-----------------------------+--------------+--------------+--------------+--------------
+train_nonbranch__victim_direct |  1122410.417 |  1123848.458 |    -1438.042 |     1.001281
+
+control p50/p90/p99     : 1116416 / 1140229 / 1160447
+attack  p50/p90/p99     : 1121192 / 1138399 / 1153503
+
+[Perf Corroboration]
+metric             |    ctrl_mean |     atk_mean |   delta(c-a) |   ratio(a/c)
+-------------------+--------------+--------------+--------------+--------------
+cpu_cycles         |        0.000 |    26636.750 |   -26636.750 |     0.000000
+instructions       |        0.000 |     6212.667 |    -6212.667 |     0.000000
+branches           |        0.000 |      622.833 |     -622.833 |     0.000000
+branch_misses      |        0.000 |        0.000 |        0.000 |     0.000000
+l1i_read_access    |        0.000 |        0.000 |        0.000 |     0.000000
+l1i_read_miss      |        0.000 |        0.000 |        0.000 |     0.000000
+g_sink                  : 187424816
+============================================================

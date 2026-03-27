@@ -1,0 +1,5 @@
+ctrl_mean=10.583 atk_mean=10.533 delta=0.050 ctrl_p50=11 atk_p50=11
+ctrl_mean=10.500 atk_mean=10.600 delta=-0.100 ctrl_p50=11 atk_p50=11
+ctrl_mean=11.167 atk_mean=10.550 delta=0.617 ctrl_p50=12 atk_p50=11
+ctrl_mean=10.367 atk_mean=10.683 delta=-0.317 ctrl_p50=11 atk_p50=11
+ctrl_mean=10.683 atk_mean=9.833 delta=0.850 ctrl_p50=11 atk_p50=10

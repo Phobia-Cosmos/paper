@@ -1,0 +1,5 @@
+[+] clock_gettime Estimated increment: 1.0
+[+] rdcycle Increment: 2
+[+] get_cycle_perf Increment: 2
+[+] rdtime Estimated increment: 1.0
+[+] get_time_perf Estimated increment: 1.0

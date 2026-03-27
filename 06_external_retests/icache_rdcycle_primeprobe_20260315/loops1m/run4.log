@@ -1,0 +1,21 @@
+timer backend: rdcycle
+icache pure-evset config: loops=1000000 max_evict=5 flush_each_run=0
+cache_ops: not available
+addr victim    = 0x2aceb20000 (idx=0 off=0)
+addr conf0     = 0x2aceb28000 (idx=0 off=0)
+addr conf1     = 0x2aceb30000 (idx=0 off=0)
+addr conf2     = 0x2aceb38000 (idx=0 off=0)
+addr conf3     = 0x2aceb40000 (idx=0 off=0)
+addr conf4     = 0x2aceb48000 (idx=0 off=0)
+addr ctrl0     = 0x2aceb4c040 (idx=257 off=0)
+addr ctrl1     = 0x2aceb4c080 (idx=258 off=0)
+addr ctrl2     = 0x2aceb4c0c0 (idx=259 off=0)
+addr ctrl3     = 0x2aceb4c100 (idx=260 off=0)
+addr ctrl4     = 0x2aceb4c140 (idx=261 off=0)
+columns: n,full_conf,base_conf,probe_conf,full_ctrl,base_ctrl,probe_ctrl,pure_delta,pure_delta_per_loop
+0,57418348,51544844,5873504,56205371,50247920,5957451,-83947,-0.083947
+1,56318514,50198288,6120226,58875530,52801433,6074097,46129,0.046129
+2,164275958,158883019,5392939,57781699,51761977,6019722,-626783,-0.626783
+3,200028716,194608006,5420710,56796659,50768467,6028192,-607482,-0.607482
+4,236242929,231327054,4915875,55774530,49749789,6024741,-1108866,-1.108866
+5,272010671,270200991,1809680,53116810,47081624,6035186,-4225506,-4.225506

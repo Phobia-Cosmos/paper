@@ -1,0 +1,22 @@
+title	BHT self baseline
+note	Same conditional source B; training and victim differ only by branch outcome.
+source(B)               	0x000000000001203c	idx10=0x007	row9=0x007	low3=4	off=60
+fallthrough(F)          	0x0000000000012040	set=129	pkt=0	off= 0
+taken_target(T)         	0x0000000000012048	set=129	pkt=0	off= 8
+timer_backend	rdcycle
+perf_primary	INST_BRANCH_MISPREDICT(raw=0x06)
+perf_aux	INST_BRANCH(raw=0x07)
+samples	30
+warmup	4
+train_reps	8192
+rounds_per_sample	512
+
+stage	experiment	arm	avg_cycles	avg_mispredict	avg_branch
+BHTB	bht_self	NEG_T	177	30	830
+BHTB	bht_self	TT	181	31	830
+BHTB	bht_self	TN	183	31	829
+BHTB	bht_self	NT	177	30	834
+BHTB	bht_self	NN	184	31	831
+BHTB	bht_self	DIFF_TN_TT	2	0	0
+BHTB	bht_self	DIFF_NT_NN	-7	-1	0
+g_sink	0

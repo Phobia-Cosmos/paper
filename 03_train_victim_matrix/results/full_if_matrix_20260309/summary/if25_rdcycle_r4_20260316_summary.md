@@ -1,0 +1,29 @@
+# Full IF Matrix Sweep Summary: summary
+
+| rank | case | count | control mean | attack mean | delta mean(c-a) | delta median(c-a) | trim-mean(c-a) | std | pos | neg | ratio(a/c) | summary |
+|---:|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| 1 | train_ret__victim_ret | 4 | 1144968.432292 | 1143731.114583 | 1237.317708 | 776.010417 | 1237.317708 | 1891.767863 | 3 | 1 | 0.998906 | if25_rdcycle_r4_20260316__train_ret__victim_ret_summary.csv |
+| 2 | train_indirect__victim_indirect | 4 | 1113687.807292 | 1112911.213542 | 776.593750 | 694.708333 | 776.593750 | 2616.789523 | 2 | 2 | 0.999307 | if25_rdcycle_r4_20260316__train_indirect__victim_indirect_summary.csv |
+| 3 | train_direct__victim_conditional | 4 | 1112198.963542 | 1111591.234375 | 607.729167 | 591.770833 | 607.729167 | 2857.271826 | 2 | 2 | 0.999466 | if25_rdcycle_r4_20260316__train_direct__victim_conditional_summary.csv |
+| 4 | train_ret__victim_conditional | 4 | 1143447.401042 | 1144014.166667 | -566.765625 | 552.750000 | -566.765625 | 2306.622530 | 3 | 1 | 1.000505 | if25_rdcycle_r4_20260316__train_ret__victim_conditional_summary.csv |
+| 5 | train_direct__victim_nonbranch | 4 | 1126409.031250 | 1126075.854167 | 333.177083 | 373.687500 | 333.177083 | 2707.957009 | 2 | 2 | 0.999653 | if25_rdcycle_r4_20260316__train_direct__victim_nonbranch_summary.csv |
+| 6 | train_indirect__victim_ret | 4 | 1162614.817708 | 1163217.843750 | -603.026041 | 266.375000 | -603.026041 | 3221.206207 | 2 | 2 | 1.000463 | if25_rdcycle_r4_20260316__train_indirect__victim_ret_summary.csv |
+| 7 | train_ret__victim_direct | 4 | 1132882.994792 | 1133129.453125 | -246.458333 | 254.947917 | -246.458333 | 2363.949979 | 3 | 1 | 1.000164 | if25_rdcycle_r4_20260316__train_ret__victim_direct_summary.csv |
+| 8 | train_conditional__victim_nonbranch | 4 | 1155325.072917 | 1155376.807292 | -51.734375 | 132.812500 | -51.734375 | 1170.364861 | 2 | 2 | 1.000052 | if25_rdcycle_r4_20260316__train_conditional__victim_nonbranch_summary.csv |
+| 9 | train_indirect__victim_direct | 4 | 1154805.942708 | 1154131.713542 | 674.229167 | 60.729167 | 674.229167 | 1650.224223 | 2 | 2 | 0.999444 | if25_rdcycle_r4_20260316__train_indirect__victim_direct_summary.csv |
+| 10 | train_nonbranch__victim_direct | 4 | 1124821.151042 | 1124832.989583 | -11.838542 | 51.041667 | -11.838542 | 1125.191348 | 2 | 2 | 0.999985 | if25_rdcycle_r4_20260316__train_nonbranch__victim_direct_summary.csv |
+| 11 | train_direct__victim_ret | 4 | 1120813.942708 | 1120286.885417 | 527.057292 | -126.875000 | 527.057292 | 1665.056820 | 2 | 2 | 0.999509 | if25_rdcycle_r4_20260316__train_direct__victim_ret_summary.csv |
+| 12 | train_conditional__victim_direct | 4 | 1135276.588542 | 1135930.072917 | -653.484375 | -591.479167 | -653.484375 | 1682.480165 | 2 | 2 | 1.000592 | if25_rdcycle_r4_20260316__train_conditional__victim_direct_summary.csv |
+| 13 | train_ret__victim_nonbranch | 4 | 1117235.098958 | 1118285.093750 | -1049.994792 | -607.343750 | -1049.994792 | 4208.699631 | 1 | 3 | 1.000938 | if25_rdcycle_r4_20260316__train_ret__victim_nonbranch_summary.csv |
+| 14 | train_conditional__victim_conditional | 4 | 1127008.921875 | 1128343.984375 | -1335.062500 | -613.156250 | -1335.062500 | 1956.883657 | 1 | 3 | 1.001206 | if25_rdcycle_r4_20260316__train_conditional__victim_conditional_summary.csv |
+| 15 | train_direct__victim_indirect | 4 | 1106932.052083 | 1108549.317708 | -1617.265625 | -669.281250 | -1617.265625 | 4310.897639 | 2 | 2 | 1.001461 | if25_rdcycle_r4_20260316__train_direct__victim_indirect_summary.csv |
+| 16 | train_nonbranch__victim_nonbranch | 4 | 1099527.833333 | 1100697.520833 | -1169.687500 | -750.489583 | -1169.687500 | 866.713148 | 0 | 4 | 1.001064 | if25_rdcycle_r4_20260316__train_nonbranch__victim_nonbranch_summary.csv |
+| 17 | train_nonbranch__victim_indirect | 4 | 1136323.666667 | 1137267.885417 | -944.218750 | -843.166667 | -944.218750 | 2142.505693 | 1 | 3 | 1.000785 | if25_rdcycle_r4_20260316__train_nonbranch__victim_indirect_summary.csv |
+| 18 | train_nonbranch__victim_ret | 4 | 1127952.848958 | 1128638.151042 | -685.302084 | -1002.697917 | -685.302084 | 2784.254313 | 1 | 3 | 1.000617 | if25_rdcycle_r4_20260316__train_nonbranch__victim_ret_summary.csv |
+| 19 | train_direct__victim_direct | 4 | 1112951.005208 | 1113111.677083 | -160.671875 | -1051.354167 | -160.671875 | 2913.795881 | 1 | 3 | 1.000152 | if25_rdcycle_r4_20260316__train_direct__victim_direct_summary.csv |
+| 20 | train_indirect__victim_nonbranch | 4 | 1119091.151042 | 1119931.927083 | -840.776042 | -1234.114583 | -840.776042 | 1097.270681 | 1 | 3 | 1.000742 | if25_rdcycle_r4_20260316__train_indirect__victim_nonbranch_summary.csv |
+| 21 | train_indirect__victim_conditional | 4 | 1124939.390625 | 1126599.369792 | -1659.979167 | -1631.187500 | -1659.979167 | 719.386447 | 0 | 4 | 1.001460 | if25_rdcycle_r4_20260316__train_indirect__victim_conditional_summary.csv |
+| 22 | train_nonbranch__victim_conditional | 4 | 1133774.614583 | 1135470.109375 | -1695.494792 | -2814.302083 | -1695.494792 | 3166.274549 | 1 | 3 | 1.001473 | if25_rdcycle_r4_20260316__train_nonbranch__victim_conditional_summary.csv |
+| 23 | train_ret__victim_indirect | 4 | 1188742.385417 | 1191925.796875 | -3183.411459 | -2915.645834 | -3183.411459 | 2351.625867 | 0 | 4 | 1.002788 | if25_rdcycle_r4_20260316__train_ret__victim_indirect_summary.csv |
+| 24 | train_conditional__victim_ret | 4 | 1169739.723958 | 1172862.708333 | -3122.984375 | -3009.895833 | -3122.984375 | 947.270384 | 0 | 4 | 1.002674 | if25_rdcycle_r4_20260316__train_conditional__victim_ret_summary.csv |
+| 25 | train_conditional__victim_indirect | 4 | 1113126.416667 | 1115690.390625 | -2563.973958 | -3168.906250 | -2563.973958 | 2132.859945 | 1 | 3 | 1.002298 | if25_rdcycle_r4_20260316__train_conditional__victim_indirect_summary.csv |

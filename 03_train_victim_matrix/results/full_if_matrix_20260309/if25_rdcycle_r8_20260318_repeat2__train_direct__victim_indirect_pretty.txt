@@ -1,0 +1,55 @@
+============================================================
+  Direct JAL Train -> Indirect JALR Victim
+============================================================
+timer request : rdcycle
+timer backend : rdcycle
+icache prep   : iiall
+perf note     : clears PMU bit63 flag on raw perf_event reads
+samples       : 64
+perf samples  : 12
+warmup        : 12
+train reps    : 2048
+scenario reps : 256
+perf scenario : 64
+probe body    : 256 bytes
+
+[Case Notes]
+train         : Training source is `jal x0, target`; probe the training direct target as the predicted frontend destination
+victim        : Victim source of interest is the final `jalr x0, t0, 0`; entry code only prepares `t0`
+probe         : With direct training, probe the training direct target rather than the victim's architectural path
+
+[Address Layout]
+train_source(A)          0x000000000001403c  set=256 pkt=3 off=60
+victim_entry(exec)       0x000000000001f000  set=448 pkt=0 off= 0
+victim_source(B)         0x000000000001f03c  set=448 pkt=3 off=60
+victim_arch_target       0x0000000000020000  set=  0 pkt=0 off= 0
+probe_target(F)          0x0000000000015000  set=320 pkt=0 off= 0
+A/B low12 match         yes
+A source line offset    60
+B source line offset    60
+B->F bytes              -41020
+B->arch target bytes    4036
+prime_stub_idx          440,952,1464
+
+[Probe Geometry]
+probe region             start=0x0000000000015000 end=0x0000000000015104 bytes= 260 lines=5 sets=320..324 pkt=0 off=0
+
+[Results]
+case                         |    ctrl_mean |     atk_mean |   delta(c-a) |   ratio(a/c)
+-----------------------------+--------------+--------------+--------------+--------------
+train_direct__victim_indirect |  1121041.328 |  1121267.703 |     -226.375 |     1.000202
+
+control p50/p90/p99     : 1118535 / 1142629 / 1166323
+attack  p50/p90/p99     : 1120552 / 1134318 / 1152138
+
+[Perf Corroboration]
+metric             |    ctrl_mean |     atk_mean |   delta(c-a) |   ratio(a/c)
+-------------------+--------------+--------------+--------------+--------------
+cpu_cycles         |        0.000 |    27069.750 |   -27069.750 |     0.000000
+instructions       |        0.000 |     6360.917 |    -6360.917 |     0.000000
+branches           |        0.000 |      634.750 |     -634.750 |     0.000000
+branch_misses      |        0.000 |        0.000 |        0.000 |     0.000000
+l1i_read_access    |        0.000 |        0.000 |        0.000 |     0.000000
+l1i_read_miss      |        0.000 |        0.000 |        0.000 |     0.000000
+g_sink                  : 45060144
+============================================================

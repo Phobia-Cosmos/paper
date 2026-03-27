@@ -1,0 +1,68 @@
+diff --git a/platform/generic/thead/thead-generic.c b/platform/generic/thead/thead-generic.c
+--- a/platform/generic/thead/thead-generic.c
++++ b/platform/generic/thead/thead-generic.c
+@@
+-#include <thead/thead_aon.h>
++#include <thead/thead_aon.h>
++#include <sbi/riscv_asm.h>
+@@
+ #define CSR_MHINT4		THEAD_C9XX_CSR_MHINT4
+ #define CSR_MSMPR		THEAD_C9XX_CSR_MSMPR
+ #define CSR_SMPEN		CSR_MSMPR
++
++#define THEAD_MHINT_DPLD	BIT_ULL(3)
++#define THEAD_MHINT_IPLD	BIT_ULL(8)
++#define THEAD_MHINT_IWPE	BIT_ULL(10)
++#define THEAD_MHINT_CLEAR_MASK \
++	(THEAD_MHINT_DPLD | THEAD_MHINT_IPLD | THEAD_MHINT_IWPE)
+@@
+ struct thead_generic_quirks {
+ 	u64	errata;
+ };
++
++static bool thead_debug_primary_hart(bool cold_boot)
++{
++	return cold_boot && current_hartid() == 0;
++}
++
++static void thead_print_frontend_csrs(const char *phase)
++{
++	unsigned long mhcr = csr_read(CSR_MHCR);
++	unsigned long mxstatus = csr_read(CSR_MXSTATUS);
++	unsigned long mccr2 = csr_read(CSR_MCCR2);
++	unsigned long mhint = csr_read(CSR_MHINT);
++	unsigned long mhint2 = csr_read(CSR_MHINT2_E);
++	unsigned long mhint4 = csr_read(CSR_MHINT4);
++
++	sbi_printf(
++		"thead: %s mhcr=0x%lx mxstatus=0x%lx mccr2=0x%lx mhint=0x%lx mhint2=0x%lx mhint4=0x%lx\n",
++		phase, mhcr, mxstatus, mccr2, mhint, mhint2, mhint4);
++	sbi_printf(
++		"thead: %s flags [dpld=%d ipld=%d iwpe=%d]\n",
++		phase,
++		!!(mhint & THEAD_MHINT_DPLD),
++		!!(mhint & THEAD_MHINT_IPLD),
++		!!(mhint & THEAD_MHINT_IWPE));
++}
+@@
+ static int thead_generic_early_init(bool cold_boot, const void *fdt,
+ 				    const struct fdt_match *match)
+ {
+ 	struct thead_generic_quirks *quirks = (void *)match->data;
++	unsigned long mhint_before;
++	unsigned long mhint_after;
++	bool debug_primary = thead_debug_primary_hart(cold_boot);
+@@
+ 	if (quirks->errata & THEAD_QUIRK_ERRATA_TLB_FLUSH)
+ 		thead_register_tlb_flush_trap_handler();
++
++	if (debug_primary)
++		thead_print_frontend_csrs("before");
++
++	mhint_before = csr_read(CSR_MHINT);
++	mhint_after = mhint_before & ~THEAD_MHINT_CLEAR_MASK;
++	if (mhint_after != mhint_before)
++		csr_write(CSR_MHINT, mhint_after);
++
++	if (debug_primary)
++		thead_print_frontend_csrs("after ");

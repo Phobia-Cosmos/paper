@@ -1,0 +1,37 @@
+meta,timer_request,rdcycle
+meta,timer_backend,rdcycle
+meta,icache_prepare,iiall
+meta,perf_note,clear_bit63_from_raw_perf_reads
+meta,samples,48
+meta,perf_samples,12
+meta,warmup,8
+meta,train_reps,2048
+meta,scenario_reps,256
+meta,perf_scenario_reps,64
+meta,probe_body_bytes,272
+meta,train_note,"Training source is a `ret`; probe the training return-site continuation"
+meta,victim_note,"Victim source of interest is the final `jalr x0, t0, 0`; entry code only prepares `t0`"
+meta,probe_note,"With ret training, probe the training return-site continuation from the call/return pair"
+addr,train_source,0x1b03c
+addr,victim_entry_exec,0x1f000
+addr,victim_source,0x1f03c
+addr,victim_arch_target,0x20000
+addr,probe_target,0x1a008
+meta,train_victim_low12_match,yes
+meta,train_source_line_offset,60
+meta,victim_source_line_offset,60
+meta,victim_to_probe_bytes,-20532
+meta,victim_to_arch_target_bytes,4036
+prime_stub,train_ret__victim_indirect,248
+prime_stub,train_ret__victim_indirect,760
+prime_stub,train_ret__victim_indirect,1272
+case,name,control_mean,attack_mean,delta_control_minus_attack,ratio_attack_over_control,control_p50,attack_p50,control_p90,attack_p90
+case,train_ret__victim_indirect,1112403.791667,1112076.083333,327.708333,0.999705,1111552,1111232,1122297,1114388
+perf_case,metric,control_mean,attack_mean,delta_control_minus_attack,ratio_attack_over_control,control_p50,attack_p50,control_p90,attack_p90
+perf_case,cpu_cycles,31990.666667,6172.916667,25817.750000,0.192960,0,0,0,0
+perf_case,instructions,7449.500000,2090.333333,5359.166667,0.280600,0,0,0,0
+perf_case,branches,675.083333,283.000000,392.083333,0.419208,0,0,0,0
+perf_case,branch_misses,0.000000,19.166667,-19.166667,0.000000,0,0,0,0
+perf_case,l1i_read_access,0.000000,0.000000,0.000000,0.000000,0,0,0,0
+perf_case,l1i_read_miss,0.000000,0.000000,0.000000,0.000000,0,0,0,0
+meta,g_sink,117336112

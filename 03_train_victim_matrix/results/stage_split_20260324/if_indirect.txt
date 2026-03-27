@@ -1,0 +1,23 @@
+title	IF stage: nonbranch train -> indirect victim
+note	Victim source is jalr x0,t0,0; witness is the dead fall-through block after jalr.
+train_source(A)         	0x000000000001203c	set=128	pkt=3	off=60
+victim_entry(exec)      	0x0000000000015000	set=320	pkt=0	off= 0
+victim_source(B)        	0x000000000001503c	set=320	pkt=3	off=60
+witness(F)              	0x0000000000015040	set=321	pkt=0	off= 0
+victim_target(T)        	0x0000000000016000	set=384	pkt=0	off= 0
+low12_match(A,B)	yes
+B_to_F_bytes	4
+witness_bytes	256
+timer_request	rdcycle
+timer_backend	rdcycle
+samples	12
+warmup	2
+train_reps	512
+rounds_per_sample	64
+
+stage	victim	group	avg_if_cycles
+IF	indirect	NEG	372
+IF	indirect	EXP	372
+IF	indirect	POS	199
+IF	indirect	DIFF_NEG_EXP	0
+g_sink	0

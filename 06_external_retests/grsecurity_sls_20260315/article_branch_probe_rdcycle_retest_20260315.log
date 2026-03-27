@@ -1,0 +1,223 @@
+=== journalctl ===
+Mar 15 12:15:53 revyos-meles kernel: article_branch_probe: loading out-of-tree module taints kernel.
+Mar 15 12:15:53 revyos-meles kernel: article_probe: init calib=2000 trials=2000 rounds=3 btb_probe_reps=1024 cpu=2
+Mar 15 12:15:53 revyos-meles kernel: article_probe: line_a=ffffffd90bea6040 low_set=1 line_b=ffffffd90bea7040 low_set=1
+Mar 15 12:15:53 revyos-meles kernel: article_probe: calibration hot_mean=0.000 cold_mean=0.000 hot_median=0 cold_median=0 hot_p90=0 cold_p90=0 threshold=0
+Mar 15 12:15:53 revyos-meles kernel: article_probe: ===== round 1/3 =====
+Mar 15 12:15:53 revyos-meles kernel: article_probe: positive control load A / probe A,B
+Mar 15 12:15:53 revyos-meles kernel: article_probe:   target_mean_ticks = 0.000
+Mar 15 12:15:53 revyos-meles kernel: article_probe:   control_mean_ticks= 0.000
+Mar 15 12:15:53 revyos-meles kernel: article_probe:   target_hit_rate   = 100.000%
+Mar 15 12:15:53 revyos-meles kernel: article_probe:   control_hit_rate  = 100.000%
+Mar 15 12:15:53 revyos-meles kernel: article_probe:   delta_mean_ticks  = 0.000
+Mar 15 12:15:53 revyos-meles kernel: article_probe:   delta_hit_rate    = 0.000%
+Mar 15 12:15:53 revyos-meles kernel: article_probe: positive control load B / probe B,A
+Mar 15 12:15:53 revyos-meles kernel: article_probe:   target_mean_ticks = 0.000
+Mar 15 12:15:53 revyos-meles kernel: article_probe:   control_mean_ticks= 0.000
+Mar 15 12:15:53 revyos-meles kernel: article_probe:   target_hit_rate   = 100.000%
+Mar 15 12:15:53 revyos-meles kernel: article_probe:   control_hit_rate  = 100.000%
+Mar 15 12:15:53 revyos-meles kernel: article_probe:   delta_mean_ticks  = 0.000
+Mar 15 12:15:53 revyos-meles kernel: article_probe:   delta_hit_rate    = 0.000%
+Mar 15 12:15:53 revyos-meles kernel: article_probe: forward direct jump (no flush-like)
+Mar 15 12:15:53 revyos-meles kernel: article_probe:   target_mean_ticks = 0.000
+Mar 15 12:15:53 revyos-meles kernel: article_probe:   control_mean_ticks= 0.000
+Mar 15 12:15:53 revyos-meles kernel: article_probe:   target_hit_rate   = 100.000%
+Mar 15 12:15:53 revyos-meles kernel: article_probe:   control_hit_rate  = 100.000%
+Mar 15 12:15:53 revyos-meles kernel: article_probe:   delta_mean_ticks  = 0.000
+Mar 15 12:15:53 revyos-meles kernel: article_probe:   delta_hit_rate    = 0.000%
+Mar 15 12:15:53 revyos-meles kernel: article_probe: forward direct jump (with flush-like)
+Mar 15 12:15:53 revyos-meles kernel: article_probe:   target_mean_ticks = 0.000
+Mar 15 12:15:53 revyos-meles kernel: article_probe:   control_mean_ticks= 0.000
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   target_hit_rate   = 100.000%
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   control_hit_rate  = 100.000%
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   delta_mean_ticks  = 0.000
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   delta_hit_rate    = 0.000%
+Mar 15 12:15:54 revyos-meles kernel: article_probe: backward direct jump (no flush-like)
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   target_mean_ticks = 0.000
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   control_mean_ticks= 0.000
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   target_hit_rate   = 100.000%
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   control_hit_rate  = 100.000%
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   delta_mean_ticks  = 0.000
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   delta_hit_rate    = 0.000%
+Mar 15 12:15:54 revyos-meles kernel: article_probe: backward direct jump (with flush-like)
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   target_mean_ticks = 0.000
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   control_mean_ticks= 0.000
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   target_hit_rate   = 100.000%
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   control_hit_rate  = 100.000%
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   delta_mean_ticks  = 0.000
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   delta_hit_rate    = 0.000%
+Mar 15 12:15:54 revyos-meles kernel: article_probe: forward jalr (no flush-like)
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   target_mean_ticks = 0.000
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   control_mean_ticks= 0.000
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   target_hit_rate   = 100.000%
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   control_hit_rate  = 100.000%
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   delta_mean_ticks  = 0.000
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   delta_hit_rate    = 0.000%
+Mar 15 12:15:54 revyos-meles kernel: article_probe: forward jalr (with flush-like)
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   target_mean_ticks = 0.000
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   control_mean_ticks= 0.000
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   target_hit_rate   = 100.000%
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   control_hit_rate  = 100.000%
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   delta_mean_ticks  = 0.000
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   delta_hit_rate    = 0.000%
+Mar 15 12:15:54 revyos-meles kernel: article_probe: backward jalr (no flush-like)
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   target_mean_ticks = 0.000
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   control_mean_ticks= 0.000
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   target_hit_rate   = 100.000%
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   control_hit_rate  = 100.000%
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   delta_mean_ticks  = 0.000
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   delta_hit_rate    = 0.000%
+Mar 15 12:15:54 revyos-meles kernel: article_probe: backward jalr (with flush-like)
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   target_mean_ticks = 0.000
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   control_mean_ticks= 0.000
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   target_hit_rate   = 100.000%
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   control_hit_rate  = 100.000%
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   delta_mean_ticks  = 0.000
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   delta_hit_rate    = 0.000%
+Mar 15 12:15:54 revyos-meles kernel: article_probe: ===== round 2/3 =====
+Mar 15 12:15:54 revyos-meles kernel: article_probe: positive control load A / probe A,B
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   target_mean_ticks = 0.000
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   control_mean_ticks= 0.000
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   target_hit_rate   = 100.000%
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   control_hit_rate  = 100.000%
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   delta_mean_ticks  = 0.000
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   delta_hit_rate    = 0.000%
+Mar 15 12:15:54 revyos-meles kernel: article_probe: positive control load B / probe B,A
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   target_mean_ticks = 0.000
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   control_mean_ticks= 0.000
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   target_hit_rate   = 100.000%
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   control_hit_rate  = 100.000%
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   delta_mean_ticks  = 0.000
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   delta_hit_rate    = 0.000%
+Mar 15 12:15:54 revyos-meles kernel: article_probe: forward direct jump (no flush-like)
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   target_mean_ticks = 0.000
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   control_mean_ticks= 0.000
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   target_hit_rate   = 100.000%
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   control_hit_rate  = 100.000%
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   delta_mean_ticks  = 0.000
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   delta_hit_rate    = 0.000%
+Mar 15 12:15:54 revyos-meles kernel: article_probe: forward direct jump (with flush-like)
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   target_mean_ticks = 0.000
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   control_mean_ticks= 0.000
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   target_hit_rate   = 100.000%
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   control_hit_rate  = 100.000%
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   delta_mean_ticks  = 0.000
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   delta_hit_rate    = 0.000%
+Mar 15 12:15:54 revyos-meles kernel: article_probe: backward direct jump (no flush-like)
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   target_mean_ticks = 0.000
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   control_mean_ticks= 0.000
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   target_hit_rate   = 100.000%
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   control_hit_rate  = 100.000%
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   delta_mean_ticks  = 0.000
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   delta_hit_rate    = 0.000%
+Mar 15 12:15:54 revyos-meles kernel: article_probe: backward direct jump (with flush-like)
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   target_mean_ticks = 0.000
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   control_mean_ticks= 0.000
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   target_hit_rate   = 100.000%
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   control_hit_rate  = 100.000%
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   delta_mean_ticks  = 0.000
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   delta_hit_rate    = 0.000%
+Mar 15 12:15:54 revyos-meles kernel: article_probe: forward jalr (no flush-like)
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   target_mean_ticks = 0.000
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   control_mean_ticks= 0.000
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   target_hit_rate   = 100.000%
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   control_hit_rate  = 100.000%
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   delta_mean_ticks  = 0.000
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   delta_hit_rate    = 0.000%
+Mar 15 12:15:54 revyos-meles kernel: article_probe: forward jalr (with flush-like)
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   target_mean_ticks = 0.000
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   control_mean_ticks= 0.000
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   target_hit_rate   = 100.000%
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   control_hit_rate  = 100.000%
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   delta_mean_ticks  = 0.000
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   delta_hit_rate    = 0.000%
+Mar 15 12:15:54 revyos-meles kernel: article_probe: backward jalr (no flush-like)
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   target_mean_ticks = 0.000
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   control_mean_ticks= 0.000
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   target_hit_rate   = 100.000%
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   control_hit_rate  = 100.000%
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   delta_mean_ticks  = 0.000
+Mar 15 12:15:54 revyos-meles kernel: article_probe:   delta_hit_rate    = 0.000%
+Mar 15 12:15:55 revyos-meles kernel: article_probe: backward jalr (with flush-like)
+Mar 15 12:15:55 revyos-meles kernel: article_probe:   target_mean_ticks = 0.000
+Mar 15 12:15:55 revyos-meles kernel: article_probe:   control_mean_ticks= 0.000
+Mar 15 12:15:55 revyos-meles kernel: article_probe:   target_hit_rate   = 100.000%
+Mar 15 12:15:55 revyos-meles kernel: article_probe:   control_hit_rate  = 100.000%
+Mar 15 12:15:55 revyos-meles kernel: article_probe:   delta_mean_ticks  = 0.000
+Mar 15 12:15:55 revyos-meles kernel: article_probe:   delta_hit_rate    = 0.000%
+Mar 15 12:15:55 revyos-meles kernel: article_probe: ===== round 3/3 =====
+Mar 15 12:15:55 revyos-meles kernel: article_probe: positive control load A / probe A,B
+Mar 15 12:15:55 revyos-meles kernel: article_probe:   target_mean_ticks = 0.000
+Mar 15 12:15:55 revyos-meles kernel: article_probe:   control_mean_ticks= 0.000
+Mar 15 12:15:55 revyos-meles kernel: article_probe:   target_hit_rate   = 100.000%
+Mar 15 12:15:55 revyos-meles kernel: article_probe:   control_hit_rate  = 100.000%
+Mar 15 12:15:55 revyos-meles kernel: article_probe:   delta_mean_ticks  = 0.000
+Mar 15 12:15:55 revyos-meles kernel: article_probe:   delta_hit_rate    = 0.000%
+Mar 15 12:15:55 revyos-meles kernel: article_probe: positive control load B / probe B,A
+Mar 15 12:15:55 revyos-meles kernel: article_probe:   target_mean_ticks = 0.000
+Mar 15 12:15:55 revyos-meles kernel: article_probe:   control_mean_ticks= 0.000
+Mar 15 12:15:55 revyos-meles kernel: article_probe:   target_hit_rate   = 100.000%
+Mar 15 12:15:55 revyos-meles kernel: article_probe:   control_hit_rate  = 100.000%
+Mar 15 12:15:55 revyos-meles kernel: article_probe:   delta_mean_ticks  = 0.000
+Mar 15 12:15:55 revyos-meles kernel: article_probe:   delta_hit_rate    = 0.000%
+Mar 15 12:15:55 revyos-meles kernel: article_probe: forward direct jump (no flush-like)
+Mar 15 12:15:55 revyos-meles kernel: article_probe:   target_mean_ticks = 0.000
+Mar 15 12:15:55 revyos-meles kernel: article_probe:   control_mean_ticks= 0.000
+Mar 15 12:15:55 revyos-meles kernel: article_probe:   target_hit_rate   = 100.000%
+Mar 15 12:15:55 revyos-meles kernel: article_probe:   control_hit_rate  = 100.000%
+Mar 15 12:15:55 revyos-meles kernel: article_probe:   delta_mean_ticks  = 0.000
+Mar 15 12:15:55 revyos-meles kernel: article_probe:   delta_hit_rate    = 0.000%
+Mar 15 12:15:55 revyos-meles kernel: article_probe: forward direct jump (with flush-like)
+Mar 15 12:15:55 revyos-meles kernel: article_probe:   target_mean_ticks = 0.000
+Mar 15 12:15:55 revyos-meles kernel: article_probe:   control_mean_ticks= 0.000
+Mar 15 12:15:55 revyos-meles kernel: article_probe:   target_hit_rate   = 100.000%
+Mar 15 12:15:55 revyos-meles kernel: article_probe:   control_hit_rate  = 100.000%
+Mar 15 12:15:55 revyos-meles kernel: article_probe:   delta_mean_ticks  = 0.000
+Mar 15 12:15:55 revyos-meles kernel: article_probe:   delta_hit_rate    = 0.000%
+Mar 15 12:15:55 revyos-meles kernel: article_probe: backward direct jump (no flush-like)
+Mar 15 12:15:55 revyos-meles kernel: article_probe:   target_mean_ticks = 0.000
+Mar 15 12:15:55 revyos-meles kernel: article_probe:   control_mean_ticks= 0.000
+Mar 15 12:15:55 revyos-meles kernel: article_probe:   target_hit_rate   = 100.000%
+Mar 15 12:15:55 revyos-meles kernel: article_probe:   control_hit_rate  = 100.000%
+Mar 15 12:15:55 revyos-meles kernel: article_probe:   delta_mean_ticks  = 0.000
+Mar 15 12:15:55 revyos-meles kernel: article_probe:   delta_hit_rate    = 0.000%
+Mar 15 12:15:55 revyos-meles kernel: article_probe: backward direct jump (with flush-like)
+Mar 15 12:15:55 revyos-meles kernel: article_probe:   target_mean_ticks = 0.000
+Mar 15 12:15:55 revyos-meles kernel: article_probe:   control_mean_ticks= 0.000
+Mar 15 12:15:55 revyos-meles kernel: article_probe:   target_hit_rate   = 100.000%
+Mar 15 12:15:55 revyos-meles kernel: article_probe:   control_hit_rate  = 100.000%
+Mar 15 12:15:55 revyos-meles kernel: article_probe:   delta_mean_ticks  = 0.000
+Mar 15 12:15:55 revyos-meles kernel: article_probe:   delta_hit_rate    = 0.000%
+Mar 15 12:15:55 revyos-meles kernel: article_probe: forward jalr (no flush-like)
+Mar 15 12:15:55 revyos-meles kernel: article_probe:   target_mean_ticks = 0.000
+Mar 15 12:15:55 revyos-meles kernel: article_probe:   control_mean_ticks= 0.000
+Mar 15 12:15:55 revyos-meles kernel: article_probe:   target_hit_rate   = 100.000%
+Mar 15 12:15:55 revyos-meles kernel: article_probe:   control_hit_rate  = 100.000%
+Mar 15 12:15:55 revyos-meles kernel: article_probe:   delta_mean_ticks  = 0.000
+Mar 15 12:15:55 revyos-meles kernel: article_probe:   delta_hit_rate    = 0.000%
+Mar 15 12:15:55 revyos-meles kernel: article_probe: forward jalr (with flush-like)
+Mar 15 12:15:55 revyos-meles kernel: article_probe:   target_mean_ticks = 0.000
+Mar 15 12:15:55 revyos-meles kernel: article_probe:   control_mean_ticks= 0.000
+Mar 15 12:15:55 revyos-meles kernel: article_probe:   target_hit_rate   = 100.000%
+Mar 15 12:15:55 revyos-meles kernel: article_probe:   control_hit_rate  = 100.000%
+Mar 15 12:15:55 revyos-meles kernel: article_probe:   delta_mean_ticks  = 0.000
+Mar 15 12:15:55 revyos-meles kernel: article_probe:   delta_hit_rate    = 0.000%
+Mar 15 12:15:55 revyos-meles kernel: article_probe: backward jalr (no flush-like)
+Mar 15 12:15:55 revyos-meles kernel: article_probe:   target_mean_ticks = 0.000
+Mar 15 12:15:55 revyos-meles kernel: article_probe:   control_mean_ticks= 0.000
+Mar 15 12:15:55 revyos-meles kernel: article_probe:   target_hit_rate   = 100.000%
+Mar 15 12:15:55 revyos-meles kernel: article_probe:   control_hit_rate  = 100.000%
+Mar 15 12:15:55 revyos-meles kernel: article_probe:   delta_mean_ticks  = 0.000
+Mar 15 12:15:55 revyos-meles kernel: article_probe:   delta_hit_rate    = 0.000%
+Mar 15 12:15:55 revyos-meles kernel: article_probe: backward jalr (with flush-like)
+Mar 15 12:15:55 revyos-meles kernel: article_probe:   target_mean_ticks = 0.000
+Mar 15 12:15:55 revyos-meles kernel: article_probe:   control_mean_ticks= 0.000
+Mar 15 12:15:55 revyos-meles kernel: article_probe:   target_hit_rate   = 100.000%
+Mar 15 12:15:55 revyos-meles kernel: article_probe:   control_hit_rate  = 100.000%
+Mar 15 12:15:55 revyos-meles kernel: article_probe:   delta_mean_ticks  = 0.000
+Mar 15 12:15:55 revyos-meles kernel: article_probe:   delta_hit_rate    = 0.000%
+Mar 15 12:15:55 revyos-meles kernel: article_probe: BTB-flush-feasibility round=0 trained=0 flushed=0 per_call_train=0.000 per_call_flush=0.000
+Mar 15 12:15:55 revyos-meles kernel: article_probe: BTB-flush-feasibility round=1 trained=0 flushed=0 per_call_train=0.000 per_call_flush=0.000
+Mar 15 12:15:55 revyos-meles kernel: article_probe: BTB-flush-feasibility round=2 trained=0 flushed=0 per_call_train=0.000 per_call_flush=0.000
+Mar 15 12:15:55 revyos-meles kernel: article_probe: BTB-flush-feasibility aggregate trained=0 flushed=0 diff=0
+Mar 15 12:15:56 revyos-meles kernel: article_probe: exit sink=18446744073709534416

@@ -1,0 +1,1182 @@
+[  900.305975] audit: type=1101 413 uid=0 auid=4294967295 ses=42=PAM:accounting grantors=pam_peropenssh/sshd-session" hostname=192.168.1.103 addr=192.168.1.103 terminal=ssh res=success'
+[  900.334408] audit: type=1103 audit(1773388472.836:237): pid=1413 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='op=PAM:setcred grantors=pam_permit acct="debian" exe="/usr/lib/openssh/sshd-session" hostname=192.168.1.103 addr=192.168.1.103 terminal=ssh res=success'
+[  900.362393] audit: type=1006 audit(1773388472.836:238): pid=1413 uid=0 subj=unconfined old-auid=4294967295 auid=1000 tty=(none) old-ses=4294967295 ses=13 res300 audit(1773388472.836:238): arch=c00000f3 syscall=64 success=yes exit=4 a0=6 a1=3fd23b7fa0 a23 auid=1000 uid=0 gid=0 euid=0 suid=0 fsuid=0 egid=0 sgid=0 fsgi-session" exe="/usr/lib/openssh/sshd-session" subj=unconfined key=(null)
+[  900.405124] audit: type=1327 audit(1773388472.836:238): proctitle=737368642D73657379765D
+[  900.525294] audit: type=1105 audit(1773388473.028:239): pid=1unconfined msg='op=PAM:session_open grantors=pam_selinux,pam_log_unix,pam_systemd,pam_mail,pam_limits,pam_env,pam_env,pam_selinuenssh/sshd-session" hostname=192rminal=ssh res=success'
+[  900.773388473.032:240): pid=1421 uid=0 auid=1000 ses=13 subj=unconfined msg='op=PAM:setcred grantors=pam_permit acct="debian" exe="/stname=192.168.1.103 addr=192.168.1.103 terminal=ssh res=success'
+[  900.587843] audit: type=1130 audit(1773388473.088:241): pid=1 uid=0 auid=4294967295 ses=42949systemd-tmpfiles-clean comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=udit: type=1131 audit(1773388473.092:242): pid=1 uid=0 auid=4294fined msg='unit=systemd-tmpfileslib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[  900.730016] audit: type=1100 audit(1773388473.232:243): pid=1426 uid=1000 auid=1000 ses=13 subj=unconfined msg='op=PAM:authentication grantors=pam_permit accostname=? addr=? terminal=? res=success'
+Broadcast message from root@r4:34 CST):
+The system will reboot now!
+         Stopping sessiUser debian...
+         Stopping session-4.scope 
+         Stopping n c1 of User lightdm...
+[system-modprobe.slice - Slice /system/modprobe.
+[  OK  ] Stopped target bluetooth.target - Bluetooth Support.
+[  OK  ] Stopped target graphical.target - Graphical Interface.
+[  OK  ] Stopped target multi-user.target - Multi-User System.
+[  OK  ] Stopped target getty.target - Login Prompts.
+[  OK  ] Stopped target network-online.target - Network is Online.
+[  OK  ] Stopped target sound.target - Sound Card.
+[  OK  ] Stopped target timers.target - Timer Units.
+[  OK  ] Stopped apt-daily-upgrade.timer - Daily apt upgrade and clean activities.
+[  OK  ] Stopped apt-daily.timer - Daily apt download activities.
+[  OK  ] Stopped dpkg-db-backup.timer - Daily dpkg database backup timer.
+[  OK  ] Stopped e2scrub_all.timer - Periodic ext4 Online Metadata Check for All Filesystems.
+[  OK  ] Stopped fstrimsystem blocks once a week.
+[  OK  ] Stopped logrotate.timer - Daily rotation of log files.
+[  OK  ] Stopped man-db.timer - Daily man-db regeneration.
+[  OK  ] Stopped systemd-tmpfilep of Temporary Directories.
+[ time-set.target - System Time Set.
+[  OK fkill.socket - Load/Save RF atch.
+[  OK  ] Stopped NetworkManager-wait-online.service - Network Maopping alsa-restore.service - Save/Restore Sound Card State...
+         Stopping cron.service - Regular background program processing daemon...
+         Stopping getty@tty1.service - Getty on tty1...
+         Stopping lightdm.service - Light Display Manager...
+         Stopping polkanager...
+         Stopping ealtimeKit Scheduling Policy [0;1;39mserial-getty@ttyS0.servi.
+         Stopping ssh.service - OpenBSD Secure Shell server...
+         Stopping systemd-networkd-persistent-storage.service - Enable Persistent Storage in systemd-networkd...
+         Stopp.service - Load/Save OS Random Seed...
+[  OK  ] Stopped systemd-udev-load-credentials.service - Lo
+         Stopping udisks2.service - Disk Manager...
+         Stopping power management...
+[  OK  ] Stopped cron.service - Regular background program processing daemon.
+[39mrtkit-daemon.service - RealtimeKit Scheduling Policy Served upower.service - Daemon for power management.
+[  OK  ] Stopped udisks2.service - Disk Manager.
+[  OK  ] S0m - Authorization Manager.
+[  OK  ] Stopped getty@tty1.service - Getty on tty1.
+[  OK  ] Stopped ssh.service - OpenBSD Secure Shell server.
+[  OK  ] Stopped alsa-restore.service - Save/Restore Sound Card State.
+[  OK  ] Stopped tent-storage.service - Enable Persistent Storage in systemd-networkd.
+[  OK  ] Stopped session-13.scope - Session 13 of User debian.
+[  OK  ] Removed slice system-getty.slice - Slice /system/getty.
+1;39msystemd-random-seed.service - Load/Save OS Random Seed.[0;1;39msession-c1.scope - Session c1 of User lightdm.
+         Stopping user@103UID 103...
+[  OK  ] Stopped lightdm.service - Light Display Manager.
+[  OK  ] Stopped serial-getty@ttyS0.service - Serial Getty on ttyS0.
+[  OK  ] Stopped anager for UID 103.
+[  OK  ] Stopped session-4.scope - Session 4 of User debian.
+[  OK  ] Removed slice system-serial\x2dgetal-getty.
+         Stopping user-runtime-dir@103.serv… Runtime Directory /run/user/103...
+         Stopping user@1000.service - User Manager [  OK  ] Unmounted un/user/103.
+[  OK  ] Stopped 0;er Runtime Directory /run/[  OK  ] Removed slicUser Slice of UID 103.
+[  OK  ] Stopped user@1000.service - Use         Stopping systemd-user-sessions.service - Permit User Sessions...
+         Stopping user-me Directory /run/user/1000...
+0;1;39mrun-user-1000.mount - /run/user/1000.
+[  OK  ] Stopped e - Permit User Sessions.
+[  OK  ] Stopped user-runtime-dir@1000.servser/1000.
+e user-1000.slice - User Slice of UID 1000.
+et network.target - Network.
+et remote-fs.target         Stopping NetwoManager...
+         Stopping networking.service - Raise network interfaces...
+md-logind.service - User Log         Stopping systemd-networkd.service - Network Configuration...
+         Stopping wpa_supplicant.service - WPA supplicant...
+[  OK  ] Stopped systemd-networkd.service - Network Configuration.
+[  OK  ] Stopped systemd-logind.service - User Login Management.
+1;39mwpa_supplicant.service [  OK  ] Stopped networking.service - Raise network interfaces.
+[  OK  ] Stopped NetworkManager.service - Network Manager.
+[  OK  ] Stopped target network-pre.target - Preparation for Network.
+service - D-Bus System Message Bus...
+les.service - nftables...
+1;39msystemd-network-generator.…ork units from Kernel command line.
+[  OK  ] Stopped dbus.service - D-Bus System Message Bus.
+[  OK  ] Stopped target basic.target - Basic System.
+[  OK  ] Stopped target paths.target - Path Units.
+[  OK  ] Stopped systemd-ask-password-conso…equests to Console Directory Watch.
+[  OK  ] Stopped systemd-ask-password-wall.…d Requests to Wall Directory Watch.
+[  OK  ] Stopped target slices.target - Slice Units.
+[  OK  ] Removed slice user.slice - User and Session Slice.
+[  OK  ] Stopped target sockets.target - Socket Units.
+[  OK  ] Closed dbus.socket - D-Bus System Message Bus Socket.
+[  OK  ] Closed ssh.socket - OpenBSD Secure Shell server socket.
+[  OK  ] Closed sshd-unix-local.socket - Op…temd-ssh-generator, AF_UNIX Local).
+[  OK  ] Closed systemd-hostnamed.socket[  OK  ] Stopped target sysinit.target -[  OK  ] Closed systemd-networkd.socket - Network Service Netlink Socket         Stopping systemd-binfmt.service - Set Up Additional Binary Formats...
+[  OK  ] Stopped systemd-sysctl.service [  OK  ] Stopped systemd-modules-load.service - Load Kernel Modules.
+         Stopping systemd-timesyncd.service - Network Time Synchronization...
+[  OK  ] Stopped systemd-tmpfiles-setup.ser…reate System Files and Directories.
+[  OK  ] Stopped  - Network Time Synchronization.
+[  OK  ] Stopped nftables.service - nftables.
+[  OK  ] Stopped systemd-binfmt.service - Set Up Additional Binary Forma[  OK  ] Unset automount proc-sys-fs-binfmtnt Point.
+et local-fs.target - Local File Systems.
+         Unmounting boo         Unmounting run-lock.mount - Legacy Locks Directory /run/lock...
+         Unmounting tmp.mount - Temporary Directory[  905.215193] EXT4-fs (mmcblk1p2): unmounting filesystem 592e429a-428f-4ca2-a1fd-a42a3d653c33.
+[0;1;39mrun-lock.mount - Leg
+0;1;39mboot.mount - /boot.
+[  OK  ] Unmounted tmp.mount - Temporary[  OK  ] Stopped targaps.
+;39mdev-disk-by\x2dd…1\x2dpart
+[  OK  ] Stopped systemd-fsck@dev-disk-by\xcbd06891.
+[  905.363914] kauditd_printk_skb: 53 callbacks suppressed
+[  9t(1773388477.868:295): pid=1 uid5 subj=unconfined msg='unit=syst-9b286a5b\x2d9965\x2d442e\x2da0d exe="/usr/lib/systemd/systemd" =success'
+[  OK  ] Rtemd\x2dfs…slice - Slice /system/systemd-fsck.
+[  OK  ] Stopped target local-fs-pre.target…Preparation for Local File Systems.
+[  OK  ] Stopped 0m…mount Root and Kernel File[  905.455864] audit: type=1131  uid=0 auid=4294967295 ses=42949systemd-remount-fs comm="systemd hostname=? addr=? terminal=? reStopped systemd-tmpfileDevice Nodes in /dev.
+audit(1773388478.004:297): pid=1 uid=0 auid=4294967295 ses=42949systemd-tmpfiles-setup-dev comm=systemd" hostname=? addr=? termi  ] Stopped systemd-tmpfiles-setup-dev…ic Dev[  905.539838] audit: type=1131  uid=0 auid=4294967295 ses=42949systemd-tmpfiles-setup-dev-earlystemd/systemd" hostname=? addr=? terminal=? res=success'
+[  OK  ] Reached target shutdown.target - System Shutdown.
+[  OK  ] Deactivated swap dev-disk-by\x2dpaeedd135f.
+[  OK  ] Deactivated swap dev-disk-by\x2did…k/by-id/mmc-SM128_0xa6938d[  OK  ] Deactivated 7090000.mmc-part/by-partla[  OK  ] Deactivated swap dev-disk-by\x2dpa…bcaaf0-e098-43b9-beef-1f8d[  OK  ] Deactivated path/platform-ffe7090000.mmc-part3.
+swap dev-disk-by\x2dpa…f3cd9f-cd7d-489e-998c-b78d[  OK  ] Deactivated swap dev-disk-by\x2duu841f77e8.
+[  OK  ] Deactivated swap dev-disk-by\x2dpabel/swap.
+[  OK  ] Deactivated m-ffe7090000.mmc-part/by-p[  OK  ] Deactivated  - /dev/mmcblk1p3.
+[  OK  ] Deactivated swap dev-disk-by\x2ddi…q-1\x2dpart3.swap - Swap Partition.
+[  OK  ] Reached target umount.target - Unmount All Filesystems.
+[  OK  ] Reached target final.target - Late Shutdown Services.
+;1;39msystemd-reboot.service[  905.867809] audit: type=1130 audit(1773388478.372:299): pid=1 uid=0 auid=4294967295 ses=42949systemd-reboot comm="systemd" extname=? addr=? terminal=? res=success'
+[  905.888045] audit: ty): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=unconfined mstemd" exe="/usr/lib/systemd/syst? res=success'
+[  OK  ] Reached target rebo
+audit(1773388478.432:301): prog-audit: type=1334 audit(1773388478.432:302): prog-id=37 op=UNLOAD
+[  905.954714] audit: type=1334 id=19 op=UNLOAD
+[  905.961848] 8.456:304): prog-id=21 op=UNLOAD
+[  906.032577] watchdog: watchdo[  906.104457] systemd-shutdown[opsys DesignWare Watchdog', vers 906.115702] systemd-shutdown[1]re timeout of 10min.
+1]: Syncing filesystems and block devices.
+[  906.814611] systemd-shutdown[1]: Sending SIGTERM to remaining[  906.843207] systemd-journald[249]: Received SIGTERM from PID 1 (systemd-shutdow).
+[  906.938236] systemd-shutdown[1]: Sending SIGKILL to remaining processes...
+[  906.964539] systemd-shutdown[1]: Unmounting file systems.
+: Unmounting '/run/credentials/systemd-journald.service'.
+[  906.983416] (sd-remount)[1520 options ''.
+[  907.047378] EXT4-fs (mmcblk1p2-ae12-89aef286ef26 ro.
+[  907.075054] systemd-shutdown[1]: All filesystems unmounted.
+[  907.080735] systemd-shutdown[085895] systemd-shutdown[1]: All63] systemd-shutdown[1]: Detachi[  907.101336] systemd-shutdown[[  907.106967] systemd-shutdown[1]: Stopping MD devices.
+[  907l MD devices stopped.
+[  907.11hing DM devices.
+[  907.123089]ices detached.
+[  907.128514] sems, swaps, loop devices, MD dev  907.138189] watchdog: watchdog[  907.145372] systemd-shutdown[k devices.
+[  907.152392] syste[  907.186693] reboot: Restartinevent soc:th1520-event: set rebootmode:0x20
+[APP][E] protocol_connect failed--------------------------------  _____ _____  _  __
+ |  __ \           (_)/ ____|  __ \| |/ /
+  | | ' / 
+ |  _  / | | | | | | |\___ \| |  | |  <  
+ | | \ \ 
+ |_|  \_\__,_|\__, |_|_____/|_____/|_|\_\
+               __/       |___/                      
+                    -- Presented by ISCAS
+-----------------------------------------
+U-Boot SPL 2020.01-g0028a957-dirty (Mar 02 2026 - 17:15:08 +0800)
+FM[1] lpddr4x dualrank freq=3733 64bit dbi_off=n sdram init
+found ddr boundary <0x200000000>
+ddr initialized, jump to uboot
+image has no header
+U-Boot 2020.01-g0028a957-dirty (Mar 02 2026 - 17:15:08 +0800)
+CPU:   rv64imafdcvsu
+Model: Milk-V Meles
+DRAM:  8 GiB
+aon wakeup by gpio enabled
+aon wakeup by rtc enabled
+iic id:0 addr_mode:0 speed:2
+C910 CPU FREQ: 750MHz
+MMC:   sdhci@ffe7080000: 0, sd@ffe7090000: 1
+Loading EnvironmenCard did not respond to voltage select!
+*** Warning - No block device, using default environment
+In:    serial@ffe7014000
+Out:   serial
+Err:   serial
+light_c9to set gpio output high
+light_c to set gpio output high
+Use raing Environment to MMC... select!
+No block device
+Failed
+eth1addr: 32:81:b8:84:d5:bc
+Nethernet@ffe7070000 (eth0) using MAC address - 32:81:b8:84:d5:bb
+eth0: ethernet@ffe7070000
+Hit any key to stop autoboot:  2  1  0 
+Unknown command 'usb' - try 'help'
+53192 bytes read in 4 ms (12.7 MiB/s)
+pmic_dev_num:2 offset:60 addr:1099510546492
+regu_num:17 offset:178 addr:1099510546610
+-->pmic_dev_num:2 offset:60
+-->r5281216 bytes read in 223 ms (22.6 MiB/s)
+1736 bytes read in 2 ms (847.7 KiB/s)
+ MiB/s)
+Card did not respond to voltage select!
+Block device mmc 0 not supported
+ERROR:runcmd read mmc 0:1 0xffe65a00 0 8 failed!
+fixup memory region from [0x00020000 ~ 0x200000000]
+Retrieving file: /extlinux/extlinux.conf
+935 bytes read in 2 ms (456.1 KiB/s)
+U-Boot menu
+1:	RevyOS GNU/Linux 6.6.119-th1520
+2:	RevyOSe target)
+Enter choice: 1:	RevyOS GNU/Linux 6.6.119-th15-6.6.119-th1520
+22279227 bytes read in 935 ms (22.7 MiB/s)
+Retrieving file: /vmlinuz-6.6.119-th1520
+14205105 bytes read in 596 ms (2D=80a5a8e9-c744-491a-93c1-4f4194wait rw earlycon clk_ignore_unus=rw,noatime rootrwreset=yes
+Ret6.6.119-th1520/thead/th1520-milkv-meles-16g.dtb
+s)
+   Uncompressing Kernel ImagKernel image compression size = 0x08000000, address = 0x20000000   Loading Ramdisk to 18ac0000, OK
+   Using Device Tree in plac00003813117
+Starting kernel ...
+## fdt 
+OpenSBI v1.3-492-g1b8e883a
+  ___ _____
+  / __ \              |_ __   ___ _ __ | (___ | |_) |___ \|  _ < | |
+ | |__| | |_) |  __/ | | |____) | |_) || |_
+  \____/| .__/ \___|_| |_|_____/|_ |_|
+thead: perf before mcpuid=0x90c0hcr=0x17f mxstatus=0xc0638000 mhint=0x66e30c mhint2=0x420000 mhipen=0x1 mccr2=0xe2490009 mhcr=0x17f mxstatus=0xc0638000 mhint=0x410
+thead: before mcounteren=0xounteren=0x7
+thead: before mcou0 mhpmer=0x0 shpmcr=0x0 shpmsr=0x0 shpmer=0x0 shpm_inh=0x0
+thea_delta=0
+thead: hart0 alt(mcounet_delta=0
+thead: hart0 probe scycle_delta=0 shpmcounter3_delta=0 minstret_delta2=0
+thead: harounteren=0xffffffff mcountinh=0xafter  mcounterwen=0xd mhpmcr=0xfffffffffffe shpmcr=0x2c03 shpmsr=0x2c02 shpmer=0xffffffffffffffrt0 CSR dump begin =====
+thead:ead: csr mvendorid          [0xf11] = 0x5b7
+thead: csr marchid  csr mimpid             [0xf13] = 0x0
+thead: csr mhartid            [0xf14] = 0x0
+thead: csr m00000000b4112d
+thead: csr mstatus            [0x300] = 0x800000          [0x305] = 0xc00
+thead = 0xb109
+thead: csr mideleg            [0x303] = 0x20222
+thead: csr mie                [0x304       [0x344] = 0x0
+thead: csr mscratch           [0x340] = 0x4d000
+thead: csr mepc          r mcause             [0x342] = 0  [0x343] = 0x7a002673
+thead: csr menvcfg            [0x30a] = 
+thead: csr mcounteren          mcountinhibit      [0x320] = 0x        [0xb00] = 0x26
+thead: c0x4
+thead: csr mcyclecfg       l=0x32102673>
+thead: csr minstrse=0x2 tval=0x32202673>
+thead: -- T-Head custom machine CSRs --[0x7c0] = 0xc063ac00
+thead: csr17f
+thead: csr mcor            r2              [0x7c3] = 0xe249    [0x7c4] = 0x0
+thead: csr mhint              [0x7c5] = 0x66e30c
+thead: csr mrmr               [0x7c6] = 0x0
+thead: csr mrvbr              [0x7c7] = 0xffff      [0x7c8] = 0x0
+thead: csr mcounterwen        [0x7c9] = 0xd[0x7ca] = 0x0
+thead: csr mcountd: csr mhint2             [0x7cc            [0x7cd] = 0x10404040
+thead: csr mhint4             dr             [0x7e0] = 0x0
+the1] = 0x0
+thead: csr mnmicause sr mnmipc             [0x7e3] =    [0x7f0] = 0x2c03
+thead: csr mhpmsr             [0x7f1] = 0x2c02
+thead: csr mhpmer             [0x7f2] = 0xfffffffffffffffe
+thead: csr msmpr              [0x7f3] = 0x1
+thead: csr mteecfg            [0x7f4] = 0x5a
+thead: csr mzoneid            [0x7f5] = 0x0
+thead: csr ml2cpid            [0x7f6] = 0x0
+thead: csr0
+thead: csr mdtcmcr            [0x7f8] = 0x0
+thead: csr usp                [0x7d1] = 0x0
+the2] = 0x0
+thead: csr mcindex    r mcdata0            [0x7d4] = 0x0
+thead: csr mcdata1          r              [0x7d6] = 0x0
+thd7] = 0x0
+thead: csr mbeaddr            [0x7d8] = 0x0
+thead: c0x110ca000
+thead: csr mapbaddr 000000
+thead: csr mwmsr        mhaltcause         [0xfe0] = 0x0[0xfe1] = 0x0
+thead: csr mpcfifd: ===== hart0 CSR dump end ====it: line:748 enter. cold_boot:1
+fdt addr get 58720256
+Mbox icu_cpu_id: 3
+lk-V Meles
+Platform Features           : medeleg
+Platform HART Count         : 4
+Platform IPIlatform Timer Device       : aclint-mtimer @ 3000000Hz
+PlatformPlatform HSM Device         : li     : thead,c900-pmu
+Platform rm Shutdown Device    : ---
+Platform Suspend Device     : th152    : ---
+Firmware Base               : 0x0
+Firmware Size               : 361 KB
+Firmware RW Offset          : 0x40000
+Firmware RW Size            : 105 KB
+Firmware Heap Offset        : 0    : 49 KB (total), 3 KB (reser
+Firmware Scratch Size       : 64 B (free)
+MCOUNTEREN         BIT              : 0xfffffff0
+S
+MCOUNTERWEN (thead)        : 0xd
+MCOUNTERINTEN (thead)      : 0x0
+MCOUNTEROF (thead)         : 0x0
+SHPMINHIBIT (thead)          : 0x2c03
+MHPMSR (thead)    )             : 0xfffffffffffffffe
+SHPMCR (thead)             : 0x2c03
+SHPMSR (thead)                  : 0xfffffffffffffffe
+Runtime SBI Version         : 2.0time,rfnc,ipi,base,hsm,susp,pmu,dbcn,legacy,vendor
+Experimental SBI Extensions : fwft,sse
+Do
+Domain0 Boot HART           :  0*,1*,2*,3*
+Domain0 Region00            : 0x000000ffe7014000-0: (R,W)
+Domain0 Region01       00ffdc00bfff M: (I,R,W) S/U: ()
+Domain0 Region02            : 0x000000ffdc000000-0x000000ffdc00 Region03            : 0x0000000000040000-0x000000000005ffff M:            : 0x0000000000000000- ()
+Domain0 Region05           d8ffffff M: (I,R,W) S/U: (R,W)
+0000000000000000-0xffffffffffffffff M: () S/U: (R,W,X)
+Domain0 Next Address        : 0x00000000      : 0x0000000003800000
+Domain0 Next Mode           : S-modeyes
+Domain0 SysSuspend               : 0
+Boot HART Domain            : root
+Boot HART Priv Vese ISA          : rv64imafdcvx
+headsstc,zicntr,zihpm
+Boot HARTT PMP Granularity   : 0 bits
+Booot HART MHPM Info         : 16 (0x0007fff8)
+Boot HART Debug Triggers    : 0 triggers
+Boot HART MIDELEG           : 0x0000000000020222
+Boot HART MEDELEG           : 0x000000000000b109
+[    0.000000] Linux version 6.6.119-th1520 (builder@revyos-riscv-builder) (riscv64-linux-gnu-gcc-14 (Ubuntu 14.2.0-19ubuntu2) 14.2.0, GNU ld (GNU Binutils for Ubuntu) 2.44) #2025.12.24.18.43+2a44b04d6 SMP Wed Dec 24 19:01:45 UTC 2025
+[    0.000000] random: crng init done
+[    0.000000] Machine model: Milk-V Meles
+[    0.000000] SBI specification v2.0 detected
+[    0.000000] SBI implementation ID=0x1 Version=0x10006
+[    0.000000] SBI TIME extension detected
+[    0.0000[    0.000000] SBI RFENCE extension detected
+[    0.000000] earfe7014000 (options '115200n8')
+[    0.000000] printk: bootconsole [uart0] enabled
+[    0.000000] efi: UEFI not found.
+[    0.000000] Reserved memory: created CMA memory pool at 0x00000003e4000000, size 320 MiB
+[    0.000000] OF: reserved mem: initialized node linux,cma, compatible id shared-dma-pool
+[    0.000000] OF: reserved mem: 0x00000003e4000000..0x00000003f7ffffff (327680 KiB) map reusable linux,cma
+[    0.000000] OF: reserved mem: 0x0000000000000000..0x000000000003ffff (256 KiB) nomap non-reusable mmode_resv1@0
+[    0.000000] OF: reserved mem: 0x0000000000040000..0x000000000005ffff (128 KiB) nomap non-reusable mmode_resv0@40000
+[    0.000000] OF: reserved mem: 0x0000000010000000..0x00000000166fffff (105472 KiB) nomap non-reusable framebuffer@10000000
+[    0.000000] OF: reserved mem: 0x000000001e000000..0xn-reusable memory@1E000000
+[    0.000000] OF: reserved mem: 0x0fff (2560 KiB) map non-reusable OF: reserved mem: 0x0000000020400000..0x000000002067ffff (2560 KiB) map non-reusable memory@20400000
+[    0.000000] OF: reserved mem: 0x0000000032000000..0x0000000032dfffff (14336 KiB) map non-reusable memory@32000000
+[    0.000000] OF: reserved mem: 0x0000000032e00000..0x00000000333ffmemory@32E00000
+[    0.000000] OF: reserved mem: 0x0000000033400000..0x00000000335fffff (2048 KiB) map non-reusable memory@33400000
+[    0.000000] OF: reserved mem: 0x0000000033600000..0x00000000337fffff (2048 KiB) map non-reusable memory@33600000
+[    0.000000] OF: reserved mem: 0x0000000038400000..0x000000003a1fffff (30720 KiB) nomap non-reusable memory@38400000
+[    0.000000] NUMA: No NUMA configuration found
+[    0.000000] NUMA: Faking a node at [mem 0x0000000000200000-0x00000003ffffffff]
+[    0.000000] NUMA: NODE_DATA [mem 0x3ffd8bb80-0x3ffd8dfff]
+[    0.000000] Zone ranges:
+[    0.000000]   DMA32    [mem 0x0000000000200000-0x00000000ffffffff]
+[    0.000000]   Normal   [mem 0x0000000100000000-0x00000003ffffffff]
+[    0.000000] Movabl 0.000000] Early memory node ranges
+[    0.000000]   node   0: [mem 0x0000000000200000-0x000000000fffffff]
+[    0.000000]   node   0: [mem 0x0000000010000000-0x00000000166fffff]
+[    0.000000]   node   0: [mem 0x0000000016700000-0x00000000383fffff]
+[    0.000000]   node   0: [mem 0x0000000038400000-0x000000003a1fffff]
+[    0.000000]   node   0: [mem 0x000000003a200000-0x00000003ffffffff]
+[    0.000000] Init00200000-0x00000003ffffffff]
+MA32: 512 pages in unavailable rtension detected
+[    0.000000]im
+[    0.000000] riscv: ELF capabilities acdfim
+[    0.000000] Queued spinlock using Ziccrse: enabled
+[    0.000000] percpu: Embedded 29 pages/cpu s80808 r8192 d29784 u118784
+ine: root=PARTUUID=80a5a8e9-c744-491a-93c1-4f4194fd690b console=ttyS0,115200 rootwait rw earlycon clk_ignore_unused loglevel=7 eth= rootrwoptions=rw,noatime rootrwreset=yes
+[    0.000000] Unknown kernel command line parameters "eth= rootrwoptions=rw,noatime rootrwreset=yes", will be passed to user space.
+[    0.000000] Dentry cache hash table entries: 2097152 (order: 12, 16777216 bytes, linear)
+[    0.000000] Inode-cache hash table entries: 1048576 (order: 11, 8388608 bytes, linear)
+[    0.000000] Fallback order for Node 0: 0 
+[    0.000000] Built 1 zonelists, mobility grouping on.  Total pages: 4128264
+[    0.000000] Policy zone: Normal
+[    0.000000] mem auto-init: stack:all(zero), heap alloc:on, heap free:off
+[    0.000000] software IO TLB: area num 4.
+[    0.000000] software IO TLB: mapped [mem 0x00000000fbfff000-0x00000000fffff000] (64MB)
+[    0.000000] Memory: 4030072K/16775168K available (10554K kernel code, 5081K rwdata, 14336K rodata, 2754K init, 523K bss, 617028K reserved, 327680K cma-reserved)
+[    0.000000] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=4, Nodes=1
+[    0.000000] ftrace: allocating 38093 entries in 149 pages
+[    0.000000] ftrace: allocated 149 pages with 4 groups
+[    0.000000] rcu: Hierarchical RCU implementation.
+[    0.000000] rcu: 	RCU restricting CPUs from NR_CPUS=64 to nr_cpu_ids=4.
+[    0.000000] 	Rude variant of Tasks RCU enabled.
+[    0.000000] 	Tracing variant of Tasks RCU enabled.
+[    0.000000] rcu: RCU calculated value of scheduler-enl   0.000000] rcu: Adjusting geomcpu_ids=4
+rqs: 64, preallocated irqs: 0
+[    0.000000] riscv-intc: 64 local interrupts mapped
+[    0.000000] plic: interrupt-controller@s with 4 handlers for 8 contextsng IPIs using ACLINT SSWI IPI exu_init: Setting srcu_struct sizes based on contention.
+[    0.0ource: mask: 0xffffffffffffffff e_ns: 881590404476 ns
+[    0.0000kHz, resolution 333ns, wraps every 4398046511097ns
+[    0.008641] riscv-timer: Timer interrupeadsstc extension
+[    0.017893] Console: colour dummy device 8 delay loop (skipped), value calculated using timer frequency.. 0.033469] pid_max: default: 32768 minimum: 301
+[    0.038685] LSM: initializing lsm=capability,f,integrity
+[    0.047227] land1050] Yama: becoming mindful.
+[    0.054836] AppArmor: AppArmor initialized
+[    0.059136] TOMOYO Linux initialized
+[    0.06e
+[    0.067272] Mount-cache hash table entries: 32768 (order: .075274] Mountpoint-cache hash table entries: 32768 (order: 6, 262144 bytes, linear)
+[    0.088063] RCU Tasks Rude: Setting shift to 2 and lim to 1 r_ids=4.
+[    0.097797] RCU Tasklim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=4.
+[    0.107611] riscv: ELF compat mode unsupported
+[    0.107673] ASID alloca)
+[    0.118182] rcu: Hierarchical SRCU implementation.
+[    0.123224] rcu: 	Max phase no-dela915] EFI services will not be avinging up secondary CPUs ...
+thet_delta=0
+thead: hart1 alt(mcotret_delta=0
+thead: hart1 probe scycle_delta=0 shpmcounter3_dela2=0 minstret_delta2=0
+thead: hart1 smcntrpmf=0
+[    0.184181] cpu1: Ratio of by access is 6.14, unaligned accese_delta=0 minstret_delta=0
+theacle_delta=0 minstret_delta=0
+thead: hart2 probe scycle_delta=0 shpmcounter3_delta=0 time_delta=1240 mcycle_delta2=0 minstret_de
+te access time to unaligned word access is 6.14, unaligned accesses are fast
+thead: hart3 mcycle_delta=0 minstret_delta=0
+thead: hart3 alt(mcountinh|=0x5) mcycle_delta=0 minstret_delta=0
+thshpmcounter3_delta=0 time_delta=lta2=0
+thead: hart3 smcntrpmf=0
+te access time to unaligned word access is 6.14, unaligned accesses are fast
+[    0.306653] smp[    1.675480] node 0 deferred pages initialised in 1356ms
+[    1.686337] devtmpfs: initialized
+[    1.720189] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 7645041785100000 ns
+[    1.730425] frder: 4, 65536 bytes, linear)
+[    1.752517] pinctrl core: initialized pinctrl subsystem
+F_NETLINK/PF_ROUTE protocol fami[    1.770423] DMA: preallocated 2048 KiB GFP_KERNEL pool for atomic allocations
+[    1.778616] DMA: preallocated 2048 KiB GFP_ allocations
+[    1.787196] aud(disabled)
+[    1.793203] audit: type=2000 audit(1.684:1): state=initialized audit_enabled=0 re Registered thermal governor 'fal_sys: Registered thermal governhermal_sys: Registered thermal governor 'step_wise'
+[    1.813969] thermal_sys: Registered thermal governor 'user_space'
+[    1.820242] thermal_sys: Registered thermal governor 'power_allocator'
+[    1.826708] cpuidle: us73] cpuidle: using governor menu[    1.866074] cpu0: Ratio of byte access time to unaligned word access is 6.14, unaligned accesses are fast
+[    1.876194] suspend: SBI SUSP extension detected
+[    1.894613] /soc: Fixed dependency cycle(s) with /soc/interrupt-controller@ffd8000000
+[    1.903881] /soc/dw-hdmi-tx@ffef540000: Fixed dependency cycle(s) with /soc/dc8200@ffef600000
+[    1.912871] /soc/dc8200@ffef600000: Fixed dependency cycle(s) with /soc/dw-hdmi-tx@ffef540000
+[ : Fixed dependency cycle(s) with[    1.942420] /soc/dw-hdmi-tx@fe(s) with /soc/dc8200@ffef600000@ffef540000: Fixed dependency cycle(s) with /soc/dc8200@ffef600000
+[    1.960895] /soc/dc8200@ffef600000: Fixed dependency cycle(s) with /soc/dw-hdmi-tx@ffef540000
+[    1.987260] /soc/vha@fffc800000: Fixed dependency cycle(s) with /soc/vha@fffc800000
+[    2.010993] HugeTLB: registered 1.00 GiB page size, pre-allocated 0 pages
+[    2.018128] HugeTLB: 16380 KiB vmemmap can be freed for a 1.00 GiB page
+[    20 MiB page size, pre-allocated 028 KiB vmemmap can be freed for [    2.044179] pps_core: LinuxPPS API ver. 1 registered
+[    2.049422] pps_core: Software ver. 5.3.6 - Copyright 2005-2007 Rodo
+[    2.059091] PTP clock support registered
+[    2.065189] NetLabel: Initializing
+[    2.068814] NetLabel: 073374] NetLabel:  protocols = U.079473] NetLabel:  unlabeled tr.086064] clocksource: Switched t
+[    2.093647] VFS: Disk quotas[    2.102372] VFS: Dquot-cache hash table entries: 512 (order 0, 4096 bytes)
+[    2.112005] AppArmor: AppArmor Filesystem Enabled
+[    2.136866] Lontium LT8911EXB driver installing....
+[    2.142852] NET: Registered PF_INET protocol family
+[    2.148699] IP idents hash table entries: 262near)
+[    2.180876] tcp_listen_portaddr_hash hash table entries: 8192 (order: 5, 131072 bytes, linear)
+[    2.190142] Table-perturb hash table entries: 65536 (order: 6, 262144 bytes, linear)
+[    2.198574] TCP established hash table entries: 131072 (order: 8, 1048576 bytes, linear)
+[    2.208407] TCP bind hash table entries: 65536 (order: 9, 2097152 bytes, linear)
+[    2.218893] TCP: Hash tables configured (established 131072 bind 65536)
+[    2.226563] MPTCP token hash table entries: 16384 (order: 7, 393216 bytes, linear)
+[    2.235110] UDP hash table entries: 8192 (order: 6, 262144 bytes, linear)
+[    2.242417] UDP-Lite hash table entries: 8192 (order: 6, 262144 bytes, linear)
+[    2.250467] NET: Registered PF_UNIX/PF_LOCAL protocol family
+[    2.256485] NET: Registered PF_XDP protocol family
+[    2.262893] Trying to unpack root.265385] Initialise system trusted keyrings
+[    2.273227] Key type blacklist registered
+[    2.277995] workingset: timestamp_bits=44 max_order=22 bucket_order=0
+[    2.284815] zbud: loaded
+rm Keyring initialized
+[    2.2g initialized
+[    2.299848] Key type asymmetric registered
+[ er 'x509' registered
+mory: 21756K
+[    3.069023] Block layer SCSI generic (bsg) driver version 0.4 loaded (major 248)
+[    3.077146] io scheduler mq-deadline registered
+f010000.clock-controller: succeed to register th1520 fullmask clock driver
+ovider soc:visys-clk-gate: succeprovider
+ovider ffecc30000.vpsys-clk-gate clock provider
+ovider ffef528000.vosys-clk-gate: succeed to register vosys gate clock provider
+[    3.188735] dspsys-clk-gate-provider soc:dsp for tee dsp system register
+[    3.205726] dspsys-clk-gate-provider soc:dspsys-clk-gate: succk provider
+[    3.216349] th1520_audiosys_clk_probe audiosys_r[    3.233669] audiosys-clk-gate succeed to register audiosys ga[    3.253925] miscsys-clk-gate-provider soc:miscsys-clk-gate: succeed to register miscsys gate clock provider
+[    3.265661] dma-controller: DesignWare AXI DM[    3.278422] dw_axi_dmac_platfesignWare AXI DMA Controller, 16 channels
+[    3.289510] th1520system_monitor init done!
+[    mory node
+[    3.302220] virtio-vdmabuf: carveout buf not setup[    3.311713] Serial: 8250/1655isabled
+[    3.339838] vs-dc ffef600000.dc8200: dpu0pll_on:0 dpu1pll_on:[    3.350852] vs_drm display-su (ops dc_component_ops)
+[    3.359375] dwhdmi-th1520 ffef540000.dw-hdmi-tx: Detected HDMI TX coDMI 2.0 TX PHY)
+[    3.371174] -tx: registered DesignWare HDMI I2C bus driver
+[    3.380478] vs_drm display-subsystem: bound ffef540000.dw-hdmi-tx (ops dw_hdmi_th1520_ops)
+[    3.390669] [drm] Initialized vs_drm 1.0.0 20191101 for display-subsystem on msplay-subsystem: [drm] Cannot find any crtc or sizes
+[    3.406307] vs_drm display-subsystem: [drm] Cannot find any crtc or sizes
+[    3.419693] mousedev: PS/2 mouse device common for all mice
+[    3.431187] dw_wdt ffefc30000.watchdog: No valid TOPs array sffefc31000.watchdog: No valid TOPs array specified
+[    3.447882] Watchdog module: ] sdhci: Secure Digital Host Controller Interface driver
+[    3rre Ossman
+[    3.464671] sdhciiver helper
+[    3.477696] ledtrig-cpu: registered to indicate activity on C[    3.487239] xuantie,th1520-mbcessfully registered
+[    3.496747] riscv-pmu-sbi: SBI PMU extension is available
+[    3.502710] riscv-pmu-sbi: 16 firmware an10106] mmc0: SDHCI controller on ffe7080000.mmc [ffe7080000.mmc]9] th1520_efuse ffff210000.efusese driver
+F_INET6 protocol family
+[    3.624838] Segment Routing w OAM (IOAM) with IPv6
+[    3.630074] mmc0: Failed to initialize a non-removable card
+[    3.63642166] NET: Registered PF_PACKET protocol family
+[    3.647710[    3.669451] registered taskstats version 1
+[    3.674309] Loading compiled-in X.509 certific[    3.706183] Key type .fscrypt registered
+[    3.710348] Key ered
+d registered
+[    3.756088] AppArmor: AppArmor sha1 policy hashing enabled
+[    3.761883] ima: No TPM chip found, activating TAllocated hash algorithm: sha256cture policies found
+[    3.777540] evm: Initialising EVM extended attributes:
+[    3.782938] evm: security.selinux
+[    3.786418] evm: security.SMACK64 (disrity.SMACK64EXEC (disabled)
+[    3.795714] evm: security.SMACK60994] evm: security.SMACK64MMAP security.apparmor
+[    3.80939799] evm: security.capability
+[    3.816244] evm: HMAC attrs: 0x1
+[    4.945916] printk: console [ttyS0] disabled
+[    4.951355] ffe7014000.serial: ttyS0 at MMIO 0xffe7014000 (irq = 28, base_baud = 6250000) is a 16550A
+[    4.961098] printk: console [ttyS0] enabled
+[    4.961098] printk: console [ttyS0] enabled
+[    4.969666] printk: bootconsole [uart0] disabled
+[    4.969666] printk: bootconsole [uart0] disab[    4.982377] fff7f08000.serial: ttyS4 at MMIO 0xfff7f08000 (irq = 29, base_baud = 6250000) is a 16550A
+[    4.992317] serial serial0: tty port ttyS4 registernforce active low on GPIO handle
+[    5.004575] get gpio succes[    5.011062] virtual_log_mem=00000000033600000
+[    5.043238] th1520-event soc:th1520-event: magicnum:0x5a5a5a5a mode:0x20
+[    5.050022] th1520-event soc:th1520-event: th1520-event driver init successfully
+[    5.053423] mmc1: SDHCI controller on ffe7090000.mmc [ffe7090000.mmc] using ADMA 64-bit
+[    5.057757] th1520_regdump_probe got mem start 0x38400000 size 0_wdt_probe,346] register power off callback
+[    5.079154] succeed to register th1520 pmic watchdog
+[    5.089972] cpufreq: cpufreq_online: CPU0: Running at unlisted initial frequency: 750000 KHz,.102343] cpu cpu0: EM: created p[    5.109058] cpu cpu0: finish to register cpufreq driver
+[    5.115932] th1520 rpmsg: Ready f[    5.121732] th1520 rpmsg: rprtio_rpmsg_bus virtio0: rpmsg host is online
+[    5.134973] Get audio text phy mem:0x00000000ee1391] virtio_rpmsg_bus virtio0: car-channel-1 addr 0xee
+[    5.149957] virtual_log_mem=0x0000000036a64a43, phy base=0x0x0000000033400000
+[    5.157304] th1520    5.157363] mmc1: new ultra higess d555
+[    5.162124] clk: Not disabling unused clocks
+[    .serial: forbid DMA for kernel console
+[    5.173364] mmcblk1: mmc1:d555 SM128 119 GiB
+[    5.185026] Freeing unused kernel image (initmem) memory: 2752K
+[    5.191040] Run /init as init process
+[    5.194519]  mmcblk1: p1 p2 p3 p4
+Loading, please wait...
+Starting systemd-udevd version 257.9-1~deb13u1
+[    5.783301] i2c_designware ffcb01a000.i2c: i2c use dma mode
+[    5.794656] i2c_designware ffe7f24000.i2c: i2c use dma mode
+[    5.795355] th1520-dwmac ffe7q not found
+[    5.808489] th1520-dwmac ffe7070000.ethernet: IR15] th1520-dwmac ffe7070000.ethernet: PTP uses main clock
+[    5.823076] th1520-dwmac ffe7070000.ethernet: User ID: 0x10, Synopsys ID: 0x37
+070000.ethernet: 	DWMAC1000
+[    5.839258] th1520-dwmac ffe7070register supported
+[    5.846908] th1520-dwmac ffe7070000.ethersupported
+[    5.854538] th1520-dwmac ffe7070000.ethernet: COE Type 2
+[    5.859931] th1520-dwmac ffe7070000.ethernet: TX Checksum insertion supported
+[    5.867173] th1520-dwmac ffe7070000.ethernet: Enhanced/Alternate descriptors
+[    5.874285] th1520-dwmac ffe7070000.ethernet: Enabled extended descriptors
+[    5.881255] th1520-dwmac ffe7070000   5.881651] dwc3-xuantie ffec03f000.usb: no need to get hubswitch GPIO
+[    5.887211] th1520-dwmac ffe7070000.ethernet: Enableimer
+[    5.902057] dwc3-xuantie ffec03f000.usb: hubswitch usb_role = 1
+[    5.912228] dwc3-xuantie ffec!
+[    5.918361] xgene-rtc fffff40000.rtc: registered as rtc0
+[    5.926519] xgene-rtc fffff40 1970-01-01T00:00:00 UTC (0)
+[    5.939002] sdhci-dwcmshc ffe70a0000.mmc: allocated mmc-pwrseq
+[    6.094079] mmc2: SDHCI controller on ffe70a0000.mmc [ffe70a0000.mmc] using ADMA 64-bit
+[    6.111610] th1520-dwmac ffe7070000.ethernet end0: renamed from eth0
+[    6.173473] usbcore: registered new interface driver usbfs
+[    6.179089] usbcore: registered new interface driver hub
+[    6.184528] usbcore: registered new device driver usb
+igh speed SDR104 SDIO card at address 0001
+[    6.295975] xhci-hcd xhci-hcd.3.auto: xHCI Host Controller
+[    6.301778] xhci-hcd xhci-hcd.assigned bus number 1
+[    6.309974] xhci-hcd xhci-hcd.3.auto: hcc params 0x0220fe65 hci version 0x110 quirks 0x0000008000000810
+[    6.322115] xhci-hcd xhci-hcd.3.auto: irq 36, io mem 0xffe704ci-hcd.3.auto: xHCI Host Controller
+[    6.334742] xhci-hcd xhci-hcd.3.auto: new USB bus registered, assigned bus number 2
+[    6.342433] xhci-hcd xhci-hcd.3.auto: Host supports USB 3.0 Supe New USB device found, idVendor= 6.06
+[    6.357440] usb usb1: roduct=2, SerialNumber=1
+[    6 Host Controller
+[    6.369563] usb usb1: Manufacturer: Linux 6.6.119-th1520 xhci-hcd
+[    6.3hci-hcd.3.auto
+[    6.382444] hub 1-0:1.0: USB hub found
+[    6.386261] hub 1-0:1.0: 1 port detected
+[    6.391278] usb usb2: New USB device found, idVendor=1d6b, idProduct=0003, bcdDevice= 6.06
+[    6.399576] usb usb2: New USB device strings: Mfr=3, Product=2, SerialNumber=1
+[    6 Host Controller
+[    6.411700] usb usb2: Manufacturer: Linux 617816] usb usb2: SerialNumber: xhci-hcd.3.auto
+[    6.423876] h6.427697] hub 2-0:1.0: 1 port deBegin: Loading essential drivers ... done.
+Begin: Running /scripts/init-premount ... done.
+Beg. Begin: Running /scripts/local-cripts/local-premount ... done.
+Begin: Will now check root file fsck from util-linux 2.41
+[/sbin/fsck.ext4 (1) -- /dev/mmccblk1p4 
+20256 files, 1730383/30072827 bl[    6.644891] EXT4-fs (mmcblk1p4): mounted filesystem 19b36bc3-90a3-4922-ae12-89aef286ef26 r/w de: none.
+[    6.654070] usb 1-ber 2 using xhci-hcd
+done.
+Begin: Running /scripts/local-bottom ... done.
+Begin: Running /scripts/init-bottom ... [    6.800997] Not activating Matomoyo-init does not exist.
+device found, idVendor=05e3, idP   6.825035] usb 1-1: New USB device strings: Mfr=1, Product=2, SerialNumber=0
+[    6.832206] usb 1-1: Product: USB2.1 Hub
+[    6.836141] usb 1-1: Manufacturer: GenesysLogic
+hub found
+[    6.897707] hub 1-1:1.0: 4 ports detected
+[    6.957141] usb 2-1: new SuperSpeed USB device number 2 using xhci-hcd
+[    6.985161] usb 2-1: New USB device found, idVendor=05e3, idProduct=0620, bcdDevice=93.91
+[    6.993395] usb 2-1: New USB deSerialNumber=0
+[    7.000567] usb 2-1: Product: USB3.2 Hub
+[    7.004534] usb 2-1: Manufacturer: GenesysLogic
+[    7.069304] hub 2-1:1.0: USB hub found
+[    7.073630] hub 2-1:1.0: 4 ports detected
+[    7.095449] systemd[1]: System time advanced to timestamp on /var/lib/systemd/timesync/clock: Fri 2026-03-13 15:54:37 CST
+[    7.152365] systemd[1]: Inserted module 'autofs4'
+[    7.226253] systemd[1]: systemd 257.9-1~deb13u1 running in system mode (+PAM +AUDIT +SELINUX +APPARMOR +IMA +IPE +SMACK +SECCOMP +GCRYPT -GNUTLS +OPENSSL +ACL +BLKID +CURL +ELFUTILS +FIDO2 +IDN2 -IDN +IPTC +KMOD +LIBCRYPTSETUP +LIBCRYPTSETUP_PLUGINS +LI +QRENCODE +TPM2 +BZIP2 +LZ4 +XZ +ZLIB +ZSTD +BPF_FRAMEWORK +BTFARCHIVE)
+[    7.260886] systemd[1]: Detected architecture riscv
+Welcome to De0;1;39m!
+[    7.291090] systemd[1]: Hostname set to <revyos-meles>.
+[    7.602786] systemd[1]: bpf-restrict-fs: Failed to link program; assuming BPF LSM is not available.
+d start job for default target graphical.target.
+[    8.288979] systemd[1]: Created slice system-getty.slice - Sl  ] Created slice system/getty.
+[    8.316350] systemd[1]: Created slice system-modprobe.slice - Slice /system/modprobe.
+[  OK  ] Created slice lice /system/modprobe.
+[    8.344364] systemd[1]: Creatslice - Slice /system/serial-get slice system-serial\x2/serial-getty.
+[    8.372324] systemd[1]: Created slice system-systemd\x2dfsck.ck.
+[  OK  ] Created2dfs…slice - Slice /system/systemd-fsck.
+[    8.399841] systemd[1]: Creatession Slice.
+[  OK  ] Created slice user.se.
+ed systemd-ask-password-console.s to Console Directory Watch.
+[  OK  ] Started 0;1equests to Console Director[    8.454426] systemd[1]: Started systemd-ask-password-wall.path - Forward Password Requests to Wall Directory Watch.
+[  OK  ] Started systemd-ask-password-wall.…d Requests to Wall Directory Watch.
+[    8.483067] systemd[1]: Set up automount proc-sys-fs-binfmt_mable File Formats File System Automount Point.
+[  OK  ] Set up automount proc-sys-fs-binfm…ormats File System Automount Point.
+[    8.514285] systemd[1]: Expecting device dev-disk-by\x2ddiskseq-1\x2dpart3.device - /dev/disk/by-diskseq/1-part3...
+         Expecting device dev-disk-by\x2ddi…e - /dev/disk/by-diskseq/1-part3...
+[    8.542162] systemd[1]: Expecting device dev-disk-by\x2dpartuuid-9b286a5b\x2d9965\x2d442e\x2da0da\x2d2d73cbd06891.device - /d5-442e-a0da-2d73cbd06891...
+         Expecting device dev-disk-by\x2dpa…6a5b-9965-442e-a0da-2d73cbd06891...
+[    8.578154] systemd[1]: Expecting device dev-ttyS0.device - /dev/ttyS0...
+         Expecting device dev-ttyS0.device - /dev/ttyS0...
+ed target paths.target - Path Units.
+[  OK  ] Reached target paths.target - Path Units.
+[    8.626209] systemd[1]: Reachote File Systems.
+[  OK  ] Reached target remote-fs.target - Remote File Systems.
+[    8.650196] systemd[1]: Reached target slices.target - Slice Units.
+[  OK  ] Reached target slices.target - Slice Units.
+[    8.684603] systemd[1]: Listening on systemd-creds.socket - Credential Encryption/Decryption.
+[  OK  ] Listening on systemd-creds.socket - Credential Encryption/Decryption.
+[    8.710638] systemd[1]: Listening on systemd-initctl.socket - initctl Compatibility Named Pipe.
+[  OK  ] Listening on systemd-initctl.socke…- initctl Compatibility Named Pipe.
+ning on systemd-journald-audit.socket - Journal Audit Socket.
+[systemd-journald-audit.socket - Journal Audit Socke[    8.766735] systemd[1]: Listening on systemd-journald-dev-log.socket - Journal Socket (/dev/log).
+[  OK  ] Listening on systemd-journald-dev-…socket - Journal Socket (/dev/log).
+[    8.794747] systemd[1]: Listening on systemd-journald.socket - Journal Sockets.
+[  OK  ] Listening on systemd-journald.socket - Jour[    8.818854] systemd[1]: Listening on systemd-networkd.socket - Network Service Netlink Socket.
+[  OK  ] Listening on systemd-networkd.socket - Network Service Netlink Socket.
+md-pcrextend.socket - TPM PCR Mef an unmet condition check (ConditionSecurity=measured-uki).
+[    8.860099] systemd[1]: systemd-pcrlock.socket - Make TPM PCR Policy was skipped because of an unmet condition check (ConditionSecurity=measured-uki).
+[    8.874146] systemd[1]: Listening on systemd-udevd-control.socket - udev Control Socket.
+[  OK  ] Listening on systemd-udevd-control.socket - udev Control Socket.
+[    8.902568] systemd[1]: Listening on systemd-udevd-kernel.socket - udev Kernel Socket.
+[  OK  ] Listening on systemd-udevd-kernel.socket - udev Kernel Socket.
+[    8.940447] systemd[1]: Mounting dev-hugepages.mount - Huge Pages File System...
+         Mounting dev-hugepages.mount - Huge Pages File System...
+[    8.990996] systemd[1]: Mountsage Queue File System...
+     .mount - POSIX Message Queue File System...
+ing run-lock.mount - Legacy Locks Directory /run/lock...
+         Mounting run-lock.mount - Legacy Locks Directory /run/lock...
+[    9.094957] systemd[1]: Mounting sys-kernel-debug.mount - Kernel Debug File System...
+      debug.mount - Kernel Debug File System...
+[    9.151011] systemd[1]: Mounting sys-kernel-tracing.mount - Kernel Trace File System...
+         Mounting sys-kernel-tracing.mount - Kernel Trace File System...
+[    9.204371] systemd[1]: Starting ifupdown-wait-online.service - Wait for network to be configured by ifupdown...
+         Stline.serv…ork to be configured by ifupdown...
+[    9.259265] systemd[1]: Starting kmod-static-nodes.service - Create List of Static Device Nodes...
+         Starting kmod-static-nodes.service…eate List of Static Device Nodes...
+ing modprobe@configfs.service -          Starting modprobe@configfs.service - Load Kernel Module configfs...
+ing modprobe@drm.service - Load Kernel Module drm...
+         Srvice - Load Kernel Module drm...
+[    9.359074] systemd[1]: Start- Load Kernel Module efi_pstore.odprobe@efi_pstore.servi… ..
+[    9.407219] systemd[1]: Start Kernel Module fuse...
+         Starting modprobe@fusee fuse...
+[    9.463258] systemd[1]: Start..
+         Starting nftables.service - nftables..[    9.482476] systemd[1]: systeem Check on Root Device was skipped because of an unmet condition check (ConditionPathExists=!/run/initramfs/fsck-root).
+[    9.498919] systemd[1]: systemd-hibernate-clear.service - Clear Stale Hibernate Storage Info was skion check (ConditionPathExists=/teLocation-8cf2644b-4b0b-428f-9387-6d876050dc67).
+[    9.532033] fuse: init (API v[    9.549054] systemd[1]: Startournal Service...
+         Starting systemd-journald.s
+[    9.582284] systemd[1]: Starting systemd-modules-load.service - Load Kernel Modules...
+         Starting systemd-modules-load.service - Load Kernel Modules...
+[    9.624661] systemd[1]: Starting systemd-network-generator.service - Generate network units f     Starting systemd-network-generator…k units from Kernel command line...
+[    9.654583] systemd[1]: systemd-pcrmachine.service - TPM PCR Machine ID Measurement was skipped because of an unmet condition check (ConditionSecurity=measured-uki).
+obe,ver:1.2A
+[    9.689915] vidmem ffecc08000.vidmem: rsvmem_pool_create: rsvmem_pool_region[0] = {pool=ffffffd90821a580, base=  9.702952] vidmem: module inser[    9.717934] systemd[1]: Starting systemd-remount-fs.service - Remount Root and Kernel File Systems...
+         Starting systemd-remount-fs.servic…unt Root and Kernel File Sy[    9.740988] systemd-journald[248]: Collecting audit messages is enabled.
+[    9.748221] systemd[1]: systemd-tpm2-setup-early.service - Early TPM SRK Setup was skipped because of an unmet condition check (ConditionSecurit[    9.779168] enter hantrodec_i[    9.784243] enter decoder_hantrodec_probe
+[    9.788392] pcie=0
+[    9.790526] decoder_hantrodec_probe:init variable is ok!
+[    9.795933] decoder_hantrodec_probe:get resource is ok!
+[ robe:start get irq!
+[    9.806143] hantrodec: vcmd = 1
+[    9.809333] hantrodec: [0] multicorebase 0xffecc01000, iosize 4092
+_probe:get irq!
+[    9.820192] t=0xffecc00000,irq=37
+[    9.82ie=0
+[    9.830438] hantrodec: 34818] hantrodec: Init single co9.840683] hantrodec_data.irq=37
+[    9.844132] check_power_domain, 2213: power gating is enabled
+[    9.850631] hantrodec: base=0x      ffecc01000, iosize=4092
+[    9.856352] hantrodec: HW 0 reg[0]=0x80018000
+[    9.8607c00000, iosize=108
+[    9.866351101
+[    9.870759] hantrodec: base=0x      ffecc03000, iosize=912
+[    9.876317] audit: type=ble=filter:2 family=1 entries=4 op=nft_register_chain pid=247 subj=unconfined comm="nft"
+[    9.889285] hantrodec: HW 4 reg[0]=0x00000000
+[    9.889299] hantrosize=6272
+[    9.889334] hantr   9.889339] hantrodec: base=0x [    9.912577] hantrodec: HW 7 reg[0]=0x00005000
+[    9.917021] hantrodec: core 0 HW ID=0x80018upported HW found at 0x      ffe1]: Starting systemd-udev-load-cules from Credentials...
+[    9.927539]  *****MMU Init*****
+[ ice success
+[    9.946102] Plat949995] MMU detected!
+[    9.95         Starting systeudev Rules from Credentials...
+[    9.982759] systemd[1]: Starting systemd-udev-trigger.service - Coldplug All udev Devices...
+[    9.984076] decoder_hantroded debugfs.
+         Starting ce - Coldplug All udev Devices...
+[   10.028021] Base memory val 0x9000000
+[   10.031712] Base memory len 0x900000
+[   10.035305] Init: vcmd_buf_mem_pool.busAddInit: vcmd_buf_mem_pool.virtualAddress=0xffffffc802803000.
+[   ol.mmu_bus_address=0x1000.
+[   10.052957] Init: vcmd_status_buf
+[   10.059032] Init: vcmd_status_buf_mem_pool.virtualAddress=0x] Init: vcmd_status_buf_mem_pool10.072826] Init: vcmd_registers_[   10.078935] Init: vcmd_registffffc802c03000.
+[   10.086286] Init: vcmd_registers_mem_pool.mmu_bus_address=0x401000.
+[   10.086703] EXT4-fs (mmcblk1p4): re-89aef286ef26.
+[   10.092662] vcdr =0xffecc00000
+[   10.095268]rnald.service - Journal Service.
+[   10.113291] hwid=0x43421101
+[  OK     10.116176]00000> with ID <0x43421101>
+0m]rovcmd_init:get irq 37
+1;39msysmd_driver: request IRQ <37> successfully for subsystem 0
+rnald.[0] reserved,remain 255
+m - Joucmd_driver:create cmdbuf data whce.
+[   10.152303] read_main_module_all_registers:record_idle:busy_count = 0
+[   10.159177] vc8000_vcmd_driver: main module r303] vc8000_vcmd_driver: main module register 50:0x6b9a1000
+[   10.171534] vc8000_vcmd_driver: 40
+[   10.177792] vc8000_vcmd_driver: main module register 56:0_vcmd_driver: main module registdit: type=1130 audit(1773388480.295 ses=4294967295 subj=unconfined msg='unit=systemd-journald comd/systemd" hostname=? addr=? terminal=? res=success'
+[   10.18[   10.191469] device max freq 5vfreq init ok
+[  OK     10.221018] PM runtime was enable
+0m] Mounted dev-hugepages.mount - Huge Pages Fnear Memory Allocator
+ystem.
+[   10.235636] memalloc: Linear memory base = 0x2000000
+[   10.MB; 6144 chunks of size 16384
+1;39mdev-mqueue.mount - POSI[  OK  ] Mounted ocks Directory /run/lock.
+obe:get irq 38
+1;39msys-kernel-debug.mount [   10.322977] Base memory val 0xa000000
+[   10.326682] Init: vcmd_buf_mem_pool.busAddress=0xa000000.
+[   10.326688] Init: vcmffffffc803104000.
+[   10.326692.busAddress=0xa200000.
+[   10.326695] Init: vcmd_status_buf_mem3304000.
+[   10.326699] Init: vcmd_registers_mem_pool.busAddress=0xa400000.
+[  OK   s_mem_pool.virtualAddress=0xffff   10.326706] vcmd: module init 
+1;39msys-kernel-[   10.332161] encoder_hantroenc ffecc10000.venc: Create vc8000e debugfs.
+traigMMU, MMUInit: sub_module_type 800]  *****MMU Init*****
+ File platform device success
+[   10.398388] Platform driver status is 0
+[   10.402272] MMU detectedle...*****
+[  OK  ] online.serv…twork to be configured by ifupdown.
+[  OK     10.428543] audit: type=1130 audit(17733884807295 ses=4294967295 subj=unconfined msg='unit=ifupdown-wait-online comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+0m] Finished    10.429293] MMU_Kernel_map: vcmd_buf_mem_pool.mmu_bus_address=0x40002000.
+;1;39mnel_map: vcmd_status_buf_mem_poo-nodes.service   10.467250] MM_pool.mmu_bus_address=0x40402000.
+[0m…Create Lis[   10.476241] vcmd_reserve_IO: total_vcmd_core_num is 1
+t of Static Devi[  trovcmd_data[0].hwregs=0xffffffc800825000
+ce Nodes.
+[   10.490530] hwid=0x43421200
+[   10.494358] hantrovcmd: HW at base <0x
+[   10.500966]  CMDBUF[0] reserved,remain 255
+[   10.505100] ted. Major <238>
+[   10.505340] audit: type=1130 audit(1773388480.900:5): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='unit=kmod-static-nodes comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=0.531116] vc8000_vcmd_driver:create cmdbuf data when hw_version_read_main_module_all_registers:record_idle:busy_count = 0
+[   1in module register 0:0x80008200
+[   10.551294] vc8000_vcmd_driver: main module register 80:0x8857502] vc8000_vcmd_driver: main 0m] Finished    10.565166] vegister 226:0x8a19211
+;1;39mmodprobe@c[   10.572729] vc8000_vcmd_driver: main module register 287:0x20830000
+onfigfs.servicenit 
+[0m - Load Kerne[   10.586020] device max freq 500000000 venc devfreq init ok
+s.
+audit(1773388481.004:6): pid=1 u295 subj=unconfined msg='unit=modprobe@configfs comm="systemd" estname=? addr=? terminal=? res=s628324] audit: type=1131 audit(1id=4294967295 ses=4294967295 subj=unconfined msg='unit=modprobe@configfs comm="systemd" exe="/usr/lib/systemd/systemd" hostname=
+0m] Finished modprobe@drm.service - Load Kernel M[   10.666364] audit: type=1130 id=0 auid=4294967295 ses=4294967295 subj=unconfined msg='unit=modprobe@drm comm="systemd" exe="/e=? addr=? terminal=? res=succes131 audit(1773388481.064:9): pid4967295 subj=unconfined msg='unie="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=sushed modprobe@efi_pstore.service - Load Kernel Modu[   10.730292] audit: type=1130 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='unit=modprobe@efi_pstore comm="systemd" exe="/usr/lib/systemd/systemd"s=success'
+[   10.750862] audit:11): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='unit=modprobe@efi_pstore comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[dprobe@fuse.service - Load Kernel Module fuse.
+;1;39mnftables.service - nftables.
+;1;39msystemd-modules-load.service - Load Kernel Modules.
+;1;39msystemd-network-generator…ork units from Kernel comm[  OK  ] Finished 0mount Root and Kernel File Systems.
+[  OK  ] Finished 0- Load udev Rules from Credentials.
+;1;39msystemd-udev-trigger.service - Coldplug All udev Devic[  OK  ] Reached target network-pre.target - Preparation for Network.
+s-fuse-connections.mount - F         Mounting sys-kConfiguration File System...
+own-pre.service - He…synch
+md-journal-flush.ser…sh Jo
+         Starting systed/Save OS Random Seed...
+[   11.107943] systemd-journald[248]: Received client request to  Starting systemd-sysctl.service - Apply Kernel Variables...
+md-tmpfiles-setup-de… Device Nodes in /dev gracefully...
+[  OK  ] Mounted t - FUSE Control File System.
+[  OK  ] Mounted sys-kernel-config.mounttem.
+;1;39mifupdown-pre.service - He…o synchronize boot up for [  OK  ] Finished  - Load/Save OS Random Seed.
+[  OK  ] Finished pply Kernel Variables.
+;1;39msystemd-tmpfiles-setup-deacefully.
+md-timesyncd.service - Network Time Synchronization...
+         Starting systemd-tmpfiles-setup-de…eate Static Device Nodes in /dev...
+[  OK  ] Finished systemd-tmpfiles-setup-de…Create Static Device Nodes in /dev.
+[  OK  ] Reached targ[0m…Preparation for Local File         Starting systemd-udevd.service - R…ager for Device Events and Files...
+[  OK  ] Started  - Network Time Synchronization.
+[  OK  ] Reached target time-set.target - System Time Set.
+[  OK  ] Started systemd-udevd.service - Ru…anager for Device Events and Files.
+md-networkd.service - Network Configuration...
+[  OK  ] Finished systemd-journal-flush.ser Storage.
+ dev-ttyS0.device -[   12.643779] cfg80211: Loading compiled-in X.509 certificates for regulatory database
+ 'sforshee: 00b28ddf47aef9cea7'
+[   12.687465] Loaded X.509 cerff06c7248db18c600'
+[   12.702393] cfg80211: loaded regulatory.db is malformed or signature is missing/invalid
+ dev-disk-by\x2ddiskse…ice - /dev/disk/by-diskseq/1-part3.
+[  OK  ] Found device dev-disk-by\x2dpartuu…286a5b-9965-442e-a0da-2d73[  OK  ] Started  - Network Configuration.
+         Activating swap dev-disk-by\x2ddis…1\x2dpart3.swap - Swap Partition...
+md-fsck@dev-disk-by\…6a5b-9965-442e-a0da-2d73cbd06891...
+pply AVDD not found, using dummy regulator
+[   12.965758] es8156 5-0009: supply DVDD not found, using dummy regulator
+[   12.974424] es8156 5-0009: supply PVDD not found, using dummy regulator
+         Starting systemd-networkd-persiste…tent 
+[   13.011032] Adding 4194300k swap on /dev/mmcblk1p3.  Priority:-2 extents:1 across:4194300k SS
+         Starting systemd-networkd-wait-onl…ait f
+[  OK  ] Activated swq-1\x2dpart3.swap - Swap P[  OK  ] Finished 0istent Storage in systemd-networkd.
+[  OK  ] Reached target    13.148447] spi-nor spi1.0: w25q64jwm (8192 Kbytes)
+[0;1;39mswap.target - Swaps.
+         Mounting tmp.mount - Temporary Directory /[   13.258078] 1 fixed-partition spi1.0
+[   13.264531] Creating 1 MTD partitions on "spi1.0":
+000000800000 : "loader"
+c fffff51000.adc: XuanTie TH1520[   13.322220] etnaviv etnaviv: bound ffecc80000.gc620 (ops gpu_ops [etnaviv])
+80000.gc620: model: GC620, revis[  OK  ] Finished 0286a5b-9965-442e-a0da-2d73mac: brcmf_fw_alloc_request: using brcm/brcmfmac43456-sdio for chip BCM4345/9
+[  OK  ] Mounted rectory /tmp.
+[   13.436179] [drm] Initializedviv on minor 1
+         Mounting boot.mount - /boot...
+[   13.516095] usbcore: register
+ed new device driver onboard-usb-hub
+[   13.562451] EXT4-fs (mmcblk1p2): mounted filesystem 592e429a-428f-4ca2-a1fd-a42a3d653c33 r/w with ordered data mode. Quota mode: none.
+[  OK  ] Mounted boot.mount - /boot.
+[  OK  ] Reached target local-fs.target - Local File Systems.
+[  OK  ] Listening on systemd-sysext.socket… System Extension Image Management.
+[   13.667850] brcmfmac: brcmf_c_process_txcap_blob: no txcap_blob available (err=-2)
+[   13.677677] brcmfmac: brcmf_c_preinit_dcmds: Firmware: BCM4345/9 wl0: Jun 16 2017 12:38:26 version 7.45.96.2 (66c4e21@sh-git) (r) FWID 01-1813af84
+         Starting netwok interfaces...
+md-binfmt.service - Set Up Additional Binary Formats...
+         Starting systeystem Files and [   13.931332] Pnit ffef400000 43
+[   13.931332] 
+Directories...
+[   13.9401.104.182 from HW device registers
+[   13.948102] PVR_K:  310: RGX Device registered BVNC 36.52em
+[   13.960164] [drm] Initialized pvr 25.1.6715691 20170530 for ffef400000.gpu on minor 2
+[  OK  ] Listening on[   14.064212] hub 1-1:1.0: USB hub found
+ systemd-rfkill.socket   14.069845] hub 1-l Switch Status /dev/rfkill Watch.
+         Mounting proc-sys-fs-binfmt_misc.m…cutab
+         Starting systemd-rfkill.service - Load/Save RF Kill Switch Status...
+[  OK  ] Finished 0reate System Files and Directories.
+[   14.220844] hub 1-1:1.0: USB hub found
+[   14.226640] hub 1-1:1.0: 4 ports detected
+[   14.258935] Bluetooth: Core ver 2.22
+[   14.262663] NET: Registered PF_BLUETOOTH protocol faHCI device and connection manager initialized
+[   14.274405] Bluetooth: HCI socket layer initia L2CAP socket layer initialized
+ocket layer initialized
+[  OK  ] Mounted 0;xecutable File Formats File System.
+[   14.321855] Bluet   14.326373] Bluetooth: HCI UAR.331673] Bluetooth: HCI UART protocol Three-wire (H5) registered
+[   14.338667] hci_uart_bcm serial0-0: supply vbat not found, using dummy regulator
+[   14.342271] Bluetooth: HCI UART protocol Broadcom registered
+[   14.346355] hci_uart_bcm serial0-0: smy regulator
+[   14.351848] rtkn: 1.2
+[   14.351857] rtk_btcoe45] rtk_btcoex: alloc buffers 1792, 2432 for ev and l2
+[  OK  ] Started systemd-rfkill.service - Load/Save RF Kill Switch Status.
+[  OK  ] Finished systemd-binfmt.service - Set Up Additional Binary Formats.
+         Starting modprobe@efi_pstore.servi… - Load Kernel Module efi_pstore...
+[   14.510646] hub 2-1:1.0: USB hub found
+[   14.515641] hub 2-1:1.0: 4 ports detected
+[  OK  ] Finished  - Load Kernel Module efi_pstore.
+[  OK  ] Reached targ System Initialization.
+[  OK  ] Started apt-daily.timer - Daily apt download activities.
+[  OK  ] Started 0; - …y apt upgrade and clean ac[  OK  ] Started ub found
+1;39mdpkg-db-bac[   14.626193] hub 2-1:1.0: 4 ports dpkg database backup timer.
+[  OK  ] Started od…Metadata Check for All Filesystems.
+[  OK  ] Started fstrim.timer - Discard unused filesystem blocks once a [  OK  ] Started logrotate.timer - Daily rotation of log files.
+[  OK     14.715002] B
+0m] Started man-db.time[   14.722936] Bluetooth: hci0: BCM: features 0x0f
+r - Daily man-db regeneration.
+[  OK  ] Started 0;y Cleanup of Temporary Dirooth: hci0: BCM4345C5
+[   14.75 (003.006.006) build 0000
+[timers.target - Timer Units.
+[   14.769557] Bluetooth: hci0: BCM4345C5 'brcm/BCM4345C5.hcd' Patch
+[  OK  ] Listening on dbus.socket - D-Bus System Message Bus Socket.
+[  OK  ] Listening onSD Secure Shell server socket.
+[  OK  ] Listening on sshd-unix-local.sockeX Local).
+[  OK  ] Listening on systemd-hostnamed.socket - Hostname Service Socket.
+[  OK  ] Reached targ Socket Units.
+et basic.target - Basic System.
+         Starting alsa-restore.service - Save/Resto         Starting blueman-mechanism.service - Bluetooth management mechanism...
+[  OK  ] Started ackground program processing da[   15.038561] kauditd_printk_skb: 52 callbacks suppressed
+[   15.038574] audit: type=1130 audit(1773388485.436:48): pid=1 uid=0 auid=4294967295 ses=4294967295comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=?   Starting dbus.service..
+         Starting e2scrub_reap.service - Re…ne ex
+[  OK  ] Started pvrsrvkm.service - ImagService..
+audit(1773388485.536:49): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='unit=p/lib/systemd/systemd" hostname=?
+         Starting rtkitt Scheduling Policy Service...
+[   15.218691] audit: type=1334 audit(1773388485.616:50): prog-id=30 op=LOAD
+[   15.240785] audit: type=1334 d=31 op=LOAD
+[   15.247825] aud36:52): prog-id=32 op=LOAD
+md-logind.service - User Login Management...
+         Starting udisks2.service - Disk Manager...
+[   15.297633] audit: type=1334 audit(1773388485.692:53): prog-id=33 op=LOAD
+[   15.309374] audit: type=1334 audit(1773388485.704:54): prog-i         Starting upower.service - Daemon for power[  OK  ] Started tem Message Bus.
+audit(1773388485.800:55): pid=1 7295 subj=unconfined msg='unit=d/systemd/systemd" hostname=? add[  OK  ] Finished alsa-restore.service -
+audit(1773388485.856:56): pid=1 uid=0 auid=4294967295 ses=429496lsa-restore comm="systemd" exe="me=? addr=? terminal=? res=success'
+;1;39me2scrub_re[   15.486150] a.880:57): pid=1 uid=0 auid=42949ined msg='unit=e2scrub_reap comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+ap.serviceeck Snapshots.
+;1;39mnetworking.service - R[  OK  ] Started ser Login Management.
+[  OK  ] Reached target bluetooth.target[  OK  ] Reached targound Card.
+         Starting NetworkManager.service - Network          Starting wpa_supplicant.service - WPA supplicant...
+[  OK  ] Started rtkit-daemon.service - RealtimeKit Scheduling Policy Se[  OK  ] Started upower.service - Daemon         Starting modprobe@drm.service - Load Kernel Module drm...
+         Starting polkit.service - Authorization Manager...
+[  OK  ] Finished oad Kernel Module drm.
+1;39mwpa_supplicant.service          Starting systemd-hostnamed.service - Hostn[  OK  ] Started polkit.service - Author[  OK  ] Started anager.
+1;39msystemd-hostnamed.servicetarting NetworkManager-dispatcher…anage
+070000.ethernet end0: Register M[  OK  ] Started 0; Manager Script Dispatcher Service.
+070000.ethernet end0: PHY [stmma Ethernet] (irq=POLL)
+[   16.654143] dwmac1000: Master
+[   16.659961] th1520-dwmac ffe7070000.ethernet end0: No Safety Features support found
+[   16.ethernet end0: IEEE 1588-2008 A 16.676739] th1520-dwmac ffe7070P clock
+[   16.683921] th1520-donfiguring for phy/rgmii-id link mode
+[  OK  ] Started blueman-mechanism.servicesm.
+[  OK  ] Started etwork Manager.
+[  OK  ] Reached target network.target - Network.
+rkManager-wait-onlin…ce - 
+ervice - OpenBSD Secure Shell server...
+         Starting systemd-user-sessions.service - Permit User Sessions...
+;1;39msystemd-user-sessions.service - Permit User Sessions.
+[  OK  ] Started ty on tty1.
+         Starting lightdm.service - Light Display Manager...
+[  OK  ] Started serial-getty@ttyS0.service - Serial Getty on ttyS0.
+[  OK  ] Reached target getty.target - Login Prompts.
+[  OK  ] Started lightdm.service - Light Display Manager.
+[  OK  ] Started ssh.service - OpenBSD S[  OK  ] Created slicUser Slice of UID 103.
+         Starting user-runtime-dir@103.serv… Runt
+;1;39muser-runtime-dir@103.serv…er Runtime Directory /run/user/103.
+         Starting user@or UID 103...
+[   19.487012] Bluetooth: hci0: BCM: features 0x0f
+[   19.515129] Bluetooth: hci0: BCM4345C5 Ampak_CL1 UART 37.4 MHz BT 5.0 [Version: Version: 0039.0089]
+[   19.524216] Bluetooth: hci0: BCM4345C5 (003.006.006) [  OK  ] Started user@103.service - User Manager for UID 103.
+[  OK  ] Started session-c1.scope - Session c1 of User lightdm.
+[   20.062885] kauditd_printk_skb: 34 callbacks suppressed
+[   20.062900] audit: type=1105 audit(1773388490.460:90): pid=592 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='op=PAM:s_env,pam_unix,pam_systemd acct="lightdm" exe="/usr/sbin/lightdm" hostname=? addr=? terminal=:0 res=success'
+[   20.952335] PVR_K:  620: RGX Firmware image 'rgx.fw.36.52.104.182' loaded
+*enter sysintstall LISR
+[   20[   20.983459] PVR_K:  620: Shader binary image 'rgx.sh.36.52.10[   20.992263] PVR_K:  620: SLCSaudit(1773388493.128:91): pid=1 7295 subj=unconfined msg='unit=NetworkManager-wait-online comm="ystemd" hostname=? addr=? terminles ttyS0
+revyos-meles login: [   26.656204] audit: type=1131 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='unit=NetworkManager-dispatcher comm="systemd" exe="/usr/lib/systemd/syl=? res=success'
+disabling
+[   36.014528] soc_avdd28_scan_en: disabling
+revylogin: 
+revyos-meles login: 
+eles login: sadasds
+audit(1773388531.003:93): pid=575 uid=0 auid=4294967295 ses=4294AM:authentication grantors=? acc hostname=revyos-meles addr=? terminal=/dev/ttyS0 res=failed'
+audit(1773388533.971:94): pid=575 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='op=login acct="sadasds" exe="/usr/bin/login" hostname=revyos-meles a
+Login incorrect
+Password: 
+[   43.802499] audit: type=1100 5 uid=0 auid=4294967295 ses=4294AM:authentication grantors=? acct="" exe="/usr/bin/login" hostna/dev/ttyS0 res=failed'
+audit(1773388539.903:96): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='unit=sexe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=n[   46.486226] audit: type=1334id=36 op=UNLOAD
+audit(1773388540.131:98): pid=1 7295 subj=unconfined msg='unit=bexe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[   47.387117] audit: type=1112 audit(1773388540.871:99): pid=57967295 subj=unconfined msg='op=login acct="" exe="/usr/bin/login" hostname=revyos-meles addr=? terminal=ttyS0 res=failed'
+Login incorrect
+debi
+audit(1773388569.767:100): pid=575 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='op=PAM:authentication grantors=? acct="debi" exe="/usr/bin/login" hinal=/dev/ttyS0 res=failed'
+[   79.807276] audit: type=1112 75 uid=0 auid=4294967295 ses=429login acct="debi" exe="/usr/bin/login" hostname=revyos-meles addLogin incorrect
+revyos-meles login: [   97.352398] audit: type=1131 audit(1773388590.835:102): pid=167295 subj=unconfined msg='unit=serial-getty@ttyS0 comm="systemd" exe="/usr/lib/systemd/systemd"s=success'
+H[*     ] Job systemd-networkd-wait-online.se…tart running (1min 29s / no limit)
+[  OK  ] Started serial-getty@ttyS0.service - Serial Getty on ttyS0.
+[   97.770876] audit: type=1130 audit(1773388591.255:103): pid=167295 subj=unconfined msg='unit=serial-getty@ttyS0 comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+H32766;32766les ttyS0
+revyos-meles login:
+revyos-meles login: 
+revyos-meles login: brom_ver 8
+[APP][E] protocol_connect failed, exit.
+20
+Retrieving file: /initrd.img-6.6.119-th1520
+ѕ́read in 154 ms (88 MiB/s)
+append: root=PARTUUID=80a5a8e9-c744-491a-93c1-4f4194fd>y0b consolgM,115200 rooKernel image compression size = 0x08000000, address = 0x20000000
+end 19fff43b ... OK
+   Using Device Tree in plac00003813117
+Starting kernel ...
+## fdt has no reset_sample
+OpenSBI v1.3-492-g1b8e883a
+   ____                    _____ ____ _____
+  / __ \                  / ____|  _ \_   _|
+ | |  | |_ __   ___ _ __ | (___ | |_) || |
+ | |  | | '_ \ / _ \ '_ \ \___ \|  _ < | |
+ | |__| | |_) |  __/ | | |____) | |_) || |_
+  \____/| .__/ \___|_| |_|_____/|____/_____|
+        | |
+        |_|
+thead: perf before mcpuid=0x90c090d smpen=0x1 mccr2=0xe2490009 mhcr=0x17f mxstatus=0xc0638000 mhint=0x66e30c mhint2=0x420000 mhint4=0x410
+thead: perf after  smpen=0x1 mccr2=0xe2490009 mhcr=0x17f mxstatus=0xc0638000 mhint=0x66e30c mhint2=0x420000 mhint4=0x410
+thead: before mcounteren=0xffffffff mcountinh=0xfffffff8 scnterwen=0x0 mhpmcr=0x0 mhpmsr=0xx0 shpmer=0x0 shpm_inh=0x0
+thead: hart0 mcycle_delta=0 minstret_delta=0
+thead: hart0 alt(mcountinh|=0x5) mcycle_delta=0 minstret_delta=0
+thead: hart0 probe scycle_delta=0 shpmcounter3_delta=0 time_delta=1246 mcycle_delta2=0 minstret_delta2=0
+thead: hart0 smcntrpmf=0
+thead: after  mcounteren=0xffffffff mcountinh=0xfffffff0 scounteren=0xf
+thead: after  mcounterwen=0xd mhpmcr=0x2c03 mhpmsr=0x2c02 mhpmer=0xfffffffffffffffe shpmcr=0x2c03 shpmsr=0x2c02 shpmer=0xffffffffffffffrt0 CSR dump begin =====
+thead:ead: csr mvendorid          [0xf11] = 0x5b7
+thead: csr marchid            [0xf12] = 0x0
+thead: csr mimpid             [0xf13] = 0x0
+thead: csr mhartid            [0xf14] = 0x0
+thead: csr misa               [0x301] = 0x8000000000b4112d
+thead: csr mstatus            [0x300] = 0x8000000a00006000
+thead: csr mtvec    : csr medeleg            [0x302] = 0xb109
+thead: csr mideleg            [0x303] = 0x20222
+thead: csr mie                [0x304] = 0x8
+thead: csr mip                [0x344] = 0x0
+thead: csr mscratch           [0x340] = 0x4d000
+thead: csr mepc               [0x341] = 0xeec4
+thead: csr mcause             [0x342] = 0x2
+thead: csr mtval            sr menvcfg            [0x30a] = <trap cause=0x2 tval=0x30a02673>
+thead: csr mcounteren         [0x306] = 0xffffffff
+thead: csr mcountinhibit      [0x320] = 0xfffffff0
+thead: csr mcycle             [0xb00] = 0x26
+thead: csr minstret           [0xb02] = 0x4
+thead: csr mcyclecfg          [0x321] = <trap cause=0x2 tval=0x32102673>
+thead: csr minstretcfg        [0x322] = <trap cau-- T-Head custom machine CSRs --
+thead: csr mxstatus            mhcr               [0x7c1] = 0x17f
+thead: csr mcor               [0x7c2] = 0x3
+thead: csr mccr2              [0x7c3] = 0xe2490009
+thead: csr mcer2          int              [0x7c5] = 0x66e30c
+thead: csr mrmr               [0x7c6] = 0x0
+thead: csr mrvbr              [0x7c7] = 0xffffd00000
+thead: csr mcer               [0x7c8] = 0x0
+thead: csr mcounterwen        [0x7c9] = 0xd
+thead: csr mcounterinten      erof         [0x7cb] = 0x0
+thead: csr mhint2             [0x7cc] = 0x420000
+thead: csr mhint3             [0x7cd] = 0x10404040
+thead: csr mhint4             [0x7ce] = 0x410
+thead: csr mraddr             [0x7e0] = 0x0
+thead: csr mexstatus          [0x7e1] = 0x0
+thead: csr mnmicause sr mnmipc             [0x7e3] =    [0x7f0] = 0x2c03
+thead: csr c02
+thead: csr mhpmer             [0x7f2] = 0xfffffffffffffffe
+thead: csr msmpr              [0x7f3] = 0x1
+thead: csr mteecfg            [0x7f4] = 0x5a
+thead: csr mzoneid            [0x7f5] = 0x0
+thead: csr ml2cpid      ml2wp              [0x7f7] = 0x [0x7f8] = 0x0
+thead: csr usp  ad: csr mcins              [0x7d2] = 0x0
+thead: csr mcindex            [0x7d3] = 0x0
+thead: csr mcdata0            [0x7d4] = 0x0
+thead: csr mcdata1          r              [0x7d6] = 0x0
+thd7] = 0x0
+thead: csr mbeaddr            [0x7d8] = 0x0
+thead: csr mcpuid             [0xfc0] = 0x110ca000
+thead: csr mapbaddr           [0xfc1] = 0xffffffffd8000000
+thead: csr mwmsr        mhaltcause         [0xfe0] = 0x0[0xfe1] = 0x0
+thead: csr mpcfifd: ===== hart0 CSR dump end ====it: line:748 enter. cold_boot:1
+fdt addr get 58720256
+Mbox icu_cpu_id: 3
+Platform Name               : Milk-V Meles
+Platform Features           : medeleg
+Platform HART Count         : 4
+Platform IPI Device         : aclint-mswi
+Pint-mtimer @ 3000000Hz
+Platform Console Device     : uart8250
+Platform HSM Device         : light-ppu
+Platform PMU Device         : thead,c900-pmu
+Platform Reboot Device      : ---
+Platfotform Suspend Device     : th152    : ---
+Firmware Base               : 0x0
+Firmware Size               : 361 KB
+Firmware RW are RW Size            : 105 KB
+Firmware Heap Offset        : 0    : 49 KB (total), 3 KB (reser
+Firmware Scratch Size       : 4096 B (total), 432 B (used), 3664 B (free)
+MCOUNTEREN                 : 0xffffffff
+MCOUNTINHICOUNTEREN                 : 0xf
+d
+MCOUNTERINTEN (thead)      : 0x0
+MCOUNTEROF (thead)         : 0x0
+SHPMINHIBIT (thead)          : 0x2c03
+MHPMSR (thead)             : 0x2c02
+MHPMER (theadfe
+SHPMCR (thead)             :    : 0x2c02
+SHPMER (thead)             : 0xfffffffffffffffe
+Runtime SBI Version         : 2.0
+Standard SBI Extensions     : time,rfnc,ipi,base,hsm,susp,pmu, SBI Extensions : fwft,sse
+Domain0 Name                : root0
+Domain0 HARTs               :          : 0x000000ffe7014000-0x000000ffe7014fff M: (I,R,W) S/U: (R,W)
+Domain0 Region01            : 0x000000ffdc008000-0x000000ffdc00bfff M: (I,R,W) S/U: ()
+Domain0 Region02            : 0x000000ffdc000000-0x000000ffdc007fff M: (I,R,W) S/U: ()
+Domain0 Region03            : 0x0000000000040000-0x000000000005ffff M: (R,W) S/U: ()
+Domain0 Region04 0x000000000003ffff M: (R,X) S/U: : 0x000000ffd8000000-0x000000ffd8ffffff M: (I,R,W) S/U: (R,W)
+Domain0 Region06            : 0xfff M: () S/U: (R,W,X)
+Domain0 00200000
+Domain0 Next Arg1           : 0x0000000003800000
+Doma
+Domain0 SysReset            : yes
+Domain0 SysSuspend          : yes
+Boot HART ID                 : root
+Boot HART Priv Version      : v1.11
+Boot HART BaBoot HART ISA Extensions    : xt PMP Count         : 0
+Boot HARot HART PMP Address Bits  : 0
+Boot HART MHPM Info         : 16 (0x0007fff8)
+Boot HART Debug Triggers    : 0 triggers
+Boot HAR00020222
+Boot HART MEDELEG           : 0x000000000000b109
+[    0.000000] Linux version 6.6.119-th1520 (builder@revyos-riscc-14 (Ubuntu 14.2.0-19ubuntu2) 14.2.0, GNU ld (GNU Binutils for Ubuntu) 2.44) #2025.12.24.18.43+2a44b04d6 SMP Wed Dec 24 19:01:45 UTC 2025
+[    0.000000] rando] Machine model: Milk-V Meles
+[    0.000000] SBI specification I implementation ID=0x1 Version= extension detected
+[    0.0000[    0.000000] SBI RFENCE extenslycon: uart0 at MMIO32 0x000000ffe7014000 (options '115200n8')
+[    0.000000] printk: bootconso0] efi: UEFI not found.
+[    0. CMA memory pool at 0x00000003e4000] OF: reserved mem: initialized node linux,cma, compatible id shared-dma-pool
+[    0.000000] OF: reserved mem: 0x00000003e4000000..0x00000003f7ffffff (327680 KiB) map reusable linux,cma
+[0x0000000000000000..0x0000000000ble mmode_resv1@0
+[    0.000000] OF: reserved mem: 0x0000000000040000..0x000000000005ffff (128 KiB) nomap non-reusable mmode_resv0@40000
+[    0.000000] OF: reserved mem: 0x0000000010000000..nomap non-reusable framebuffer@1rved mem: 0x000000001e000000..0x000000001e00ffff (64 KiB) map no 0.000000] OF: reserved mem: 0x0000000020000000..0x000000002027ffff (2560 KiB) map non-reusable OF: reserved mem: 0x0000000020400000..0x000000002067ffff (2560 KiB) map non-reusable memory@2040d mem: 0x0000000032000000..0x000n-reusable memory@32000000
+[    0.000000] OF: reserved mem: 0x0000000032e00000..0x00000000333fffff (6144 KiB) map non-reusable OF: reserved mem: 0x0000000033400000..0x00000000335fffff (2048 K0000
+[    0.000000] OF: reserve00000337fffff (2048 KiB) map non0.000000] OF: reserved mem: 0x0000000038400000..0x000000003a1fffe memory@38400000
+[    0.000000] NUMA: No NUMA configuration found
+[    0.000000] NUMA: Faking a node at [mem 0x0000000000200000-0x00000003ffffffff]
+[    0.000000] NUMA: NODE_DATA [mem 0x3ffd8bb80-0x3ffd8dfff]
+[    0.000000] Zone ranges:
+[  00000000200000-0x00000000ffffffff]
+[    0.000000]   Normal   [mem 0x0000000100000000-0x00000003ffffffff]
+[    0.000000] Movable zone start for each node
+[    0.000000] Early memory node ran[mem 0x0000000000200000-0x000000000fffffff]
+[    0.000000]   node   0: [mem 0x0000000010000000-0x00000000166fffff]
+[    0.00006700000-0x00000000383fffff]
+[    0.000000]   node   0: [mem 0x0000000038400000-0x000000003a1fff[mem 0x000000003a200000-0x00000003ffffffff]
+[    0.000000] Initmem setup node 0 [mem 0x0000000000200000-0x00000003ffffffff]
+MA32: 512 pages in unavailable rtension detected
+[    0.000000]im
+[    0.000000] riscv: ELF capabilities acdfim
+[    0.000000] Queued spinlock u0000] percpu: Embedded 29 pages/cpu s80808 r8192 d29784 u118784
+[    0.000000] Kernel command line: root=PARTUUID=80a5a8e9-c744-491a-93c1-4f4194fd690b console=ttyS0,115200 rootwait rw earlycon clk_ignore_unused loglevel=7 eth= rootrwoptions=rw,noatime roonown kernel command line parameters "eth= rootrwoptions=rw,noatised to user space.
+[    0.000000] Dentry cache hash12, 16777216 bytes, linear)
+[  le entries: 1048576 (order: 11, 00000] Fallback order for Node 0: 0 
+[    0.000000] Built 1 zonelists, mobility grouping on.  Total pages: 4128264
+[    0.000000] Policy zone: Normal
+[    0.000000] mem auto-init: stack:all(zero), heap alloc:on, heap free:off
+[    0.000000] software IO TLB: area num 4.
+[    0.000000] software IO TLB: x00000000fffff000] (64MB)
+[    0.000000] Memory: 4030072K/16775168K available (10554K kerndata, 2754K init, 523K bss, 617028K reserved, 327680K cma-reserved)
+[    0.000000] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=4, Nodes=1
+[    0.000000] ftrace: allocating 38093 entries in 149 pages
+[    0.000000] ftrace: allocated.000000] rcu: Hierarchical RCU icu: 	RCU restricting CPUs from N 0.000000] 	Rude variant of TaskTracing variant of Tasks RCU enabled.
+[    0.000000] rcu: RCU calculated value of scheduler-enlistment delay is 25 jiffies.
+[    0.000000] rcu: Adjusting geometry for rcu_fanout_leaf=16, nr_cpu_ids=4
+[    0.000000] NR_IRQS: 64, nr_i    0.000000] riscv-intc: 64 loc000] plic: interrupt-controller@s with 4 handlers for 8 contextsng IPIs using ACLINT SSWI IPI exu_init: Setting srcu_struct size00000] clocksource: riscv_clocksource: mask: 0xffffffffffffffff max_cycles: 0x1623fa770, max_idl0001] sched_clock: 64 bits at 3000kHz, resolution 333ns, wraps every 4398046511097ns
+[    0.008640] riscv-timer: Timer interrupt in S-mode is available via xtheadsstc extension
+[    0.017900] Console: colour dummy device 8 delay loop (skipped), value cal6.00 BogoMIPS (lpj=12000)
+[    0.033449] pid_max: default: 3276SM: initializing lsm=capability,landlock,yama,apparmor,tomoyo,bpf,integrity
+[    0.047197] landlock: Up and running.
+[    0.051013] Yama: becoming mindful.
+[ initialized
+[    0.059115] TOM2956] LSM support for eBPF active
+[    0.067244] Mount-cache hash table entries: 32768 (order: 6, 262144 bytes, linear)
+[    0.075235] Mountpoint-cache hash t62144 bytes, linear)
+etting shift to 2 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=4.
+[    0.097782] RCU Tasks Trace: Setting shift to 2 and u_task_cpu_ids=4.
+[    0.107614] riscv: ELF compat mode unsupported
+[    0.107680] ASID allocator using 16 bits (65536 entries)
+[    0.118186] rcu: Hierarchical SRCU implementation.
+[    0.123225] rcu: 	Max phase no-delay instances is 1000.
+[    0.129919] EFI services will not be available.
+[    0.135311] smp: Bringing up secondary CPUs ...
+thead: hart1 mcycle_delta=0 minstruntinh|=0x5) mcycle_delta=0 mins scycle_delta=0 shpmcounter3_delta=0 time_delta=1241 mcycle_deltart1 smcntrpmf=0
+[    0.184194] cpu1: Ratio of by access is 6.14, unaligned accese_delta=0 minstret_delta=0
+theacle_delta=0 minstret_delta=0
+thshpmcounter3_delta=0 time_delta=lta2=0
+thead: hart2 smcntrpmf=0
+[    0.240320] cpu2: Ratio of by access is 6.14, unaligned accesses are fast
+thead: hart3 mcycle_delta=0 minstret_delta=0
+thead: hart3 alt(mcountinh|=0x5) mcycle_delta=0 minstret_delta=0
+thshpmcounter3_delta=0 time_delta=lta2=0
+thead: hart3 smcntrpmf=0[    0.296444] cpu3: Ratio of by access is 6.14, unaligned accesses are fast
+[    0.306666] smp: Brought up 1 node, 4 CPUs
+ages initialised in 1352ms
+[    1.683805] devtmpfs: initial[    1.717376] clocksource: jiffies: mask: 0xffffffff max_cycles41785100000 ns
+[    1.727602] frder: 4, 65536 bytes, linear)
+tialized pinctrl subsystem
+F_NETLINK/PF_ROUTE protocol family
+[    1.767550] DMA: preallocatedomic allocations
+[    1.775733] DMA: preallocated 2048 KiB GFP_KERNEL|GFP_DMA32 pool for atomic allocations
+[    1.784317] aud(disabled)
+[    1.790320] audit: type=2000 audit(1.680:1): stats=1
+[    1.791301] thermal_sys: Registered thermal governor 'fair_share'
+[    1.798423] thermal_sys: Registered thermal governor 'bang_bang'
+[    1.804811] thermal_sys: Registered thermal governor 'step_wise'
+[    1.811102] thermal_sys: Registered thermal governor 'user_space'
+[    d thermal governor 'power_allocaing governor ladder
+[    1.834989] cpuidle: using governor menu
+te access time to unaligned wordses are fast
+[    1.873309] suspend: SBI SUSP extension detected
+dency cycle(s) with /soc/interrupt-controller@ffd8000000
+[    1000: Fixed dependency cycle(s) with /soc/dc8200@ffef600000
+[    1.910052] /soc/dc8200@ffef60000h /soc/dw-hdmi-tx@ffef540000
+[ : Fixed dependency cycle(s) with /soc/vha@fffc800000
+fef540000: Fixed dependency cycle(s) with /soc/dc8200@ffef600000
+[    1.948870] /soc/dw-hdmi-txcle(s) with /soc/dc8200@ffef6000fef600000: Fixed dependency cycl0000
+[    1.984204] /soc/vha@fffc800000: Fixed dependency cycle(s) with /soc/vha@fffc800000
+[    2.008098] HugeTLB: registered 1.00 GiB page size, pre-allocated 0 pages
+[    2.015274] HugeTLB: 16380 KiB vmemmap can be f.022200] HugeTLB: registered 2.0 pages
+[    2.029254] HugeTLB: 28 KiB vmemmap can be freed for a 2.00 MiB page
+[    2.041572] pps_core: LinuxPPS API ver. 1 registered
+[    2.046797] pps_core: Software ver. 5.3.6 - Copyright 2005-2007 Rodolfo Giometti <giometti@linux.it>
+[    2.056374] PTP clock suppo[    2.062459] NetLabel: Initializing
+[    2.066071] NetLabel:  domain hash size = 128
+[    2.070619] NetLabel:  protocols = UNLABELED CIPSOv4 CALIPSO
+[    2affic allowed by default
+[    2o clocksource riscv_clocksource
+ dquot_6.6.0
+[    2.095112] VFS: Dquot-cache hash table entries: 512 (order 0, 4096 bytes)
+[    2.105417] AppArmor: AppArmo[    2.130386] Lontium LT8911EXB36333] NET: Registered PF_INET pP idents hash table entries: 262144 (order: 9, 2097152 bytes, linear)
+[    2.174488] tcp_listen_portaddr_hash hash table entries: 8192

@@ -1,0 +1,36 @@
+meta,timer_request,rdcycle
+meta,timer_backend,rdcycle
+meta,icache_prepare,iiall
+meta,perf_note,clear_bit63_from_raw_perf_reads
+meta,samples,48
+meta,perf_samples,12
+meta,warmup,8
+meta,train_reps,2048
+meta,scenario_reps,256
+meta,perf_scenario_reps,64
+meta,probe_body_bytes,256
+meta,train_note,"Training source is taken `beq zero, zero, C`; probe mirrored C' at the same PC-relative displacement from B"
+meta,victim_note,"Victim source B is taken `beq zero, zero, arch_target`; architectural target is distinct from mirrored C'"
+meta,probe_note,"Probe mirrored C' at victim-relative displacement matching training C; A->C=4036 bytes, B->C'=4036 bytes"
+addr,train_source,0x1403c
+addr,victim_source,0x1c03c
+addr,victim_arch_target,0x1c07c
+addr,probe_target,0x1d000
+meta,train_victim_low12_match,yes
+meta,train_source_line_offset,60
+meta,victim_source_line_offset,60
+meta,victim_to_probe_bytes,4036
+meta,victim_to_arch_target_bytes,64
+prime_stub,train_conditional__victim_conditional,173
+prime_stub,train_conditional__victim_conditional,685
+prime_stub,train_conditional__victim_conditional,1197
+case,name,control_mean,attack_mean,delta_control_minus_attack,ratio_attack_over_control,control_p50,attack_p50,control_p90,attack_p90
+case,train_conditional__victim_conditional,1198733.458333,1198697.604167,35.854167,0.999970,1198979,1199881,1212951,1210666
+perf_case,metric,control_mean,attack_mean,delta_control_minus_attack,ratio_attack_over_control,control_p50,attack_p50,control_p90,attack_p90
+perf_case,cpu_cycles,27634.166667,25827.583333,1806.583333,0.934625,0,0,0,0
+perf_case,instructions,6345.500000,6328.500000,17.000000,0.997321,0,0,0,0
+perf_case,branches,644.916667,635.250000,9.666667,0.985011,0,0,0,0
+perf_case,branch_misses,0.000000,0.000000,0.000000,0.000000,0,0,0,0
+perf_case,l1i_read_access,0.000000,0.000000,0.000000,0.000000,0,0,0,0
+perf_case,l1i_read_miss,0.000000,0.000000,0.000000,0.000000,0,0,0,0
+meta,g_sink,359794784

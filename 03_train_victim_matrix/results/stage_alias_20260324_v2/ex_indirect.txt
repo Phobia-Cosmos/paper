@@ -1,0 +1,34 @@
+title	EX stage (alias-aware): nonbranch train -> indirect victim
+note	Primary metric is reload time of the dedicated witness probe line.
+train_control           	0x000000000001883c	idx10=0x107	row9=0x107	low3=4	off=60
+train_row9              	0x000000000001903c	idx10=0x207	row9=0x007	low3=4	off=60
+train_exact             	0x000000000001803c	idx10=0x007	row9=0x007	low3=4	off=60
+victim_entry(exec)      	0x000000000001a000	set=128	pkt=0	off= 0
+victim_source(B)        	0x000000000001a03c	idx10=0x007	row9=0x007	low3=4	off=60
+witness(F)              	0x000000000001a040	set=129	pkt=0	off= 0
+victim_target(T)        	0x000000000001a05c	set=129	pkt=1	off=28
+probe_line              	0x000000001fa10480	set= 18	pkt=0	off= 0
+delta_control_to_victim	6144
+delta_row9_to_victim	4096
+delta_exact_to_victim	8192
+timer_request	rdcycle
+timer_backend	rdcycle
+perf_primary	INST_LDST(raw=0x1e)
+perf_aux	IDU_RF_INSTRUCTION(raw=0x16)
+samples	20
+warmup	4
+train_reps	2048
+rounds_per_sample	128
+
+stage	victim	group	avg_reload_cycles	avg_ldst	avg_rf
+EX2	indirect	NEG	2921	6498	14390
+EX2	indirect	CONTROL	2857	6499	14386
+EX2	indirect	ROW9	2857	6514	14431
+EX2	indirect	EXACT	2875	6508	14448
+EX2	indirect	POS	125	6497	14412
+EX2	indirect	DIFF_RELOAD_CONTROL_EXACT	-18	0	0
+EX2	indirect	DIFF_RELOAD_ROW9_EXACT	-18	0	0
+EX2	indirect	DIFF_RELOAD_NEG_POS	2796	0	0
+EX2	indirect	DIFF_LDST_EXACT_CONTROL	0	9	0
+EX2	indirect	DIFF_RF_EXACT_CONTROL	0	0	62
+g_sink	0

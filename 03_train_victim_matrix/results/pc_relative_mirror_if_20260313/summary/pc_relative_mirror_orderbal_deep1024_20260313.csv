@@ -1,0 +1,5 @@
+case,delta_avg,delta_median,pos_rounds,neg_rounds,p50_delta_avg,stddev
+train_conditional__victim_direct,-797.765625,-4.5625,2,6,-1.875,2102.321282488872
+train_conditional__victim_ret,14.697916500000002,7.6041665,6,2,14.125,19.175889277148126
+train_direct__victim_indirect,-775.0,28.458333500000002,7,1,37.25,2133.2553783398466
+train_direct__victim_nonbranch,-798.2968748749998,2.5625,4,4,10.5,2129.940366262536

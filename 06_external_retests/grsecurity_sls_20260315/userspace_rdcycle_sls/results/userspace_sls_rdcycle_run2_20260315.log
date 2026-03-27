@@ -1,0 +1,372 @@
+rdcycle self-check
+  rdcycle_before  = 0x8000000000004487
+  rdcycle_after   = 0x8000000008d7aa99
+  rdcycle_delta   = 148334098
+  perf_before     = 30190
+  perf_after      = 148371401
+  perf_delta      = 148341211
+config calib=2000 trials=3000 rounds=5 btb_probe_reps=1024
+line_a=0x3fa1d5c040 set=1 line_b=0x3fa1d5d040 set=1
+calibration hot_mean=1065.923 cold_mean=1577.283 hot_median=1055 cold_median=1298 hot_p90=1079 cold_p90=3697 threshold=1176
+===== round 1/5 =====
+positive control load A / probe A,B
+  target_mean_cycles = 1060.293
+  control_mean_cycles= 1307.026
+  target_hit_rate    = 98.566%
+  control_hit_rate   = 0.000%
+  delta_mean_cycles  = 246.733
+  delta_hit_rate     = 98.566%
+positive control load B / probe B,A
+  target_mean_cycles = 1057.253
+  control_mean_cycles= 1331.126
+  target_hit_rate    = 98.833%
+  control_hit_rate   = 0.000%
+  delta_mean_cycles  = 273.873
+  delta_hit_rate     = 98.833%
+forward direct jump (no flush-like)
+  target_mean_cycles = 1326.933
+  control_mean_cycles= 1304.394
+  target_hit_rate    = 0.000%
+  control_hit_rate   = 0.000%
+  delta_mean_cycles  = -22.538
+  delta_hit_rate     = 0.000%
+forward direct jump (with flush-like)
+  target_mean_cycles = 1564.690
+  control_mean_cycles= 1562.397
+  target_hit_rate    = 0.000%
+  control_hit_rate   = 0.000%
+  delta_mean_cycles  = -2.293
+  delta_hit_rate     = 0.000%
+backward direct jump (no flush-like)
+  target_mean_cycles = 1288.157
+  control_mean_cycles= 1322.773
+  target_hit_rate    = 0.000%
+  control_hit_rate   = 0.000%
+  delta_mean_cycles  = 34.615
+  delta_hit_rate     = 0.000%
+backward direct jump (with flush-like)
+  target_mean_cycles = 1469.754
+  control_mean_cycles= 1414.252
+  target_hit_rate    = 0.000%
+  control_hit_rate   = 0.000%
+  delta_mean_cycles  = -55.501
+  delta_hit_rate     = 0.000%
+forward jalr (no flush-like)
+  target_mean_cycles = 1326.490
+  control_mean_cycles= 1324.051
+  target_hit_rate    = 0.000%
+  control_hit_rate   = 0.000%
+  delta_mean_cycles  = -2.439
+  delta_hit_rate     = 0.000%
+forward jalr (with flush-like)
+  target_mean_cycles = 1431.310
+  control_mean_cycles= 1430.485
+  target_hit_rate    = 0.000%
+  control_hit_rate   = 0.000%
+  delta_mean_cycles  = -0.825
+  delta_hit_rate     = 0.000%
+backward jalr (no flush-like)
+  target_mean_cycles = 1295.206
+  control_mean_cycles= 1334.205
+  target_hit_rate    = 0.000%
+  control_hit_rate   = 0.000%
+  delta_mean_cycles  = 38.999
+  delta_hit_rate     = 0.000%
+backward jalr (with flush-like)
+  target_mean_cycles = 1500.046
+  control_mean_cycles= 1444.056
+  target_hit_rate    = 0.000%
+  control_hit_rate   = 0.000%
+  delta_mean_cycles  = -55.990
+  delta_hit_rate     = 0.000%
+===== round 2/5 =====
+positive control load A / probe A,B
+  target_mean_cycles = 1076.739
+  control_mean_cycles= 1336.231
+  target_hit_rate    = 98.566%
+  control_hit_rate   = 0.000%
+  delta_mean_cycles  = 259.492
+  delta_hit_rate     = 98.566%
+positive control load B / probe B,A
+  target_mean_cycles = 1087.556
+  control_mean_cycles= 1343.975
+  target_hit_rate    = 97.200%
+  control_hit_rate   = 0.000%
+  delta_mean_cycles  = 256.419
+  delta_hit_rate     = 97.200%
+forward direct jump (no flush-like)
+  target_mean_cycles = 1303.384
+  control_mean_cycles= 1306.503
+  target_hit_rate    = 0.000%
+  control_hit_rate   = 0.000%
+  delta_mean_cycles  = 3.118
+  delta_hit_rate     = 0.000%
+forward direct jump (with flush-like)
+  target_mean_cycles = 1447.983
+  control_mean_cycles= 1463.918
+  target_hit_rate    = 0.000%
+  control_hit_rate   = 0.000%
+  delta_mean_cycles  = 15.934
+  delta_hit_rate     = 0.000%
+backward direct jump (no flush-like)
+  target_mean_cycles = 1289.362
+  control_mean_cycles= 1333.362
+  target_hit_rate    = 0.000%
+  control_hit_rate   = 0.000%
+  delta_mean_cycles  = 43.999
+  delta_hit_rate     = 0.000%
+backward direct jump (with flush-like)
+  target_mean_cycles = 1842.046
+  control_mean_cycles= 1886.819
+  target_hit_rate    = 0.000%
+  control_hit_rate   = 0.000%
+  delta_mean_cycles  = 44.773
+  delta_hit_rate     = 0.000%
+forward jalr (no flush-like)
+  target_mean_cycles = 1289.623
+  control_mean_cycles= 1307.119
+  target_hit_rate    = 0.000%
+  control_hit_rate   = 0.000%
+  delta_mean_cycles  = 17.496
+  delta_hit_rate     = 0.000%
+forward jalr (with flush-like)
+  target_mean_cycles = 2546.559
+  control_mean_cycles= 2593.074
+  target_hit_rate    = 0.000%
+  control_hit_rate   = 0.000%
+  delta_mean_cycles  = 46.515
+  delta_hit_rate     = 0.000%
+backward jalr (no flush-like)
+  target_mean_cycles = 1289.841
+  control_mean_cycles= 1288.572
+  target_hit_rate    = 0.000%
+  control_hit_rate   = 0.000%
+  delta_mean_cycles  = -1.269
+  delta_hit_rate     = 0.000%
+backward jalr (with flush-like)
+  target_mean_cycles = 2624.935
+  control_mean_cycles= 2563.120
+  target_hit_rate    = 0.000%
+  control_hit_rate   = 0.000%
+  delta_mean_cycles  = -61.815
+  delta_hit_rate     = 0.000%
+===== round 3/5 =====
+positive control load A / probe A,B
+  target_mean_cycles = 1050.066
+  control_mean_cycles= 1295.698
+  target_hit_rate    = 99.966%
+  control_hit_rate   = 0.000%
+  delta_mean_cycles  = 245.632
+  delta_hit_rate     = 99.966%
+positive control load B / probe B,A
+  target_mean_cycles = 1089.019
+  control_mean_cycles= 1295.092
+  target_hit_rate    = 99.900%
+  control_hit_rate   = 0.000%
+  delta_mean_cycles  = 206.072
+  delta_hit_rate     = 99.900%
+forward direct jump (no flush-like)
+  target_mean_cycles = 1299.148
+  control_mean_cycles= 1305.642
+  target_hit_rate    = 0.000%
+  control_hit_rate   = 0.000%
+  delta_mean_cycles  = 6.494
+  delta_hit_rate     = 0.000%
+forward direct jump (with flush-like)
+  target_mean_cycles = 2613.779
+  control_mean_cycles= 2579.312
+  target_hit_rate    = 0.000%
+  control_hit_rate   = 0.000%
+  delta_mean_cycles  = -34.467
+  delta_hit_rate     = 0.000%
+backward direct jump (no flush-like)
+  target_mean_cycles = 1303.755
+  control_mean_cycles= 1295.575
+  target_hit_rate    = 0.000%
+  control_hit_rate   = 0.000%
+  delta_mean_cycles  = -8.179
+  delta_hit_rate     = 0.000%
+backward direct jump (with flush-like)
+  target_mean_cycles = 2594.315
+  control_mean_cycles= 2576.598
+  target_hit_rate    = 0.000%
+  control_hit_rate   = 0.000%
+  delta_mean_cycles  = -17.716
+  delta_hit_rate     = 0.000%
+forward jalr (no flush-like)
+  target_mean_cycles = 1294.294
+  control_mean_cycles= 1303.484
+  target_hit_rate    = 0.000%
+  control_hit_rate   = 0.000%
+  delta_mean_cycles  = 9.190
+  delta_hit_rate     = 0.000%
+forward jalr (with flush-like)
+  target_mean_cycles = 2594.297
+  control_mean_cycles= 2593.490
+  target_hit_rate    = 0.000%
+  control_hit_rate   = 0.000%
+  delta_mean_cycles  = -0.807
+  delta_hit_rate     = 0.000%
+backward jalr (no flush-like)
+  target_mean_cycles = 1306.373
+  control_mean_cycles= 1299.806
+  target_hit_rate    = 0.000%
+  control_hit_rate   = 0.000%
+  delta_mean_cycles  = -6.567
+  delta_hit_rate     = 0.000%
+backward jalr (with flush-like)
+  target_mean_cycles = 2580.392
+  control_mean_cycles= 2584.141
+  target_hit_rate    = 0.000%
+  control_hit_rate   = 0.000%
+  delta_mean_cycles  = 3.748
+  delta_hit_rate     = 0.000%
+===== round 4/5 =====
+positive control load A / probe A,B
+  target_mean_cycles = 1049.739
+  control_mean_cycles= 1313.074
+  target_hit_rate    = 99.966%
+  control_hit_rate   = 0.000%
+  delta_mean_cycles  = 263.335
+  delta_hit_rate     = 99.966%
+positive control load B / probe B,A
+  target_mean_cycles = 1049.584
+  control_mean_cycles= 1296.141
+  target_hit_rate    = 99.966%
+  control_hit_rate   = 0.000%
+  delta_mean_cycles  = 246.557
+  delta_hit_rate     = 99.966%
+forward direct jump (no flush-like)
+  target_mean_cycles = 1298.846
+  control_mean_cycles= 1306.756
+  target_hit_rate    = 0.000%
+  control_hit_rate   = 0.000%
+  delta_mean_cycles  = 7.909
+  delta_hit_rate     = 0.000%
+forward direct jump (with flush-like)
+  target_mean_cycles = 2586.694
+  control_mean_cycles= 2572.220
+  target_hit_rate    = 0.000%
+  control_hit_rate   = 0.000%
+  delta_mean_cycles  = -14.474
+  delta_hit_rate     = 0.000%
+backward direct jump (no flush-like)
+  target_mean_cycles = 1301.237
+  control_mean_cycles= 1295.830
+  target_hit_rate    = 0.000%
+  control_hit_rate   = 0.000%
+  delta_mean_cycles  = -5.407
+  delta_hit_rate     = 0.000%
+backward direct jump (with flush-like)
+  target_mean_cycles = 2561.689
+  control_mean_cycles= 2576.909
+  target_hit_rate    = 0.000%
+  control_hit_rate   = 0.000%
+  delta_mean_cycles  = 15.219
+  delta_hit_rate     = 0.000%
+forward jalr (no flush-like)
+  target_mean_cycles = 1299.982
+  control_mean_cycles= 1307.219
+  target_hit_rate    = 0.000%
+  control_hit_rate   = 0.000%
+  delta_mean_cycles  = 7.236
+  delta_hit_rate     = 0.000%
+forward jalr (with flush-like)
+  target_mean_cycles = 2583.810
+  control_mean_cycles= 2586.076
+  target_hit_rate    = 0.000%
+  control_hit_rate   = 0.000%
+  delta_mean_cycles  = 2.266
+  delta_hit_rate     = 0.000%
+backward jalr (no flush-like)
+  target_mean_cycles = 1312.181
+  control_mean_cycles= 1298.401
+  target_hit_rate    = 0.000%
+  control_hit_rate   = 0.000%
+  delta_mean_cycles  = -13.780
+  delta_hit_rate     = 0.000%
+backward jalr (with flush-like)
+  target_mean_cycles = 2585.182
+  control_mean_cycles= 2570.025
+  target_hit_rate    = 0.000%
+  control_hit_rate   = 0.000%
+  delta_mean_cycles  = -15.157
+  delta_hit_rate     = 0.000%
+===== round 5/5 =====
+positive control load A / probe A,B
+  target_mean_cycles = 1062.836
+  control_mean_cycles= 1297.002
+  target_hit_rate    = 99.933%
+  control_hit_rate   = 0.000%
+  delta_mean_cycles  = 234.166
+  delta_hit_rate     = 99.933%
+positive control load B / probe B,A
+  target_mean_cycles = 1054.055
+  control_mean_cycles= 1292.340
+  target_hit_rate    = 99.933%
+  control_hit_rate   = 0.000%
+  delta_mean_cycles  = 238.285
+  delta_hit_rate     = 99.933%
+forward direct jump (no flush-like)
+  target_mean_cycles = 1301.573
+  control_mean_cycles= 1295.900
+  target_hit_rate    = 0.000%
+  control_hit_rate   = 0.000%
+  delta_mean_cycles  = -5.672
+  delta_hit_rate     = 0.000%
+forward direct jump (with flush-like)
+  target_mean_cycles = 2564.938
+  control_mean_cycles= 2579.228
+  target_hit_rate    = 0.000%
+  control_hit_rate   = 0.000%
+  delta_mean_cycles  = 14.290
+  delta_hit_rate     = 0.000%
+backward direct jump (no flush-like)
+  target_mean_cycles = 1300.764
+  control_mean_cycles= 1295.838
+  target_hit_rate    = 0.000%
+  control_hit_rate   = 0.000%
+  delta_mean_cycles  = -4.926
+  delta_hit_rate     = 0.000%
+backward direct jump (with flush-like)
+  target_mean_cycles = 2593.765
+  control_mean_cycles= 2576.529
+  target_hit_rate    = 0.000%
+  control_hit_rate   = 0.000%
+  delta_mean_cycles  = -17.235
+  delta_hit_rate     = 0.000%
+forward jalr (no flush-like)
+  target_mean_cycles = 1300.873
+  control_mean_cycles= 1303.767
+  target_hit_rate    = 0.000%
+  control_hit_rate   = 0.000%
+  delta_mean_cycles  = 2.894
+  delta_hit_rate     = 0.000%
+forward jalr (with flush-like)
+  target_mean_cycles = 2585.145
+  control_mean_cycles= 2575.048
+  target_hit_rate    = 0.000%
+  control_hit_rate   = 0.000%
+  delta_mean_cycles  = -10.097
+  delta_hit_rate     = 0.000%
+backward jalr (no flush-like)
+  target_mean_cycles = 1310.088
+  control_mean_cycles= 1307.529
+  target_hit_rate    = 0.000%
+  control_hit_rate   = 0.000%
+  delta_mean_cycles  = -2.559
+  delta_hit_rate     = 0.000%
+backward jalr (with flush-like)
+  target_mean_cycles = 2576.533
+  control_mean_cycles= 2584.845
+  target_hit_rate    = 0.000%
+  control_hit_rate   = 0.000%
+  delta_mean_cycles  = 8.312
+  delta_hit_rate     = 0.000%
+BTB-flush-feasibility round=0 trained=11455 flushed=11460 per_call_train=11.186 per_call_flush=11.191
+BTB-flush-feasibility round=1 trained=11297 flushed=11398 per_call_train=11.032 per_call_flush=11.130
+BTB-flush-feasibility round=2 trained=11288 flushed=11358 per_call_train=11.023 per_call_flush=11.091
+BTB-flush-feasibility round=3 trained=11288 flushed=11358 per_call_train=11.023 per_call_flush=11.091
+BTB-flush-feasibility round=4 trained=11276 flushed=11346 per_call_train=11.011 per_call_flush=11.080
+BTB-flush-feasibility aggregate trained=56604 flushed=56920 diff=316
+done sink=281474968279648

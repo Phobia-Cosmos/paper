@@ -1,0 +1,58 @@
+[NAME] flush_fault
+[DIR] flush-fault
+[CMD] make clean && make && timeout 20s ./flush-fault && python3 stats.py flush-fault && timeout 20s ./flush-ret && python3 stats.py flush-ret
+[BEGIN] 2026-03-15T12:55:16+08:00
+rm -f flush-ret flush-fault *.csv
+/usr/bin/gcc -static flush-fault.c -o flush-fault
+flush-fault.c:9:1: error: version control conflict marker in file
+    9 | <<<<<<< HEAD
+      | ^~~~~~~
+flush-fault.c: In function ‘unblock_signal’:
+flush-fault.c:39:1: error: version control conflict marker in file
+   39 | =======
+      | ^~~~~~~
+flush-fault.c: In function ‘unblock_signal’:
+flush-fault.c:63:1: error: version control conflict marker in file
+   63 | >>>>>>> 45d35b0fb90fd08f29abf4736ef5add032dc08e3
+      | ^~~~~~~
+flush-fault.c:63:9: error: invalid suffix "d35b0fb90fd08f29abf4736ef5add032dc08e3" on integer constant
+   63 | >>>>>>> 45d35b0fb90fd08f29abf4736ef5add032dc08e3
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+flush-fault.c:65:16: error: ‘sigs’ undeclared (first use in this function)
+   65 |   sigemptyset(&sigs);     // 创建一个空的信号集合
+      |                ^~~~
+flush-fault.c:65:16: note: each undeclared identifier is reported only once for each function it appears in
+flush-fault.c: In function ‘unblock_signal’:
+flush-fault.c:71:24: error: invalid storage class for function ‘rdtsc’
+   71 | static inline uint64_t rdtsc()
+      |                        ^~~~~
+flush-fault.c:79:22: error: invalid storage class for function ‘rdinstret’
+   79 | static inline size_t rdinstret()
+      |                      ^~~~~~~~~
+flush-fault.c:86:1: error: version control conflict marker in file
+   86 | <<<<<<< HEAD
+      | ^~~~~~~
+flush-fault.c:92:9: error: invalid suffix "d35b0fb90fd08f29abf4736ef5add032dc08e3" on integer constant
+   92 | >>>>>>> 45d35b0fb90fd08f29abf4736ef5add032dc08e3
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+flush-fault.c:127:9: error: invalid suffix "d35b0fb90fd08f29abf4736ef5add032dc08e3" on integer constant
+  127 | >>>>>>> 45d35b0fb90fd08f29abf4736ef5add032dc08e3
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+flush-fault.c:141:9: error: invalid suffix "d35b0fb90fd08f29abf4736ef5add032dc08e3" on integer constant
+  141 | >>>>>>> 45d35b0fb90fd08f29abf4736ef5add032dc08e3
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+flush-fault.c:156:9: error: invalid suffix "d35b0fb90fd08f29abf4736ef5add032dc08e3" on integer constant
+  156 | >>>>>>> 45d35b0fb90fd08f29abf4736ef5add032dc08e3
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+flush-fault.c:178:9: error: invalid suffix "d35b0fb90fd08f29abf4736ef5add032dc08e3" on integer constant
+  178 | >>>>>>> 45d35b0fb90fd08f29abf4736ef5add032dc08e3
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+flush-fault.c:206:9: error: invalid suffix "d35b0fb90fd08f29abf4736ef5add032dc08e3" on integer constant
+  206 | >>>>>>> 45d35b0fb90fd08f29abf4736ef5add032dc08e3
+      |         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+flush-fault.c:216:1: error: expected declaration or statement at end of input
+  216 | }
+      | ^
+make: *** [Makefile:8: flush-fault] Error 1
+[RC] 2
+[END] 2026-03-15T12:55:16+08:00

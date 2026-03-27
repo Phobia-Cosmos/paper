@@ -1,0 +1,12 @@
+[host_time] 2026-03-13T17:03:07+08:00
+[action] reboot + ssh wait + wifi check
+[board]
+revyos-meles
+Linux revyos-meles 6.6.119-th1520 #2025.12.24.18.43+2a44b04d6 SMP Wed Dec 24 19:01:45 UTC 2025 riscv64 GNU/Linux
+[wifi]
+GENERAL.STATE:100 (connected)
+GENERAL.CONNECTION:TP-511a
+[wifi_powersave]
+802-11-wireless.powersave:              2 (disable)
+[firmware_hash]
+bdf6d61d6afa51b5bea174ab1b63df0d01bbb2ef6cbf0f4c5b2ee8361c6b43bb  /boot/fw_dynamic.bin

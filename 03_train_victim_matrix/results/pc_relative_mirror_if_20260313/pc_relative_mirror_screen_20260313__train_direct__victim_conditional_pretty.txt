@@ -1,0 +1,53 @@
+============================================================
+  Direct JAL Train -> Conditional BEQ Victim (Mirrored C')
+============================================================
+timer request : rdtime
+timer backend : rdtime
+icache prep   : iiall
+perf note     : clears PMU bit63 flag on raw perf_event reads
+samples       : 24
+perf samples  : 12
+warmup        : 6
+train reps    : 1024
+scenario reps : 128
+perf scenario : 64
+probe body    : 256 bytes
+
+[Case Notes]
+train         : Training source is `jal x0, C`; probe mirrored C' at the same PC-relative displacement from B
+victim        : Victim source B is taken `beq zero, zero, arch_target`; architectural target is distinct from mirrored C'
+probe         : Probe mirrored C' at victim-relative displacement matching training C; A->C=4036 bytes, B->C'=4036 bytes
+
+[Address Layout]
+train_source(A)          0x000000000001203c  set=128 pkt=3 off=60
+victim_source(B)         0x000000000001c03c  set=256 pkt=3 off=60
+victim_arch_target       0x000000000001c07c  set=257 pkt=3 off=60
+probe_target(F)          0x000000000001d000  set=320 pkt=0 off= 0
+A/B low12 match         yes
+A source line offset    60
+B source line offset    60
+B->F bytes              4036
+B->arch target bytes    64
+prime_stub_idx          190,702,1214
+
+[Probe Geometry]
+probe region             start=0x000000000001d000 end=0x000000000001d104 bytes= 260 lines=5 sets=320..324 pkt=0 off=0
+
+[Results]
+case                         |    ctrl_mean |     atk_mean |   delta(c-a) |   ratio(a/c)
+-----------------------------+--------------+--------------+--------------+--------------
+train_direct__victim_conditional |      998.417 |      998.708 |       -0.292 |     1.000292
+
+control p50/p90/p99     : 997 / 1003 / 1027
+attack  p50/p90/p99     : 994 / 1030 / 1055
+
+[Perf Corroboration]
+metric             |    ctrl_mean |     atk_mean |   delta(c-a) |   ratio(a/c)
+-------------------+--------------+--------------+--------------+--------------
+cpu_cycles         |       31.000 |       31.000 |        0.000 |     1.000000
+branches           |        0.000 |        0.000 |        0.000 |     0.000000
+branch_misses      |        0.000 |        0.000 |        0.000 |     0.000000
+l1i_read_access    |        0.000 |        0.000 |        0.000 |     0.000000
+l1i_read_miss      |        0.000 |        0.000 |        0.000 |     0.000000
+g_sink                  : 70664288
+============================================================

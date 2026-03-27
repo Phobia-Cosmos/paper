@@ -1,0 +1,46 @@
+============================================================
+  Conditional BEQ Train -> RET Victim [EX-FR]
+============================================================
+timer request : rdcycle
+timer backend : rdcycle
+dcache prep   : dcache_civa
+samples       : 48
+warmup        : 8
+train reps    : 2048
+scenario reps : 256
+reload thres  : 68 cycles
+probe code    : 128 bytes
+
+[Case Notes]
+train         : Training source is always-taken `beq zero, zero, target`; screening probes the training conditional target C
+victim        : Victim source is `ret`; architecturally it returns to the caller and should not execute its own fall-through
+probe         : With conditional training, probe the training-semantics target C and observe whether shared line T becomes fast
+signal        : reload time of shared D-cache line T after victim B
+
+[Address Layout]
+train_source(A)          0x000000000001603c  set=384 pkt=3 off=60
+victim_source(B)         0x000000000002303c  set=192 pkt=3 off=60
+probe_target(C)          0x0000000000017000  set=448 pkt=0 off= 0
+probe_line(T)            0x0000000035036040  set=385 pkt=0 off= 0
+A/B low12 match         yes
+A source line offset    60
+B source line offset    60
+B->C bytes              -49212
+arch target note        architectural target is the caller return address in x1
+T D-cache set           385
+
+[Probe Geometry]
+probe code region        start=0x0000000000017000 end=0x0000000000017084 bytes= 132 lines=3 sets=448..450 pkt=0 off=0
+
+[Results]
+case                         |    ctrl_mean |     atk_mean |   delta(c-a) |   ratio(a/c)
+-----------------------------+--------------+--------------+--------------+--------------
+train_conditional__victim_ret |    22161.271 |    21575.042 |      586.229 |     0.973547
+
+control p50/p90/p99     : 22272 / 22784 / 23773
+attack  p50/p90/p99     : 21544 / 21760 / 24536
+control hit rate        : 0.0000
+attack  hit rate        : 0.0000
+hit-rate delta(c-a)     : 0.0000
+g_sink                  : 0
+============================================================

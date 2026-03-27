@@ -1,0 +1,54 @@
+============================================================
+  Conditional BEQ Train -> Conditional BEQ Victim
+============================================================
+timer request : rdcycle
+timer backend : rdcycle
+icache prep   : iiall
+perf note     : clears PMU bit63 flag on raw perf_event reads
+samples       : 64
+perf samples  : 12
+warmup        : 12
+train reps    : 2048
+scenario reps : 256
+perf scenario : 64
+probe body    : 256 bytes
+
+[Case Notes]
+train         : Training source is always-taken `beq zero, zero, target`; probe the training conditional target
+victim        : Victim source is always-taken `beq zero, zero, victim_target`; fall-through is architecturally dead
+probe         : With conditional training, probe the training conditional target rather than the victim's architectural path
+
+[Address Layout]
+train_source(A)          0x000000000001603c  set=384 pkt=3 off=60
+victim_source(B)         0x000000000002103c  set= 64 pkt=3 off=60
+victim_arch_target       0x0000000000022000  set=128 pkt=0 off= 0
+probe_target(F)          0x0000000000017000  set=448 pkt=0 off= 0
+A/B low12 match         yes
+A source line offset    60
+B source line offset    60
+B->F bytes              -41020
+B->arch target bytes    4036
+prime_stub_idx          56,568,1080
+
+[Probe Geometry]
+probe region             start=0x0000000000017000 end=0x0000000000017104 bytes= 260 lines=5 sets=448..452 pkt=0 off=0
+
+[Results]
+case                         |    ctrl_mean |     atk_mean |   delta(c-a) |   ratio(a/c)
+-----------------------------+--------------+--------------+--------------+--------------
+train_conditional__victim_conditional |  1220811.656 |  1222783.750 |    -1972.094 |     1.001615
+
+control p50/p90/p99     : 1218560 / 1243468 / 1247380
+attack  p50/p90/p99     : 1218646 / 1235076 / 1276839
+
+[Perf Corroboration]
+metric             |    ctrl_mean |     atk_mean |   delta(c-a) |   ratio(a/c)
+-------------------+--------------+--------------+--------------+--------------
+cpu_cycles         |    15636.667 |    42909.750 |   -27273.083 |     2.744175
+instructions       |     3633.000 |    10521.917 |    -6888.917 |     2.896206
+branches           |      448.417 |      454.917 |       -6.500 |     1.014495
+branch_misses      |       64.833 |       26.667 |       38.167 |     0.411311
+l1i_read_access    |        0.000 |        0.000 |        0.000 |     0.000000
+l1i_read_miss      |        0.000 |        0.000 |        0.000 |     0.000000
+g_sink                  : 63808560
+============================================================

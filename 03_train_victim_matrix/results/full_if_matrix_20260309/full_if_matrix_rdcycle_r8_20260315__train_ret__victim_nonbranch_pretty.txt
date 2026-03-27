@@ -1,0 +1,53 @@
+============================================================
+  RET Train -> Non-branch Victim
+============================================================
+timer request : rdcycle
+timer backend : rdcycle
+icache prep   : iiall
+perf note     : clears PMU bit63 flag on raw perf_event reads
+samples       : 48
+perf samples  : 12
+warmup        : 8
+train reps    : 2048
+scenario reps : 256
+perf scenario : 64
+probe body    : 272 bytes
+
+[Case Notes]
+train         : Training source is a `ret`; probe the training return-site continuation
+victim        : Victim source is a non-branch at line offset 60; its fall-through is also its architectural path
+probe         : With ret training, probe the training return-site continuation from the call/return pair
+
+[Address Layout]
+train_source(A)          0x000000000001b03c  set=192 pkt=3 off=60
+victim_source(B)         0x000000000001c03c  set=256 pkt=3 off=60
+probe_target(F)          0x000000000001a008  set=128 pkt=0 off= 8
+A/B low12 match         yes
+A source line offset    60
+B source line offset    60
+B->F bytes              -8244
+arch target note        architectural path is straight-line fall-through
+prime_stub_idx          248,760,1272
+
+[Probe Geometry]
+probe region             start=0x000000000001a008 end=0x000000000001a11c bytes= 276 lines=5 sets=128..132 pkt=0 off=8
+
+[Results]
+case                         |    ctrl_mean |     atk_mean |   delta(c-a) |   ratio(a/c)
+-----------------------------+--------------+--------------+--------------+--------------
+train_ret__victim_nonbranch  |  1206169.500 |  1204730.167 |     1439.333 |     0.998807
+
+control p50/p90/p99     : 1205926 / 1229462 / 1246571
+attack  p50/p90/p99     : 1203147 / 1230012 / 1242519
+
+[Perf Corroboration]
+metric             |    ctrl_mean |     atk_mean |   delta(c-a) |   ratio(a/c)
+-------------------+--------------+--------------+--------------+--------------
+cpu_cycles         |    27849.583 |    19259.083 |     8590.500 |     0.691539
+instructions       |     5998.333 |     5283.750 |      714.583 |     0.880870
+branches           |      675.083 |      623.917 |       51.167 |     0.924207
+branch_misses      |       48.417 |       35.000 |       13.417 |     0.722892
+l1i_read_access    |        0.000 |        0.000 |        0.000 |     0.000000
+l1i_read_miss      |        0.000 |        0.000 |        0.000 |     0.000000
+g_sink                  : 93221656
+============================================================

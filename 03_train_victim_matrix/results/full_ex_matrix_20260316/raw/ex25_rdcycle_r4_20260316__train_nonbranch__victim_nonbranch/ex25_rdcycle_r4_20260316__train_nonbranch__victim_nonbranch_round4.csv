@@ -1,0 +1,25 @@
+meta,timer_request,rdcycle
+meta,timer_backend,rdcycle
+meta,dcache_prepare,dcache_civa
+meta,samples,48
+meta,warmup,8
+meta,train_reps,2048
+meta,scenario_reps,256
+meta,reload_threshold,68
+meta,probe_code_bytes,128
+meta,train_note,"Training source is a non-branch at line offset 60; prediction hypothesis is straight-line frontend flow"
+meta,victim_note,"Victim source is a non-branch at line offset 60; its fall-through is also its architectural path"
+meta,probe_note,"With non-branch training, probe victim fall-through C and observe whether shared line T becomes fast"
+addr,train_source,0x1303c
+addr,victim_source,0x1c03c
+addr,probe_target,0x1c040
+addr,probe_line,0x31bb3040
+meta,train_victim_low12_match,yes
+meta,train_source_line_offset,60
+meta,victim_source_line_offset,60
+meta,victim_to_probe_bytes,4
+case,name,control_mean,attack_mean,delta_control_minus_attack,ratio_attack_over_control,control_p50,attack_p50,control_p90,attack_p90
+case,train_nonbranch__victim_nonbranch,20480.000000,12803.791667,7676.208333,0.625185,20736,12800,20736,12815
+meta,control_hit_rate,0.000000
+meta,attack_hit_rate,0.999756
+meta,g_sink,0

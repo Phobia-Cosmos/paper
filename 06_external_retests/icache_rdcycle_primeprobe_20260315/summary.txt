@@ -1,0 +1,28 @@
+loops300k
+  log run1.log
+  log run2.log
+  log run3.log
+  log run4.log
+  log run5.log
+  baseline_n0 mean=0.063303 std=0.296200 3sigma=0.888600
+  n=0 mean=0.063303 median=0.145347 min=-0.371370 max=0.364850 same_sign=3/5
+  n=1 mean=0.123916 median=0.128643 min=-0.492603 max=0.792987 same_sign=4/5
+  n=2 mean=0.353172 median=-0.039763 min=-2.420977 max=2.850297 same_sign=3/5
+  n=3 mean=0.287527 median=0.178390 min=-0.993877 max=1.569807 same_sign=4/5
+  n=4 mean=-1.037245 median=-0.878240 min=-2.858157 max=0.033760 same_sign=3/5
+  n=5 mean=0.093394 median=0.807783 min=-1.387757 max=1.165413 same_sign=3/5
+
+loops1m
+  log run1.log
+  log run2.log
+  log run3.log
+  log run4.log
+  log run5.log
+  baseline_n0 mean=0.105671 std=0.247904 3sigma=0.743711
+  n=0 mean=0.105671 median=0.011843 min=-0.083947 max=0.524240 same_sign=3/5
+  n=1 mean=0.339314 median=0.046624 min=-0.741872 max=2.275404 same_sign=4/5
+  n=2 mean=1.279187 median=0.784332 min=-0.626783 max=3.416514 same_sign=3/5
+  n=3 mean=0.714769 median=0.000487 min=-2.186002 max=6.269066 same_sign=3/5
+  n=4 mean=-0.693327 median=-0.951582 min=-1.163358 max=0.212134 same_sign=4/5
+  n=5 mean=-1.190104 median=-0.208073 min=-4.225506 max=-0.026997 same_sign=5/5
+

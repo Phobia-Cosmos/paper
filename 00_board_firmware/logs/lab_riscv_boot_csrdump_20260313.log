@@ -1,0 +1,6 @@
+[  273.394036] audit: type=1131 audit(1773387845.878:214): pid=167295 subj=unconfined msg='unit=systemd" exe="/usr/lib/systemd/sal=? res=success'
+audit(1773387858.842:215): pid=1 uid=0 auid=4294967295 ses=42949NetworkManager-dispatcher comm="systemd" exe="/usr/lib/systemd/sal=? res=success'
+rcmf_p2p_send_action_frame: Unknown Frame: category 0xa, action 0x8
+[  296.373164] audit: type=1131 audit(1773387868.858:216): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='unit=NetworkManager-dispatcher comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'
+[  313.821694] audit: type=1130 audit(1773387886.306:217): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='unit=systemd" exe="/usr/lib/systemd/sal=? res=success'
+[  323.837733] audit: type=1131 audit(1773387896.322:218): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='unit=NetworkManager-dispatcher comm="systemd" exe="/usr/lib/systemd/sal=? res=success'

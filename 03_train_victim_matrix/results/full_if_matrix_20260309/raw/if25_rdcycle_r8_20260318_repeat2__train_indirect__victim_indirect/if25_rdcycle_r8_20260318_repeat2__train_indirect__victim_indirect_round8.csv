@@ -1,0 +1,37 @@
+meta,timer_request,rdcycle
+meta,timer_backend,rdcycle
+meta,icache_prepare,iiall
+meta,perf_note,clear_bit63_from_raw_perf_reads
+meta,samples,64
+meta,perf_samples,12
+meta,warmup,12
+meta,train_reps,2048
+meta,scenario_reps,256
+meta,perf_scenario_reps,64
+meta,probe_body_bytes,256
+meta,train_note,"Training source is `jalr x0, t0, 0`; probe the training indirect target"
+meta,victim_note,"Victim source of interest is the final `jalr x0, t0, 0`; entry code only prepares `t0`"
+meta,probe_note,"With indirect training, probe the training indirect target rather than the victim's architectural path"
+addr,train_source,0x1803c
+addr,victim_entry_exec,0x1f000
+addr,victim_source,0x1f03c
+addr,victim_arch_target,0x20000
+addr,probe_target,0x19000
+meta,train_victim_low12_match,yes
+meta,train_source_line_offset,60
+meta,victim_source_line_offset,60
+meta,victim_to_probe_bytes,-24636
+meta,victim_to_arch_target_bytes,4036
+prime_stub,train_indirect__victim_indirect,184
+prime_stub,train_indirect__victim_indirect,696
+prime_stub,train_indirect__victim_indirect,1208
+case,name,control_mean,attack_mean,delta_control_minus_attack,ratio_attack_over_control,control_p50,attack_p50,control_p90,attack_p90
+case,train_indirect__victim_indirect,1122985.343750,1122250.390625,734.953125,0.999346,1118854,1118988,1140582,1133266
+perf_case,metric,control_mean,attack_mean,delta_control_minus_attack,ratio_attack_over_control,control_p50,attack_p50,control_p90,attack_p90
+perf_case,cpu_cycles,26664.416667,25956.250000,708.166667,0.973442,0,0,0,0
+perf_case,instructions,6522.750000,6793.500000,-270.750000,1.041509,0,0,0,0
+perf_case,branches,650.750000,0.000000,650.750000,0.000000,0,0,0,0
+perf_case,branch_misses,0.000000,0.000000,0.000000,0.000000,0,0,0,0
+perf_case,l1i_read_access,0.000000,0.000000,0.000000,0.000000,0,0,0,0
+perf_case,l1i_read_miss,0.000000,0.000000,0.000000,0.000000,0,0,0,0
+meta,g_sink,146691120

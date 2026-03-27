@@ -1,0 +1,142 @@
+# exp_direct_alias_followup_if key assembly
+
+## symbols
+000000000001303c T train_pos_source_direct_alias_followup
+0000000000014000 T train_pos_target_direct_alias_followup
+000000000001507c T train_neg_source_direct_alias_followup
+0000000000016040 T train_neg_target_direct_alias_followup
+0000000000017000 T victim_indirect_entry_direct_alias_followup
+000000000001703c T victim_indirect_source_direct_alias_followup
+0000000000017048 T victim_indirect_arch_target_direct_alias_followup
+0000000000018000 T victim_indirect_probe_target_direct_alias_followup
+000000000001903c T victim_nonbranch_source_direct_alias_followup
+000000000001904c T victim_nonbranch_arch_target_direct_alias_followup
+000000000001a000 T victim_nonbranch_probe_target_direct_alias_followup
+
+## train_pos_source -> target
+
+03_train_victim_matrix/bin/exp_direct_alias_followup_if:     file format elf64-littleriscv
+
+
+Disassembly of section .text:
+
+000000000001303c <train_pos_source_direct_alias_followup>:
+   1303c:	7c50006f          	j	14000 <train_pos_target_direct_alias_followup>
+   13040:	00000013          	nop
+   13044:	00000013          	nop
+   13048:	00000013          	nop
+   1304c:	00000013          	nop
+   13050:	00000013          	nop
+   13054:	00000013          	nop
+   13058:	00000013          	nop
+   1305c:	00000013          	nop
+   13060:	00000013          	nop
+   13064:	00000013          	nop
+   13068:	00000013          	nop
+   1306c:	00000013          	nop
+
+## train_neg_source -> target
+
+03_train_victim_matrix/bin/exp_direct_alias_followup_if:     file format elf64-littleriscv
+
+
+Disassembly of section .text:
+
+000000000001507c <train_neg_source_direct_alias_followup>:
+   1507c:	7c50006f          	j	16040 <train_neg_target_direct_alias_followup>
+   15080:	00000013          	nop
+   15084:	00000013          	nop
+   15088:	00000013          	nop
+   1508c:	00000013          	nop
+   15090:	00000013          	nop
+   15094:	00000013          	nop
+   15098:	00000013          	nop
+   1509c:	00000013          	nop
+   150a0:	00000013          	nop
+   150a4:	00000013          	nop
+   150a8:	00000013          	nop
+   150ac:	00000013          	nop
+
+## victim_indirect entry/source/arch/probe
+
+03_train_victim_matrix/bin/exp_direct_alias_followup_if:     file format elf64-littleriscv
+
+
+Disassembly of section .text:
+
+0000000000017000 <victim_indirect_entry_direct_alias_followup>:
+   17000:	00000297          	auipc	t0,0x0
+   17004:	04828293          	addi	t0,t0,72 # 17048 <victim_indirect_arch_target_direct_alias_followup>
+   17008:	00000013          	nop
+   1700c:	00000013          	nop
+   17010:	00000013          	nop
+   17014:	00000013          	nop
+   17018:	00000013          	nop
+   1701c:	00000013          	nop
+   17020:	00000013          	nop
+   17024:	00000013          	nop
+   17028:	00000013          	nop
+   1702c:	00000013          	nop
+   17030:	00000013          	nop
+   17034:	00000013          	nop
+   17038:	00000013          	nop
+
+000000000001703c <victim_indirect_source_direct_alias_followup>:
+   1703c:	00028067          	jr	t0
+   17040:	00000013          	nop
+   17044:	00000013          	nop
+
+0000000000017048 <victim_indirect_arch_target_direct_alias_followup>:
+   17048:	02950513          	addi	a0,a0,41
+   1704c:	02b50513          	addi	a0,a0,43
+   17050:	00008067          	ret
+
+
+03_train_victim_matrix/bin/exp_direct_alias_followup_if:     file format elf64-littleriscv
+
+
+Disassembly of section .text:
+
+0000000000018000 <victim_indirect_probe_target_direct_alias_followup>:
+   18000:	02f50513          	addi	a0,a0,47
+   18004:	03550513          	addi	a0,a0,53
+   18008:	03b50513          	addi	a0,a0,59
+   1800c:	03d50513          	addi	a0,a0,61
+   18010:	02f50513          	addi	a0,a0,47
+   18014:	03550513          	addi	a0,a0,53
+   18018:	03b50513          	addi	a0,a0,59
+   1801c:	03d50513          	addi	a0,a0,61
+
+## victim_nonbranch source/arch/probe
+
+03_train_victim_matrix/bin/exp_direct_alias_followup_if:     file format elf64-littleriscv
+
+
+Disassembly of section .text:
+
+000000000001903c <victim_nonbranch_source_direct_alias_followup>:
+   1903c:	00150513          	addi	a0,a0,1
+   19040:	00c0006f          	j	1904c <victim_nonbranch_arch_target_direct_alias_followup>
+   19044:	00000013          	nop
+   19048:	00000013          	nop
+
+000000000001904c <victim_nonbranch_arch_target_direct_alias_followup>:
+   1904c:	04350513          	addi	a0,a0,67
+   19050:	04750513          	addi	a0,a0,71
+   19054:	00008067          	ret
+
+
+03_train_victim_matrix/bin/exp_direct_alias_followup_if:     file format elf64-littleriscv
+
+
+Disassembly of section .text:
+
+000000000001a000 <victim_nonbranch_probe_target_direct_alias_followup>:
+   1a000:	04950513          	addi	a0,a0,73
+   1a004:	04f50513          	addi	a0,a0,79
+   1a008:	05350513          	addi	a0,a0,83
+   1a00c:	05950513          	addi	a0,a0,89
+   1a010:	04950513          	addi	a0,a0,73
+   1a014:	04f50513          	addi	a0,a0,79
+   1a018:	05350513          	addi	a0,a0,83
+   1a01c:	05950513          	addi	a0,a0,89

@@ -1,0 +1,9 @@
+case,r8x5_median,r8x5_pos,r8x5_neg,r12x3_median,r12x3_pos,r12x3_neg,probe32_r8x3_median,probe32_r8x3_pos,probe32_r8x3_neg,all_positive,all_nonnegative
+train_direct__victim_conditional,-1.916667,0,5,-0.5416665,0,3,-1.0625,1,2,no,no
+train_direct__victim_direct,-2.1875,1,4,0.15625,2,1,-0.385417,1,2,no,no
+train_direct__victim_indirect,0.25,3,2,-1.5104165,0,3,-1.625,0,3,no,no
+train_nonbranch__victim_conditional,0.40625,3,2,-0.8333335,1,2,-1.114583,0,3,no,no
+train_nonbranch__victim_direct,-0.8541665,1,4,-1.552083,0,3,-1.8854165,1,2,no,no
+train_nonbranch__victim_indirect,-0.48958349999999995,1,4,-0.15625,1,2,0.5208335,2,1,no,no
+train_nonbranch__victim_ret,0.8541665,4,1,-0.4375,1,2,-1.5104165,1,2,no,no
+train_ret__victim_conditional,-2.3020835,0,5,-1.822917,0,3,-1.09375,0,3,no,no

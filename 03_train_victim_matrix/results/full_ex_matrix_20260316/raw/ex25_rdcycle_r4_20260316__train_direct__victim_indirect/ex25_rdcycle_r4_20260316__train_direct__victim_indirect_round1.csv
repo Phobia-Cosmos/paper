@@ -1,0 +1,28 @@
+meta,timer_request,rdcycle
+meta,timer_backend,rdcycle
+meta,dcache_prepare,dcache_civa
+meta,samples,48
+meta,warmup,8
+meta,train_reps,2048
+meta,scenario_reps,256
+meta,reload_threshold,68
+meta,probe_code_bytes,128
+meta,train_note,"Training source is `jal x0, target`; screening probes the training direct target C"
+meta,victim_note,"Victim source of interest is the final `jalr x0, t0, 0`; entry code only prepares `t0`"
+meta,probe_note,"With direct training, probe the training-semantics target C and observe whether shared line T becomes fast"
+addr,train_source,0x1403c
+addr,victim_entry_exec,0x1f000
+addr,victim_source,0x1f03c
+addr,victim_arch_target,0x20000
+addr,probe_target,0x15000
+addr,probe_line,0x3a68d040
+meta,train_victim_low12_match,yes
+meta,train_source_line_offset,60
+meta,victim_source_line_offset,60
+meta,victim_to_probe_bytes,-41020
+meta,victim_to_arch_target_bytes,4036
+case,name,control_mean,attack_mean,delta_control_minus_attack,ratio_attack_over_control,control_p50,attack_p50,control_p90,attack_p90
+case,train_direct__victim_indirect,22368.750000,21787.875000,580.875000,0.974032,22272,21760,22784,21776
+meta,control_hit_rate,0.000000
+meta,attack_hit_rate,0.000000
+meta,g_sink,0

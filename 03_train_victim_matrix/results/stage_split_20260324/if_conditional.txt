@@ -1,0 +1,22 @@
+title	IF stage: nonbranch train -> conditional victim
+note	Victim source is always-taken beq zero,zero,target; witness is the dead fall-through block.
+train_source(A)         	0x000000000001203c	set=128	pkt=3	off=60
+victim_source(B)        	0x000000000001703c	set=448	pkt=3	off=60
+witness(F)              	0x0000000000017040	set=449	pkt=0	off= 0
+victim_target(T)        	0x0000000000017144	set=453	pkt=0	off= 4
+low12_match(A,B)	yes
+B_to_F_bytes	4
+witness_bytes	256
+timer_request	rdcycle
+timer_backend	rdcycle
+samples	12
+warmup	2
+train_reps	512
+rounds_per_sample	64
+
+stage	victim	group	avg_if_cycles
+IF	conditional	NEG	338
+IF	conditional	EXP	338
+IF	conditional	POS	199
+IF	conditional	DIFF_NEG_EXP	0
+g_sink	0

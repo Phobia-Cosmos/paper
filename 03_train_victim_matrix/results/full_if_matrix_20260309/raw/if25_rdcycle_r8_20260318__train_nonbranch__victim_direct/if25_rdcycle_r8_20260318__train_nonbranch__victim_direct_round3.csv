@@ -1,0 +1,36 @@
+meta,timer_request,rdcycle
+meta,timer_backend,rdcycle
+meta,icache_prepare,iiall
+meta,perf_note,clear_bit63_from_raw_perf_reads
+meta,samples,64
+meta,perf_samples,12
+meta,warmup,12
+meta,train_reps,2048
+meta,scenario_reps,256
+meta,perf_scenario_reps,64
+meta,probe_body_bytes,256
+meta,train_note,"Training source is a non-branch at line offset 60; prediction hypothesis is straight-line fetch"
+meta,victim_note,"Victim source is `jal x0, victim_target`; fall-through is architecturally dead if the jump is taken"
+meta,probe_note,"With non-branch training, probe victim fall-through after the source instruction"
+addr,train_source,0x1303c
+addr,victim_source,0x1d03c
+addr,victim_arch_target,0x1e000
+addr,probe_target,0x1d040
+meta,train_victim_low12_match,yes
+meta,train_source_line_offset,60
+meta,victim_source_line_offset,60
+meta,victim_to_probe_bytes,4
+meta,victim_to_arch_target_bytes,4036
+prime_stub,train_nonbranch__victim_direct,441
+prime_stub,train_nonbranch__victim_direct,953
+prime_stub,train_nonbranch__victim_direct,1465
+case,name,control_mean,attack_mean,delta_control_minus_attack,ratio_attack_over_control,control_p50,attack_p50,control_p90,attack_p90
+case,train_nonbranch__victim_direct,1200230.640625,1201757.437500,-1526.796875,1.001272,1197994,1199896,1214114,1214662
+perf_case,metric,control_mean,attack_mean,delta_control_minus_attack,ratio_attack_over_control,control_p50,attack_p50,control_p90,attack_p90
+perf_case,cpu_cycles,24241.000000,0.000000,24241.000000,0.000000,0,0,0,0
+perf_case,instructions,5540.083333,0.000000,5540.083333,0.000000,0,0,0,0
+perf_case,branches,624.166667,141.250000,482.916667,0.226302,0,0,0,0
+perf_case,branch_misses,44.416667,15.416667,29.000000,0.347092,0,0,0,0
+perf_case,l1i_read_access,0.000000,0.000000,0.000000,0.000000,0,0,0,0
+perf_case,l1i_read_miss,0.000000,0.000000,0.000000,0.000000,0,0,0,0
+meta,g_sink,254292016

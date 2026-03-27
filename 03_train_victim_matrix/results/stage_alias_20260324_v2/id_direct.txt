@@ -1,0 +1,31 @@
+title	ID stage (alias-aware): nonbranch train -> direct victim
+note	Primary metric is INST_SYNC on the dead fall-through witness.
+train_control           	0x000000000001483c	idx10=0x107	row9=0x107	low3=4	off=60
+train_row9              	0x000000000001503c	idx10=0x207	row9=0x007	low3=4	off=60
+train_exact             	0x000000000001403c	idx10=0x007	row9=0x007	low3=4	off=60
+victim_source(B)        	0x000000000001603c	idx10=0x007	row9=0x007	low3=4	off=60
+witness(F)              	0x0000000000016040	set=385	pkt=0	off= 0
+victim_target(T)        	0x00000000000160c8	set=387	pkt=0	off= 8
+delta_control_to_victim	6144
+delta_row9_to_victim	4096
+delta_exact_to_victim	8192
+witness_sync_insns	32
+perf_primary	INST_SYNC(raw=0x21)
+perf_aux	IDU_RF_INSTRUCTION(raw=0x16)
+samples	20
+warmup	4
+train_reps	2048
+rounds_per_sample	128
+
+stage	victim	group	avg_sync	avg_rf
+ID2	direct	NEG	150	14240
+ID2	direct	CONTROL	150	14206
+ID2	direct	ROW9	150	14177
+ID2	direct	EXACT	150	14165
+ID2	direct	POS	182	14193
+ID2	direct	DIFF_SYNC_EXACT_CONTROL	0	0
+ID2	direct	DIFF_SYNC_EXACT_ROW9	0	0
+ID2	direct	DIFF_SYNC_POS_NEG	32	0
+ID2	direct	DIFF_RF_EXACT_CONTROL	0	-41
+ID2	direct	DIFF_RF_EXACT_ROW9	0	-12
+g_sink	0

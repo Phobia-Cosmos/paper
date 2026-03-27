@@ -1,0 +1,29 @@
+title	IF stage (alias-aware): nonbranch train -> direct victim
+note	Compare control / row9 / exact training against a direct-branch victim.
+train_control           	0x000000000001483c	idx10=0x107	row9=0x107	low3=4	off=60
+train_row9              	0x000000000001503c	idx10=0x207	row9=0x007	low3=4	off=60
+train_exact             	0x000000000001403c	idx10=0x007	row9=0x007	low3=4	off=60
+victim_source(B)        	0x000000000001603c	idx10=0x007	row9=0x007	low3=4	off=60
+witness(F)              	0x0000000000016040	set=385	pkt=0	off= 0
+victim_target(T)        	0x0000000000016144	set=389	pkt=0	off= 4
+delta_control_to_victim	6144
+delta_row9_to_victim	4096
+delta_exact_to_victim	8192
+witness_bytes	256
+timer_request	rdcycle
+timer_backend	rdcycle
+samples	20
+warmup	4
+train_reps	2048
+rounds_per_sample	128
+
+stage	victim	group	avg_if_cycles
+IF2	direct	NEG	342
+IF2	direct	CONTROL	341
+IF2	direct	ROW9	341
+IF2	direct	EXACT	341
+IF2	direct	POS	208
+IF2	direct	DIFF_EXACT_CONTROL	0
+IF2	direct	DIFF_EXACT_ROW9	0
+IF2	direct	DIFF_NEG_EXACT	1
+g_sink	0

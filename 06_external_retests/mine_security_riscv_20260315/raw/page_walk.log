@@ -1,0 +1,19 @@
+[NAME] page_walk
+[DIR] page-walk
+[CMD] make clean && make && timeout 20s ./main && timeout 20s ./test
+[BEGIN] 2026-03-15T12:55:33+08:00
+rm -f main test
+/usr/bin/gcc -static -Os main.c -o main
+/usr/bin/gcc -static -Os test.c -o test
+[ No Walk ]
+Time: 0 (avg: 0)
+[ Walk ]
+Time: 0 (avg: 0)
+[ TLB HIT / No Page Walk ]
+Time (rdtime ticks): min = 21666 | avg = 21966
+
+[ TLB MISS / Page Walk ]
+Time (rdtime ticks): min = 21666 | avg = 21733
+
+[RC] 0
+[END] 2026-03-15T12:55:34+08:00

@@ -1,0 +1,21 @@
+============================================================
+  Spectre v1 IF-side Fixed-Target Demo
+============================================================
+timer backend       : rdtime
+sample count        : 80
+train reps          : 128
+scenario reps       : 128
+target lines flush  : 8
+malicious index     : 64
+array1_size address : 0x7e000
+target address      : 0x12000
+
+ctrl_mean           : 35.763
+atk_mean            : 36.550
+delta(ctrl-atk)     : -0.787
+ctrl_p50            : 36
+atk_p50             : 37
+ctrl_p90            : 40
+atk_p90             : 38
+g_sink              : 1974272
+============================================================

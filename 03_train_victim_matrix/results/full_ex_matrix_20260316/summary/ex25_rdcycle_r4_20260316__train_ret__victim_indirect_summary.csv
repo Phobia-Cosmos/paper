@@ -1,0 +1,2 @@
+case,count,control_mean_avg,attack_mean_avg,delta_avg,delta_median,delta_trimmed_mean,delta_stddev,delta_min,delta_max,delta_pos_rounds,delta_neg_rounds,ratio_avg,control_p50_avg,attack_p50_avg,delta_p50_avg,delta_p50_median,delta_p50_pos_rounds,delta_p50_neg_rounds,control_p90_avg,attack_p90_avg,delta_p90_avg,delta_p90_median,delta_p90_pos_rounds,delta_p90_neg_rounds
+train_ret__victim_indirect,4,22188.765625,21777.0833335,411.6822915,421.989583,411.6822915,124.27902438705101,226.875,575.875,4,0,0.9814725,22278.75,21729.0,549.75,529.5,4,0,22784.0,21776.25,1007.75,1005.0,4,0

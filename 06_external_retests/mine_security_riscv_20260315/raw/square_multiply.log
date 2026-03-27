@@ -1,0 +1,12 @@
+[NAME] square_multiply
+[DIR] square-multiply
+[CMD] make clean && make && timeout 20s ./main
+[BEGIN] 2026-03-15T12:55:37+08:00
+rm -f main
+/usr/bin/gcc -static -Os main.c -o main
+Timing 0: 31
+Timing 1: 302
+Retired instr. 0: 15
+Retired instr. 1: 12
+[RC] 0
+[END] 2026-03-15T12:55:38+08:00

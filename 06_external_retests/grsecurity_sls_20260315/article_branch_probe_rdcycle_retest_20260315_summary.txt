@@ -1,0 +1,80 @@
+
+## positive control load A / probe A,B
+- target_mean_ticks: mean=0.0000, rounds=3, values=[0.0, 0.0, 0.0]
+- control_mean_ticks: mean=0.0000, rounds=3, values=[0.0, 0.0, 0.0]
+- target_hit_rate: mean=100.0000, rounds=3, values=[100.0, 100.0, 100.0]
+- control_hit_rate: mean=100.0000, rounds=3, values=[100.0, 100.0, 100.0]
+- delta_mean_ticks: mean=0.0000, rounds=3, values=[0.0, 0.0, 0.0]
+- delta_hit_rate: mean=0.0000, rounds=3, values=[0.0, 0.0, 0.0]
+
+## positive control load B / probe B,A
+- target_mean_ticks: mean=0.0000, rounds=3, values=[0.0, 0.0, 0.0]
+- control_mean_ticks: mean=0.0000, rounds=3, values=[0.0, 0.0, 0.0]
+- target_hit_rate: mean=100.0000, rounds=3, values=[100.0, 100.0, 100.0]
+- control_hit_rate: mean=100.0000, rounds=3, values=[100.0, 100.0, 100.0]
+- delta_mean_ticks: mean=0.0000, rounds=3, values=[0.0, 0.0, 0.0]
+- delta_hit_rate: mean=0.0000, rounds=3, values=[0.0, 0.0, 0.0]
+
+## forward direct jump (no flush-like)
+- target_mean_ticks: mean=0.0000, rounds=3, values=[0.0, 0.0, 0.0]
+- control_mean_ticks: mean=0.0000, rounds=3, values=[0.0, 0.0, 0.0]
+- target_hit_rate: mean=100.0000, rounds=3, values=[100.0, 100.0, 100.0]
+- control_hit_rate: mean=100.0000, rounds=3, values=[100.0, 100.0, 100.0]
+- delta_mean_ticks: mean=0.0000, rounds=3, values=[0.0, 0.0, 0.0]
+- delta_hit_rate: mean=0.0000, rounds=3, values=[0.0, 0.0, 0.0]
+
+## forward direct jump (with flush-like)
+- target_mean_ticks: mean=0.0000, rounds=3, values=[0.0, 0.0, 0.0]
+- control_mean_ticks: mean=0.0000, rounds=3, values=[0.0, 0.0, 0.0]
+- target_hit_rate: mean=100.0000, rounds=3, values=[100.0, 100.0, 100.0]
+- control_hit_rate: mean=100.0000, rounds=3, values=[100.0, 100.0, 100.0]
+- delta_mean_ticks: mean=0.0000, rounds=3, values=[0.0, 0.0, 0.0]
+- delta_hit_rate: mean=0.0000, rounds=3, values=[0.0, 0.0, 0.0]
+
+## backward direct jump (no flush-like)
+- target_mean_ticks: mean=0.0000, rounds=3, values=[0.0, 0.0, 0.0]
+- control_mean_ticks: mean=0.0000, rounds=3, values=[0.0, 0.0, 0.0]
+- target_hit_rate: mean=100.0000, rounds=3, values=[100.0, 100.0, 100.0]
+- control_hit_rate: mean=100.0000, rounds=3, values=[100.0, 100.0, 100.0]
+- delta_mean_ticks: mean=0.0000, rounds=3, values=[0.0, 0.0, 0.0]
+- delta_hit_rate: mean=0.0000, rounds=3, values=[0.0, 0.0, 0.0]
+
+## backward direct jump (with flush-like)
+- target_mean_ticks: mean=0.0000, rounds=3, values=[0.0, 0.0, 0.0]
+- control_mean_ticks: mean=0.0000, rounds=3, values=[0.0, 0.0, 0.0]
+- target_hit_rate: mean=100.0000, rounds=3, values=[100.0, 100.0, 100.0]
+- control_hit_rate: mean=100.0000, rounds=3, values=[100.0, 100.0, 100.0]
+- delta_mean_ticks: mean=0.0000, rounds=3, values=[0.0, 0.0, 0.0]
+- delta_hit_rate: mean=0.0000, rounds=3, values=[0.0, 0.0, 0.0]
+
+## forward jalr (no flush-like)
+- target_mean_ticks: mean=0.0000, rounds=3, values=[0.0, 0.0, 0.0]
+- control_mean_ticks: mean=0.0000, rounds=3, values=[0.0, 0.0, 0.0]
+- target_hit_rate: mean=100.0000, rounds=3, values=[100.0, 100.0, 100.0]
+- control_hit_rate: mean=100.0000, rounds=3, values=[100.0, 100.0, 100.0]
+- delta_mean_ticks: mean=0.0000, rounds=3, values=[0.0, 0.0, 0.0]
+- delta_hit_rate: mean=0.0000, rounds=3, values=[0.0, 0.0, 0.0]
+
+## forward jalr (with flush-like)
+- target_mean_ticks: mean=0.0000, rounds=3, values=[0.0, 0.0, 0.0]
+- control_mean_ticks: mean=0.0000, rounds=3, values=[0.0, 0.0, 0.0]
+- target_hit_rate: mean=100.0000, rounds=3, values=[100.0, 100.0, 100.0]
+- control_hit_rate: mean=100.0000, rounds=3, values=[100.0, 100.0, 100.0]
+- delta_mean_ticks: mean=0.0000, rounds=3, values=[0.0, 0.0, 0.0]
+- delta_hit_rate: mean=0.0000, rounds=3, values=[0.0, 0.0, 0.0]
+
+## backward jalr (no flush-like)
+- target_mean_ticks: mean=0.0000, rounds=3, values=[0.0, 0.0, 0.0]
+- control_mean_ticks: mean=0.0000, rounds=3, values=[0.0, 0.0, 0.0]
+- target_hit_rate: mean=100.0000, rounds=3, values=[100.0, 100.0, 100.0]
+- control_hit_rate: mean=100.0000, rounds=3, values=[100.0, 100.0, 100.0]
+- delta_mean_ticks: mean=0.0000, rounds=3, values=[0.0, 0.0, 0.0]
+- delta_hit_rate: mean=0.0000, rounds=3, values=[0.0, 0.0, 0.0]
+
+## backward jalr (with flush-like)
+- target_mean_ticks: mean=0.0000, rounds=3, values=[0.0, 0.0, 0.0]
+- control_mean_ticks: mean=0.0000, rounds=3, values=[0.0, 0.0, 0.0]
+- target_hit_rate: mean=100.0000, rounds=3, values=[100.0, 100.0, 100.0]
+- control_hit_rate: mean=100.0000, rounds=3, values=[100.0, 100.0, 100.0]
+- delta_mean_ticks: mean=0.0000, rounds=3, values=[0.0, 0.0, 0.0]
+- delta_hit_rate: mean=0.0000, rounds=3, values=[0.0, 0.0, 0.0]

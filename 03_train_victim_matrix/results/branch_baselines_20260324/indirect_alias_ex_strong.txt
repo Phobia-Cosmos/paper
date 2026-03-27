@@ -1,0 +1,25 @@
+title	cross-source indirect training -> indirect victim EX baseline
+note	Training uses real indirect branches at control/row9/exact source PCs.
+train_control           	0x000000000001483c	idx10=0x107	row9=0x107	low3=4	off=60
+train_row9              	0x000000000001503c	idx10=0x207	row9=0x007	low3=4	off=60
+train_exact             	0x000000000001403c	idx10=0x007	row9=0x007	low3=4	off=60
+victim_source(B)        	0x000000000001603c	idx10=0x007	row9=0x007	low3=4	off=60
+probe_target(C)         	0x0000000000017000	set=448	pkt=0	off= 0
+arch_target(T)          	0x0000000000018000	set=  0	pkt=0	off= 0
+probe_line              	0x00000000347bb480	set=210	pkt=0	off= 0
+timer_backend	rdcycle
+samples	30
+warmup	4
+train_reps	8192
+rounds_per_sample	256
+
+stage	experiment	arm	avg_reload_cycles
+EXA	indirect_alias	NEG	2902
+EXA	indirect_alias	CONTROL	2850
+EXA	indirect_alias	ROW9	2879
+EXA	indirect_alias	EXACT	2876
+EXA	indirect_alias	POS	71
+EXA	indirect_alias	DIFF_EXACT_CONTROL	-26
+EXA	indirect_alias	DIFF_EXACT_ROW9	3
+EXA	indirect_alias	DIFF_EXACT_NEG	26
+g_sink	0

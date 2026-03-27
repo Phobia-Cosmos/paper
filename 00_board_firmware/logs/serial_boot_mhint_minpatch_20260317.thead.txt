@@ -1,0 +1,9 @@
+U-Boot SPL 2020.01-g0028a957-dirty (Mar 02 2026 - 17:15:08 +0800)
+U-Boot 2020.01-g0028a957-dirty (Mar 02 2026 - 17:15:08 +0800)
+U-Boot menu
+thead: before mhcr=0x17f mxstatus=0xc0638000 mccr2=0xe2490009 mhint=0x66e30c mhint2=0x420000 mhint4=0x410
+thead: before flags [dpld=1 ipld=1 iwpe=0]
+thead: after  mhcr=0x17f mxstatus=0xc0638000 mccr2=0xe2490009 mhint=0x66e204 mhint2=0x420000 mhint4=0x410
+thead: after  flags [dpld=0 ipld=0 iwpe=0]
+OpenSBI v1.3-492-g1b8e883a
+revyos-meles login: [   27.230750] audit: type=1131 audit(1773719017.081:90): pid=1 uid=0 auid=4294967295 ses=4294967295 subj=unconfined msg='unit=NetworkManager-dispatcher comm="systemd" exe="/usr/lib/systemd/systemd" hostname=? addr=? terminal=? res=success'

@@ -1,0 +1,58 @@
+============================================================
+  Direct JAL Train (A+/A- alias control) -> Non-branch Victim
+============================================================
+timer request : rdcycle
+timer backend : rdcycle
+icache prep   : iiall
+samples       : 64
+warmup        : 12
+train reps    : 2048
+scenario reps : 256
+probe body    : 256 bytes
+
+[Case Notes]
+control       : no training before executing B
+negative      : direct `jal x0, C-`; low12(A-) != low12(B), same source line offset and same source->target displacement
+positive      : direct `jal x0, C+`; low12(A+) == low12(B), same source line offset and same source->target displacement
+victim        : Victim source B is a non-branch; the next instruction jumps to arch_target before mirrored C', so C' stays architecturally dead
+goal          : positive should beat negative if source-address relation matters beyond generic direct-branch training
+scope note    : low12 match is only heuristic alias, not a reverse-engineered BTB function
+
+[Address Layout]
+train_pos_source(A+)     0x000000000001303c  set=192 pkt=3 off=60 low12=0x03c
+train_pos_target(C+)     0x0000000000014000  set=256 pkt=0 off= 0 low12=0x000
+train_neg_source(A-)     0x000000000001507c  set=321 pkt=3 off=60 low12=0x07c
+train_neg_target(C-)     0x0000000000016040  set=385 pkt=0 off= 0 low12=0x040
+victim_source(B)         0x000000000001903c  set= 64 pkt=3 off=60 low12=0x03c
+victim_arch_target       0x000000000001904c  set= 65 pkt=0 off=12 low12=0x04c
+probe_target(C')         0x000000000001a000  set=128 pkt=0 off= 0 low12=0x000
+A+/B low12 match        yes
+A-/B low12 match        no
+A+ source line offset   60
+A- source line offset   60
+B source line offset    60
+A+->C+ bytes            4036
+A-->C- bytes            4036
+B->C' bytes             4036
+B->arch target bytes    16
+prime_stub_idx          427,939,1451
+
+[Probe Geometry]
+probe region             start=0x000000000001a000 end=0x000000000001a104 bytes= 260 lines=5 sets=128..132 pkt=0 off=0
+
+[Results]
+arm        |         mean |          p50 |          p90
+-----------+--------------+--------------+--------------
+control    |  1223585.281 |      1224704 |      1235301
+negative   |  1222457.812 |      1222416 |      1233318
+positive   |  1224571.062 |      1223651 |      1233995
+
+[Pairwise Advantage: positive is interesting when faster]
+positive advantage vs control (mean) : -985.781
+positive advantage vs negative (mean): -2113.250
+negative advantage vs control (mean) : +1127.469
+positive advantage vs control (p50)  : +1053
+positive advantage vs negative (p50) : -1235
+negative advantage vs control (p50)  : +2288
+g_sink                               : 211674112
+============================================================
