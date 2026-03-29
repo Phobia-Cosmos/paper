@@ -61,6 +61,7 @@ int do_return(struct pt_regs *ctx)
     if (pid != PID) {
         // PID missmatch (common), do a poor man's compare on comm instead. This
         // is to include forks/clones in the process. TODO: Collect all PIDs
+        // A: 这里作者自己的 TODO 的意思是：更完整的实现应维护 fork/clone 产生的 PID 集合，而不是只靠 comm 名字近似匹配。
         // created and compare against all of them. Then we dont miss the
         // execve calls.
         COMM_COMPARE
@@ -114,6 +115,7 @@ int end_call(struct pt_regs *ctx) {
     if (pid != PID) {
         // PID missmatch (common), do a poor man's compare on comm instead. This
         // is to include forks/clones in the process. TODO: Collect all PIDs
+        // A: 同上；当前做法用 comm 补偿 PID 不一致问题，但最严谨的做法仍是把整棵进程/线程 PID 集合都跟踪起来。
         // created and compare against all of them. Then we dont miss the
         // execve calls.
         COMM_COMPARE
@@ -140,6 +142,7 @@ int do_call(struct pt_regs *ctx) {
     if (pid != PID) {
         // PID missmatch (common), do a poor man's compare on comm instead. This
         // is to include forks/clones in the process. TODO: Collect all PIDs
+        // A: 同上；因为 execve/fork 后 PID/TID 可能变化，仅比较单个 PID 会漏事件，所以作者留了这个改进点。
         // created and compare against all of them. Then we dont miss the
         // execve calls.
         COMM_COMPARE

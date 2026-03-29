@@ -19,6 +19,7 @@ PID=$1
 
 CPU=$3
 # TODO：为什么需要一个mask，这个代表什么意思？
+# A: tracing_cpumask 需要的是一个位掩码而不是 CPU 编号；例如只跟踪 CPU3，就要写入 1<<3 的十六进制值，这样 ftrace 才只记录目标 CPU 上的执行。
 CPU_MASK=$(echo "obase=16; $[1<<$3]" | bc)
 
 while ! echo nop > $tracefs/tracing/current_tracer; do

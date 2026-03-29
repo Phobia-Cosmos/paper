@@ -285,6 +285,7 @@ def run_bpf(sc_name, sc_count, f_name, f_count, comm, test_args):
         #  sleep(1)
         # block until our parent is tracing our movements...
         # TODO execl comm with args..
+        # A: 这里 TODO 的意思是“当前直接 execv(test_prog, test_args) 还比较粗糙”；更完善的版本可以把 comm 与原始参数拼装得更精确，便于和 trace 里的进程名/命令行做对应。
         os.execv(Global.args.test_prog, test_args)
         exit(1) # unreachable
     # parent
